@@ -1,0 +1,7 @@
+{
+  "name": "risk-survey-scoring-model",
+  "private": true,
+  "description": "Builds the presentation from the model outputs",
+  "scripts": { "deck": "node presentation/build_deck.js ." },
+  "dependencies": { "pptxgenjs": "^3.12.0", "jszip": "^3.10.1" }
+}

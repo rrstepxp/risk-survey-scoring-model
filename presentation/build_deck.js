@@ -1,11 +1,11 @@
 const pptxgen = require("pptxgenjs");
 const fs = require("fs");
 const path = require("path");
-// applyTheme comes from the pptx skill toolkit; optional. Without it the deck uses Office default theme colors.
-let applyTheme = async () => {};
-try { ({ applyTheme } = require(process.env.APPLY_THEME_PATH || "./apply_theme.js")); } catch (e) {}
+// applyTheme writes the theme colors and fonts into the saved deck.
+let applyTheme;
+({ applyTheme } = require("./apply_theme.js"));
 
-const ROOT = process.argv[2];
+const ROOT = process.argv[2] || path.join(__dirname, "..");
 const OUTFILE = path.join(ROOT, "presentation", "Risk_Scoring_Model_Journey.pptx");
 function csv(f) {
   const [h, ...rows] = fs.readFileSync(path.join(ROOT, "outputs", f), "utf8").trim().split("\n");
