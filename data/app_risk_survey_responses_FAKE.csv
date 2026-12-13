@@ -1,0 +1,2001 @@
+app_id,app_name,business_unit,hosting,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,soc1,soc2,sox,data_classification
+APP-10001,App A01,Corporate Finance,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10002,App B01,Technology Infrastructure,In-house developed,2,3,2,2,2,1,1,2,2,3,No,Yes,No,Limited Access
+APP-10003,App C01,Human Resources,Third-party vendor,2,2,0,1,0,0,1,2,1,2,No,No,No,Limited Access
+APP-10004,App D01,Human Resources,Third-party vendor,1,2,0,2,2,1,1,2,1,2,No,No,Yes,Limited Access
+APP-10005,App E01,Investment Management,Third-party vendor,2,2,2,0,0,1,1,2,1,3,No,No,No,Confidential
+APP-10006,App F01,Technology Infrastructure,In-house developed,3,2,2,2,2,1,2,3,2,3,No,No,No,Limited Access
+APP-10007,App G01,Corporate Finance,Third-party vendor,2,3,3,2,3,2,2,3,3,3,No,Yes,No,Confidential
+APP-10008,App H01,Global Markets,Third-party vendor,0,0,0,0,0,0,1,0,0,0,No,Yes,No,General
+APP-10009,App I01,Compliance & Legal,Third-party vendor,3,2,2,3,2,1,3,2,2,1,Yes,No,No,Confidential
+APP-10010,App J01,Asset Servicing,Third-party vendor,3,2,3,0,0,2,2,1,1,2,No,No,No,Limited Access
+APP-10011,App K01,Global Markets,In-house developed,3,3,2,3,2,3,3,2,1,3,Yes,No,Yes,Confidential
+APP-10012,App L01,Human Resources,Third-party vendor,3,2,1,2,1,3,3,3,2,3,No,Yes,No,Confidential
+APP-10013,App M01,Corporate Finance,Third-party vendor,3,2,1,2,0,1,2,2,3,2,Yes,No,No,Limited Access
+APP-10014,App N01,Compliance & Legal,In-house developed,3,3,1,2,2,1,1,2,2,3,No,Yes,Yes,General
+APP-10015,App O01,Global Markets,In-house developed,3,1,1,1,0,2,2,0,0,1,Yes,No,Yes,General
+APP-10016,App P01,Compliance & Legal,In-house developed,3,1,1,1,1,1,2,3,2,3,No,No,Yes,Confidential
+APP-10017,App Q01,Human Resources,In-house developed,3,1,1,1,1,1,3,3,0,2,No,No,No,Limited Access
+APP-10018,App R01,Corporate Finance,Third-party vendor,1,3,2,3,2,0,2,1,1,2,Yes,No,No,Limited Access
+APP-10019,App S01,Technology Infrastructure,Third-party vendor,2,1,2,0,1,0,2,3,0,3,No,No,No,General
+APP-10020,App T01,Technology Infrastructure,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10021,App U01,Technology Infrastructure,In-house developed,2,1,1,1,0,1,2,1,2,1,No,Yes,Yes,Limited Access
+APP-10022,App V01,Compliance & Legal,Third-party vendor,3,1,2,0,1,1,3,1,1,2,Yes,No,No,Limited Access
+APP-10023,App W01,Corporate Finance,In-house developed,2,3,2,2,1,2,1,3,2,2,No,No,Yes,Confidential
+APP-10024,App X01,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10025,App Y01,Technology Infrastructure,In-house developed,3,2,1,1,1,0,0,0,2,1,No,No,No,Confidential
+APP-10026,App Z01,Client Reporting,In-house developed,3,2,1,1,1,0,1,2,3,2,No,No,No,Confidential
+APP-10027,App A02,Corporate Finance,In-house developed,1,0,0,1,0,0,0,1,0,0,No,No,No,Limited Access
+APP-10028,App B02,Compliance & Legal,In-house developed,3,1,1,2,3,2,2,3,3,2,No,No,Yes,General
+APP-10029,App C02,Human Resources,In-house developed,1,2,0,1,0,1,1,1,0,2,No,No,No,General
+APP-10030,App D02,Investment Management,Third-party vendor,2,2,1,1,2,1,3,1,1,2,No,No,No,Limited Access
+APP-10031,App E02,Technology Infrastructure,Third-party vendor,2,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10032,App F02,Investment Management,In-house developed,3,3,2,2,3,2,3,3,1,3,No,Yes,Yes,Limited Access
+APP-10033,App G02,Client Reporting,In-house developed,3,2,2,2,3,2,3,2,2,3,No,Yes,No,Limited Access
+APP-10034,App H02,Asset Servicing,Third-party vendor,2,2,1,1,1,1,3,3,2,2,Yes,Yes,No,Limited Access
+APP-10035,App I02,Technology Infrastructure,Third-party vendor,1,2,1,2,2,1,1,1,0,1,No,No,Yes,Limited Access
+APP-10036,App J02,Human Resources,In-house developed,3,2,3,3,2,2,2,3,2,3,No,Yes,Yes,Confidential
+APP-10037,App K02,Investment Management,Third-party vendor,2,1,3,1,1,1,2,2,2,3,No,No,Yes,Limited Access
+APP-10038,App L02,Global Markets,Third-party vendor,2,2,1,1,1,0,1,1,1,2,No,No,No,Limited Access
+APP-10039,App M02,Compliance & Legal,In-house developed,3,3,1,3,1,2,2,2,2,3,Yes,Yes,No,General
+APP-10040,App N02,Asset Servicing,In-house developed,1,2,1,2,2,0,2,2,2,2,No,No,No,General
+APP-10041,App O02,Client Reporting,Third-party vendor,3,3,1,2,2,2,2,3,2,2,No,No,Yes,Limited Access
+APP-10042,App P02,Investment Management,In-house developed,2,2,2,2,0,0,0,0,2,1,No,No,No,Limited Access
+APP-10043,App Q02,Human Resources,In-house developed,1,0,1,2,0,1,2,2,1,2,No,No,No,Confidential
+APP-10044,App R02,Technology Infrastructure,In-house developed,2,1,3,1,1,2,2,2,2,1,No,No,Yes,General
+APP-10045,App S02,Human Resources,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10046,App T02,Investment Management,In-house developed,3,1,1,2,1,2,3,2,1,2,No,No,No,General
+APP-10047,App U02,Client Reporting,Third-party vendor,3,3,2,2,2,2,3,2,1,3,Yes,Yes,Yes,Limited Access
+APP-10048,App V02,Corporate Finance,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-10049,App W02,Compliance & Legal,In-house developed,3,2,1,2,2,3,2,2,2,2,No,No,No,General
+APP-10050,App X02,Global Markets,Third-party vendor,2,1,2,1,1,0,1,1,1,3,No,No,No,Limited Access
+APP-10051,App Y02,Client Reporting,In-house developed,3,2,3,2,2,1,3,3,2,1,No,No,Yes,General
+APP-10052,App Z02,Investment Management,In-house developed,3,2,1,1,2,2,1,2,2,2,No,No,No,Limited Access
+APP-10053,App A03,Client Reporting,In-house developed,3,0,0,0,1,0,1,2,3,1,No,No,No,General
+APP-10054,App B03,Compliance & Legal,Third-party vendor,2,2,1,1,0,1,2,2,2,1,No,No,No,General
+APP-10055,App C03,Asset Servicing,Third-party vendor,2,2,2,2,0,2,0,3,1,2,No,Yes,Yes,General
+APP-10056,App D03,Asset Servicing,In-house developed,3,2,0,2,1,3,3,3,2,3,Yes,No,No,Limited Access
+APP-10057,App E03,Technology Infrastructure,Third-party vendor,2,1,2,2,0,2,2,2,2,1,No,No,Yes,Limited Access
+APP-10058,App F03,Client Reporting,In-house developed,2,1,1,2,0,1,2,1,2,1,No,No,No,Limited Access
+APP-10059,App G03,Client Reporting,In-house developed,0,0,0,0,0,0,0,0,0,1,No,No,No,Confidential
+APP-10060,App H03,Corporate Finance,Third-party vendor,2,1,1,3,1,3,2,3,2,2,No,No,No,Confidential
+APP-10061,App I03,Investment Management,Third-party vendor,2,2,1,0,1,1,0,0,1,0,No,No,No,Limited Access
+APP-10062,App J03,Asset Servicing,Third-party vendor,3,2,2,2,2,2,3,1,0,2,No,No,Yes,Limited Access
+APP-10063,App K03,Client Reporting,In-house developed,3,2,1,1,3,1,1,1,1,2,No,No,No,Limited Access
+APP-10064,App L03,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10065,App M03,Global Markets,In-house developed,3,3,3,1,2,3,3,2,2,3,No,Yes,No,Confidential
+APP-10066,App N03,Asset Servicing,Third-party vendor,3,3,2,2,3,3,2,3,3,3,No,No,No,Confidential
+APP-10067,App O03,Corporate Finance,In-house developed,0,0,0,1,0,0,0,1,0,0,No,No,No,Limited Access
+APP-10068,App P03,Investment Management,Third-party vendor,2,2,1,2,2,1,2,2,2,1,No,No,Yes,Confidential
+APP-10069,App Q03,Asset Servicing,In-house developed,3,1,1,2,2,2,3,2,2,2,No,No,No,Limited Access
+APP-10070,App R03,Corporate Finance,In-house developed,2,2,1,1,0,0,2,1,2,1,No,No,No,Limited Access
+APP-10071,App S03,Corporate Finance,In-house developed,2,2,2,1,2,1,1,1,2,2,No,No,No,General
+APP-10072,App T03,Investment Management,Third-party vendor,2,1,2,2,2,0,2,1,2,2,Yes,No,Yes,General
+APP-10073,App U03,Corporate Finance,Third-party vendor,3,3,0,2,3,1,2,2,2,2,Yes,No,Yes,Confidential
+APP-10074,App V03,Human Resources,Third-party vendor,3,3,3,3,2,2,2,3,1,3,No,Yes,Yes,Confidential
+APP-10075,App W03,Corporate Finance,In-house developed,3,3,1,3,1,2,3,2,2,2,Yes,No,No,Confidential
+APP-10076,App X03,Asset Servicing,Third-party vendor,2,3,2,2,2,2,2,2,2,3,No,Yes,Yes,Confidential
+APP-10077,App Y03,Compliance & Legal,Third-party vendor,1,0,0,0,0,0,1,0,0,0,Yes,No,No,General
+APP-10078,App Z03,Human Resources,In-house developed,3,3,2,3,2,1,2,2,2,3,No,Yes,No,Confidential
+APP-10079,App A04,Asset Servicing,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10080,App B04,Asset Servicing,Third-party vendor,2,2,0,1,0,1,2,2,0,2,Yes,No,Yes,Limited Access
+APP-10081,App C04,Technology Infrastructure,In-house developed,2,2,1,2,2,0,2,2,1,0,No,Yes,No,Confidential
+APP-10082,App D04,Corporate Finance,In-house developed,2,3,2,3,1,1,3,1,2,2,No,No,No,Confidential
+APP-10083,App E04,Corporate Finance,In-house developed,2,2,2,2,1,1,2,2,0,1,No,Yes,No,Limited Access
+APP-10084,App F04,Compliance & Legal,In-house developed,1,0,0,1,0,0,0,1,0,1,No,No,No,General
+APP-10085,App G04,Technology Infrastructure,In-house developed,1,1,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10086,App H04,Global Markets,Third-party vendor,3,2,3,2,2,2,1,3,3,3,No,No,Yes,General
+APP-10087,App I04,Technology Infrastructure,In-house developed,2,1,1,2,1,2,1,2,1,2,Yes,No,Yes,General
+APP-10088,App J04,Human Resources,In-house developed,2,3,3,3,2,2,1,2,2,2,No,Yes,Yes,General
+APP-10089,App K04,Human Resources,In-house developed,3,2,2,2,1,1,2,1,2,2,Yes,No,No,General
+APP-10090,App L04,Human Resources,Third-party vendor,3,3,3,3,2,3,3,3,2,2,No,Yes,No,Confidential
+APP-10091,App M04,Corporate Finance,Third-party vendor,3,1,2,2,2,2,2,3,1,2,Yes,Yes,Yes,Confidential
+APP-10092,App N04,Compliance & Legal,Third-party vendor,1,1,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10093,App O04,Investment Management,Third-party vendor,3,3,2,2,2,2,2,2,2,2,Yes,No,Yes,Limited Access
+APP-10094,App P04,Compliance & Legal,Third-party vendor,3,2,3,1,3,2,3,3,1,3,Yes,No,No,Limited Access
+APP-10095,App Q04,Asset Servicing,Third-party vendor,2,2,3,2,1,1,2,3,2,2,No,No,No,Limited Access
+APP-10096,App R04,Corporate Finance,Third-party vendor,3,3,2,2,2,2,2,1,2,2,No,Yes,No,Limited Access
+APP-10097,App S04,Corporate Finance,Third-party vendor,3,1,1,1,2,0,1,2,2,2,No,No,No,General
+APP-10098,App T04,Client Reporting,Third-party vendor,3,3,3,1,1,3,2,3,3,3,No,No,No,Confidential
+APP-10099,App U04,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10100,App V04,Corporate Finance,Third-party vendor,3,1,1,3,2,2,1,3,1,3,Yes,Yes,No,Limited Access
+APP-10101,App W04,Technology Infrastructure,In-house developed,2,2,3,2,1,1,2,2,2,2,No,No,No,General
+APP-10102,App X04,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,1,1,No,No,No,General
+APP-10103,App Y04,Asset Servicing,Third-party vendor,3,2,2,2,1,2,2,3,2,2,No,No,No,Confidential
+APP-10104,App Z04,Human Resources,Third-party vendor,2,0,0,2,2,1,1,2,0,2,No,No,No,Limited Access
+APP-10105,App A05,Investment Management,In-house developed,3,3,2,3,2,3,3,2,3,2,Yes,No,Yes,Confidential
+APP-10106,App B05,Asset Servicing,In-house developed,1,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-10107,App C05,Investment Management,In-house developed,3,1,2,1,3,2,2,3,2,2,No,No,No,Confidential
+APP-10108,App D05,Global Markets,In-house developed,3,2,2,2,0,1,3,3,2,2,No,No,No,Limited Access
+APP-10109,App E05,Global Markets,Third-party vendor,3,2,3,3,2,3,1,2,3,3,No,No,Yes,Limited Access
+APP-10110,App F05,Corporate Finance,Third-party vendor,2,2,1,1,2,0,1,1,1,2,No,No,No,Limited Access
+APP-10111,App G05,Asset Servicing,In-house developed,3,2,1,0,1,2,2,3,1,2,Yes,No,No,Limited Access
+APP-10112,App H05,Technology Infrastructure,In-house developed,3,3,1,2,1,1,1,3,1,0,No,No,No,General
+APP-10113,App I05,Asset Servicing,In-house developed,3,3,1,1,2,2,0,2,2,3,No,Yes,No,Limited Access
+APP-10114,App J05,Investment Management,In-house developed,0,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-10115,App K05,Client Reporting,Third-party vendor,2,2,2,1,0,1,1,2,1,2,No,No,No,General
+APP-10116,App L05,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10117,App M05,Technology Infrastructure,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-10118,App N05,Investment Management,In-house developed,2,2,2,2,1,1,1,3,2,3,No,No,No,Confidential
+APP-10119,App O05,Human Resources,Third-party vendor,2,0,0,0,0,0,0,1,0,0,No,Yes,No,General
+APP-10120,App P05,Compliance & Legal,Third-party vendor,2,2,2,1,0,1,2,1,3,2,No,No,No,Limited Access
+APP-10121,App Q05,Compliance & Legal,In-house developed,3,3,2,2,2,1,1,2,3,3,Yes,No,No,Limited Access
+APP-10122,App R05,Technology Infrastructure,In-house developed,3,2,3,2,2,3,2,3,2,3,No,No,No,Limited Access
+APP-10123,App S05,Corporate Finance,In-house developed,1,2,1,2,1,0,1,1,2,2,No,No,Yes,General
+APP-10124,App T05,Technology Infrastructure,In-house developed,1,2,1,1,1,1,1,2,2,2,No,Yes,No,Confidential
+APP-10125,App U05,Global Markets,In-house developed,1,2,1,0,2,2,2,2,0,2,No,Yes,No,Limited Access
+APP-10126,App V05,Technology Infrastructure,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10127,App W05,Compliance & Legal,In-house developed,3,2,2,1,3,3,2,3,2,3,No,No,Yes,Confidential
+APP-10128,App X05,Asset Servicing,In-house developed,3,2,2,3,1,1,3,1,3,2,No,No,Yes,General
+APP-10129,App Y05,Corporate Finance,Third-party vendor,1,2,2,0,1,0,3,2,0,2,Yes,No,No,Limited Access
+APP-10130,App Z05,Corporate Finance,In-house developed,3,3,2,1,1,1,1,2,1,3,No,No,No,Confidential
+APP-10131,App A06,Client Reporting,Third-party vendor,3,2,3,2,2,3,2,2,2,3,No,No,Yes,Confidential
+APP-10132,App B06,Corporate Finance,Third-party vendor,3,2,2,2,2,0,2,3,3,3,No,No,Yes,Limited Access
+APP-10133,App C06,Investment Management,Third-party vendor,3,1,1,2,1,3,3,2,3,3,No,Yes,Yes,Confidential
+APP-10134,App D06,Global Markets,Third-party vendor,3,2,2,2,3,2,3,2,2,3,No,Yes,Yes,Confidential
+APP-10135,App E06,Technology Infrastructure,In-house developed,0,0,0,0,0,0,0,1,0,1,No,Yes,No,General
+APP-10136,App F06,Compliance & Legal,In-house developed,3,2,3,3,2,2,1,2,2,2,No,No,No,Limited Access
+APP-10137,App G06,Human Resources,In-house developed,3,2,1,2,3,2,3,1,3,3,No,Yes,No,Confidential
+APP-10138,App H06,Technology Infrastructure,In-house developed,3,2,2,2,1,1,2,2,3,1,No,No,Yes,Confidential
+APP-10139,App I06,Corporate Finance,In-house developed,2,2,1,2,1,1,1,1,1,1,No,Yes,No,General
+APP-10140,App J06,Compliance & Legal,Third-party vendor,3,2,1,3,2,3,2,2,2,2,No,No,Yes,Confidential
+APP-10141,App K06,Global Markets,In-house developed,2,3,3,2,1,2,3,2,3,2,Yes,No,No,Limited Access
+APP-10142,App L06,Technology Infrastructure,Third-party vendor,2,2,1,1,1,2,1,2,1,2,No,No,No,General
+APP-10143,App M06,Asset Servicing,Third-party vendor,1,0,0,0,0,0,1,1,0,0,No,No,No,General
+APP-10144,App N06,Investment Management,Third-party vendor,2,0,2,0,1,0,1,2,2,1,No,No,No,General
+APP-10145,App O06,Technology Infrastructure,Third-party vendor,2,3,2,3,3,3,2,2,2,2,No,No,Yes,Confidential
+APP-10146,App P06,Compliance & Legal,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10147,App Q06,Corporate Finance,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10148,App R06,Investment Management,In-house developed,3,1,1,0,0,2,1,0,1,1,No,Yes,No,General
+APP-10149,App S06,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10150,App T06,Corporate Finance,In-house developed,2,2,1,2,1,2,2,3,1,2,No,Yes,No,General
+APP-10151,App U06,Client Reporting,Third-party vendor,3,2,3,2,3,2,3,3,2,3,Yes,Yes,Yes,Limited Access
+APP-10152,App V06,Investment Management,In-house developed,2,2,1,0,0,1,0,2,2,2,No,No,No,General
+APP-10153,App W06,Corporate Finance,In-house developed,2,2,2,3,2,1,2,1,1,3,No,Yes,No,General
+APP-10154,App X06,Investment Management,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-10155,App Y06,Compliance & Legal,Third-party vendor,2,2,2,3,1,2,2,3,1,3,No,Yes,No,Limited Access
+APP-10156,App Z06,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10157,App A07,Human Resources,Third-party vendor,3,2,2,2,0,2,3,3,2,3,Yes,Yes,No,Limited Access
+APP-10158,App B07,Investment Management,Third-party vendor,2,2,0,1,1,2,1,2,0,1,No,No,No,Limited Access
+APP-10159,App C07,Human Resources,In-house developed,1,0,0,1,0,0,0,1,0,0,No,No,No,General
+APP-10160,App D07,Corporate Finance,Third-party vendor,2,2,2,1,3,3,2,2,2,2,No,Yes,Yes,Limited Access
+APP-10161,App E07,Corporate Finance,Third-party vendor,3,1,1,2,0,0,2,2,1,3,No,No,No,Limited Access
+APP-10162,App F07,Investment Management,In-house developed,0,2,1,2,0,1,0,1,2,2,No,Yes,Yes,General
+APP-10163,App G07,Global Markets,Third-party vendor,2,1,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-10164,App H07,Client Reporting,In-house developed,2,2,0,2,2,2,3,2,2,2,No,Yes,No,General
+APP-10165,App I07,Human Resources,Third-party vendor,1,2,1,2,0,0,2,1,1,1,No,No,No,General
+APP-10166,App J07,Technology Infrastructure,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10167,App K07,Asset Servicing,Third-party vendor,3,2,2,2,2,2,3,3,3,3,No,No,No,Limited Access
+APP-10168,App L07,Client Reporting,In-house developed,1,1,0,0,0,0,0,1,0,1,Yes,No,No,General
+APP-10169,App M07,Global Markets,Third-party vendor,1,0,0,0,0,0,1,0,0,1,No,No,No,Limited Access
+APP-10170,App N07,Technology Infrastructure,Third-party vendor,3,2,1,2,2,2,0,2,1,2,No,No,No,General
+APP-10171,App O07,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,0,Yes,No,No,General
+APP-10172,App P07,Investment Management,In-house developed,3,2,2,2,1,1,1,2,2,2,No,No,Yes,Limited Access
+APP-10173,App Q07,Compliance & Legal,Third-party vendor,2,0,2,2,1,0,2,2,3,3,Yes,No,No,Limited Access
+APP-10174,App R07,Technology Infrastructure,In-house developed,3,2,3,2,2,1,3,2,2,3,No,Yes,Yes,Limited Access
+APP-10175,App S07,Human Resources,In-house developed,3,2,3,2,2,2,2,2,2,3,Yes,Yes,Yes,Confidential
+APP-10176,App T07,Global Markets,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-10177,App U07,Technology Infrastructure,In-house developed,1,3,2,3,1,3,2,3,2,1,No,No,Yes,Confidential
+APP-10178,App V07,Corporate Finance,In-house developed,0,1,0,0,0,0,0,0,0,0,No,No,Yes,Confidential
+APP-10179,App W07,Asset Servicing,Third-party vendor,3,1,3,2,1,3,2,2,2,3,No,Yes,No,Confidential
+APP-10180,App X07,Corporate Finance,Third-party vendor,3,1,2,1,0,1,2,1,1,2,No,Yes,Yes,Confidential
+APP-10181,App Y07,Corporate Finance,Third-party vendor,2,2,3,1,1,2,2,3,3,3,No,Yes,No,Confidential
+APP-10182,App Z07,Global Markets,Third-party vendor,3,2,3,2,1,2,2,2,3,2,No,Yes,No,Confidential
+APP-10183,App A08,Corporate Finance,In-house developed,3,0,3,3,2,2,2,2,3,2,Yes,Yes,No,Limited Access
+APP-10184,App B08,Technology Infrastructure,Third-party vendor,2,3,2,2,1,2,2,2,2,3,No,Yes,Yes,Confidential
+APP-10185,App C08,Asset Servicing,In-house developed,3,1,1,1,0,2,3,2,1,1,No,No,No,Limited Access
+APP-10186,App D08,Investment Management,Third-party vendor,3,3,3,2,2,2,2,2,2,1,No,Yes,Yes,Limited Access
+APP-10187,App E08,Asset Servicing,Third-party vendor,3,2,2,2,1,2,3,2,0,2,No,Yes,Yes,Limited Access
+APP-10188,App F08,Investment Management,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10189,App G08,Global Markets,In-house developed,3,2,0,2,1,1,3,3,2,2,No,Yes,Yes,Limited Access
+APP-10190,App H08,Compliance & Legal,In-house developed,2,1,1,2,1,2,1,1,1,1,No,No,No,General
+APP-10191,App I08,Client Reporting,In-house developed,1,0,0,0,0,0,0,1,1,0,No,No,No,General
+APP-10192,App J08,Technology Infrastructure,Third-party vendor,3,2,1,3,1,1,1,1,1,2,No,Yes,Yes,General
+APP-10193,App K08,Global Markets,In-house developed,1,1,1,2,1,2,1,2,1,2,No,No,No,General
+APP-10194,App L08,Global Markets,In-house developed,2,1,2,3,0,2,0,3,1,2,No,No,No,Limited Access
+APP-10195,App M08,Global Markets,Third-party vendor,3,2,3,2,1,2,1,2,1,3,Yes,Yes,No,Limited Access
+APP-10196,App N08,Human Resources,Third-party vendor,3,2,2,2,2,0,1,1,1,1,No,Yes,No,Confidential
+APP-10197,App O08,Compliance & Legal,In-house developed,3,3,3,3,2,2,2,2,3,3,No,No,No,Confidential
+APP-10198,App P08,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,1,No,Yes,No,General
+APP-10199,App Q08,Corporate Finance,In-house developed,3,3,1,0,1,0,1,2,0,2,No,No,Yes,Confidential
+APP-10200,App R08,Client Reporting,In-house developed,2,2,1,1,3,1,3,0,1,1,No,No,No,Limited Access
+APP-10201,App S08,Asset Servicing,Third-party vendor,3,3,3,2,1,1,3,2,1,3,No,Yes,No,Limited Access
+APP-10202,App T08,Investment Management,In-house developed,3,2,2,3,1,3,2,2,2,3,No,No,No,Limited Access
+APP-10203,App U08,Compliance & Legal,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10204,App V08,Human Resources,Third-party vendor,3,2,2,3,1,1,1,2,2,1,No,No,No,Limited Access
+APP-10205,App W08,Technology Infrastructure,Third-party vendor,3,3,1,2,1,2,2,1,2,3,No,No,No,Limited Access
+APP-10206,App X08,Global Markets,In-house developed,3,3,3,2,3,2,2,1,2,3,No,No,No,Confidential
+APP-10207,App Y08,Global Markets,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10208,App Z08,Asset Servicing,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,Yes,Limited Access
+APP-10209,App A09,Human Resources,Third-party vendor,3,3,2,3,1,2,2,3,2,3,No,No,No,Confidential
+APP-10210,App B09,Asset Servicing,Third-party vendor,3,3,3,1,2,2,1,3,3,3,No,Yes,No,Confidential
+APP-10211,App C09,Asset Servicing,In-house developed,2,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-10212,App D09,Compliance & Legal,Third-party vendor,2,2,0,1,1,2,1,3,0,2,No,No,No,Limited Access
+APP-10213,App E09,Client Reporting,Third-party vendor,3,1,2,2,2,1,2,2,2,2,No,No,No,Confidential
+APP-10214,App F09,Client Reporting,In-house developed,2,1,2,2,2,1,1,1,1,2,No,No,No,Limited Access
+APP-10215,App G09,Corporate Finance,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10216,App H09,Investment Management,Third-party vendor,1,1,2,1,2,0,1,2,1,3,No,No,No,General
+APP-10217,App I09,Investment Management,In-house developed,1,0,1,2,1,1,1,3,0,1,No,No,No,General
+APP-10218,App J09,Compliance & Legal,Third-party vendor,3,2,2,3,2,2,3,2,3,3,No,Yes,Yes,General
+APP-10219,App K09,Global Markets,In-house developed,2,2,2,2,2,2,2,2,1,3,No,No,Yes,Confidential
+APP-10220,App L09,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10221,App M09,Asset Servicing,Third-party vendor,2,1,2,1,2,1,2,2,1,3,No,Yes,No,General
+APP-10222,App N09,Compliance & Legal,Third-party vendor,2,3,1,1,0,0,1,2,2,2,Yes,Yes,No,Limited Access
+APP-10223,App O09,Investment Management,Third-party vendor,3,1,3,1,2,2,3,2,2,3,No,No,No,Confidential
+APP-10224,App P09,Asset Servicing,In-house developed,3,3,1,1,1,1,2,2,2,2,No,No,Yes,Limited Access
+APP-10225,App Q09,Global Markets,In-house developed,2,2,2,1,2,2,2,2,1,1,No,No,Yes,Limited Access
+APP-10226,App R09,Human Resources,Third-party vendor,3,2,0,1,1,1,2,1,1,3,No,Yes,No,Confidential
+APP-10227,App S09,Global Markets,Third-party vendor,2,3,1,0,1,1,1,1,1,1,No,No,No,Limited Access
+APP-10228,App T09,Asset Servicing,In-house developed,3,3,3,2,2,2,3,3,2,2,Yes,Yes,No,Limited Access
+APP-10229,App U09,Client Reporting,In-house developed,1,1,1,1,2,1,1,1,0,0,No,No,No,General
+APP-10230,App V09,Global Markets,Third-party vendor,3,2,2,3,2,2,3,2,2,3,Yes,Yes,No,Confidential
+APP-10231,App W09,Global Markets,Third-party vendor,1,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-10232,App X09,Investment Management,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10233,App Y09,Human Resources,In-house developed,2,3,1,2,3,2,2,3,3,3,No,Yes,Yes,Confidential
+APP-10234,App Z09,Human Resources,Third-party vendor,3,1,2,2,0,1,1,2,1,2,No,No,Yes,Limited Access
+APP-10235,App A10,Client Reporting,Third-party vendor,1,3,1,2,1,1,1,3,1,2,No,No,No,General
+APP-10236,App B10,Client Reporting,In-house developed,1,1,2,3,1,1,1,2,2,1,No,Yes,Yes,Limited Access
+APP-10237,App C10,Global Markets,Third-party vendor,1,2,1,2,1,0,1,2,2,2,No,No,Yes,Limited Access
+APP-10238,App D10,Asset Servicing,Third-party vendor,3,2,2,3,1,2,2,3,2,3,No,No,No,General
+APP-10239,App E10,Compliance & Legal,Third-party vendor,2,1,1,1,2,0,1,3,1,1,No,No,No,Limited Access
+APP-10240,App F10,Technology Infrastructure,In-house developed,3,1,1,1,0,0,2,1,1,2,No,Yes,No,Confidential
+APP-10241,App G10,Investment Management,Third-party vendor,3,1,2,3,3,2,3,3,2,3,No,No,No,Confidential
+APP-10242,App H10,Compliance & Legal,In-house developed,3,2,3,3,3,3,3,3,3,3,Yes,No,Yes,Limited Access
+APP-10243,App I10,Client Reporting,Third-party vendor,3,3,2,3,3,1,2,1,2,3,Yes,No,No,Limited Access
+APP-10244,App J10,Human Resources,Third-party vendor,2,2,2,2,1,0,2,1,2,3,No,No,No,Limited Access
+APP-10245,App K10,Investment Management,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10246,App L10,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10247,App M10,Human Resources,In-house developed,2,2,1,1,1,1,1,1,1,2,No,No,No,Limited Access
+APP-10248,App N10,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10249,App O10,Global Markets,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10250,App P10,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,Yes,No,General
+APP-10251,App Q10,Human Resources,Third-party vendor,3,3,2,2,2,2,2,2,2,3,No,No,Yes,Confidential
+APP-10252,App R10,Corporate Finance,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10253,App S10,Technology Infrastructure,In-house developed,2,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-10254,App T10,Investment Management,In-house developed,3,3,2,3,2,1,2,2,2,3,Yes,Yes,No,Confidential
+APP-10255,App U10,Human Resources,Third-party vendor,2,1,1,2,1,3,2,3,2,3,No,No,No,Limited Access
+APP-10256,App V10,Technology Infrastructure,In-house developed,3,2,1,3,2,1,3,2,1,3,No,Yes,Yes,Confidential
+APP-10257,App W10,Technology Infrastructure,Third-party vendor,3,1,2,2,2,1,0,2,2,3,No,No,Yes,General
+APP-10258,App X10,Client Reporting,In-house developed,3,2,3,3,3,3,2,3,2,3,Yes,No,No,Confidential
+APP-10259,App Y10,Technology Infrastructure,Third-party vendor,3,3,3,2,2,3,2,2,3,2,Yes,Yes,Yes,Limited Access
+APP-10260,App Z10,Client Reporting,In-house developed,3,3,1,1,0,2,0,1,1,2,No,No,No,Limited Access
+APP-10261,App A11,Human Resources,In-house developed,3,3,3,3,3,1,2,2,3,3,No,Yes,Yes,Confidential
+APP-10262,App B11,Corporate Finance,Third-party vendor,2,1,2,0,2,1,2,2,0,1,No,No,No,General
+APP-10263,App C11,Global Markets,In-house developed,3,1,1,1,1,2,0,2,2,1,No,No,No,Limited Access
+APP-10264,App D11,Asset Servicing,In-house developed,1,3,3,2,2,1,2,2,2,2,Yes,No,No,Limited Access
+APP-10265,App E11,Global Markets,Third-party vendor,3,3,2,3,2,1,3,2,2,2,Yes,Yes,No,General
+APP-10266,App F11,Investment Management,Third-party vendor,1,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-10267,App G11,Compliance & Legal,Third-party vendor,1,1,1,2,0,0,2,2,1,3,No,No,No,Confidential
+APP-10268,App H11,Asset Servicing,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10269,App I11,Compliance & Legal,In-house developed,3,3,3,3,2,2,3,2,2,2,No,No,Yes,Limited Access
+APP-10270,App J11,Corporate Finance,Third-party vendor,3,2,1,2,1,0,2,2,2,2,No,No,Yes,General
+APP-10271,App K11,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10272,App L11,Investment Management,In-house developed,3,3,2,3,1,2,3,3,3,3,Yes,No,Yes,Confidential
+APP-10273,App M11,Global Markets,In-house developed,3,3,3,3,1,1,3,3,3,3,No,Yes,Yes,Confidential
+APP-10274,App N11,Global Markets,In-house developed,3,1,1,3,2,2,2,2,1,3,No,Yes,Yes,General
+APP-10275,App O11,Global Markets,Third-party vendor,2,2,0,2,1,1,1,1,1,2,No,No,No,Limited Access
+APP-10276,App P11,Technology Infrastructure,Third-party vendor,3,2,2,1,1,2,3,3,2,1,No,Yes,No,Limited Access
+APP-10277,App Q11,Client Reporting,Third-party vendor,1,0,0,1,0,0,0,1,0,0,No,No,No,Limited Access
+APP-10278,App R11,Corporate Finance,Third-party vendor,0,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10279,App S11,Investment Management,Third-party vendor,1,2,1,1,1,1,2,1,2,2,No,Yes,Yes,General
+APP-10280,App T11,Asset Servicing,In-house developed,1,1,3,1,2,2,2,2,1,2,No,No,No,Limited Access
+APP-10281,App U11,Corporate Finance,In-house developed,3,3,2,3,2,2,3,2,2,2,Yes,No,No,General
+APP-10282,App V11,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10283,App W11,Human Resources,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10284,App X11,Asset Servicing,In-house developed,3,1,2,1,2,2,2,2,2,2,No,Yes,Yes,Limited Access
+APP-10285,App Y11,Asset Servicing,In-house developed,3,3,3,2,2,2,3,2,2,3,No,Yes,Yes,Confidential
+APP-10286,App Z11,Human Resources,In-house developed,3,2,2,2,3,2,2,3,3,3,No,Yes,Yes,Confidential
+APP-10287,App A12,Compliance & Legal,Third-party vendor,2,3,3,1,1,0,3,1,2,3,No,No,No,General
+APP-10288,App B12,Global Markets,In-house developed,3,3,3,2,2,2,3,2,2,3,Yes,No,No,Confidential
+APP-10289,App C12,Compliance & Legal,In-house developed,2,2,2,1,0,0,3,1,1,2,No,Yes,No,General
+APP-10290,App D12,Asset Servicing,In-house developed,2,1,2,2,1,2,1,3,3,3,No,Yes,Yes,Confidential
+APP-10291,App E12,Investment Management,In-house developed,2,1,1,2,1,0,2,0,1,2,No,Yes,No,General
+APP-10292,App F12,Client Reporting,In-house developed,3,2,1,2,2,2,1,1,2,2,No,No,No,General
+APP-10293,App G12,Global Markets,In-house developed,3,3,2,2,1,2,3,2,3,2,Yes,Yes,Yes,Limited Access
+APP-10294,App H12,Asset Servicing,Third-party vendor,2,2,1,2,0,1,2,2,1,1,No,No,No,Limited Access
+APP-10295,App I12,Compliance & Legal,Third-party vendor,3,3,1,2,1,0,2,1,2,3,Yes,Yes,Yes,General
+APP-10296,App J12,Investment Management,In-house developed,2,2,1,0,0,0,1,1,2,1,No,No,No,General
+APP-10297,App K12,Human Resources,Third-party vendor,0,0,0,1,0,0,0,0,0,1,No,Yes,No,General
+APP-10298,App L12,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10299,App M12,Corporate Finance,In-house developed,2,2,1,2,2,0,1,0,1,1,No,No,No,Confidential
+APP-10300,App N12,Compliance & Legal,Third-party vendor,3,2,1,1,1,1,2,3,3,3,Yes,Yes,Yes,Confidential
+APP-10301,App O12,Technology Infrastructure,Third-party vendor,2,2,2,3,1,2,1,3,2,3,No,No,No,Limited Access
+APP-10302,App P12,Human Resources,Third-party vendor,2,1,2,2,2,1,2,1,2,1,No,No,Yes,Limited Access
+APP-10303,App Q12,Investment Management,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10304,App R12,Corporate Finance,In-house developed,3,1,2,0,1,1,0,2,1,2,No,No,No,General
+APP-10305,App S12,Asset Servicing,Third-party vendor,1,0,1,1,0,0,0,1,1,0,No,No,No,Limited Access
+APP-10306,App T12,Asset Servicing,Third-party vendor,2,0,2,1,2,0,2,1,1,2,Yes,No,Yes,Limited Access
+APP-10307,App U12,Asset Servicing,In-house developed,1,3,3,0,1,2,1,2,1,2,Yes,No,No,General
+APP-10308,App V12,Investment Management,Third-party vendor,3,1,2,2,0,2,0,2,1,2,No,No,No,Limited Access
+APP-10309,App W12,Investment Management,Third-party vendor,2,2,1,0,2,1,2,0,0,2,No,No,Yes,General
+APP-10310,App X12,Investment Management,Third-party vendor,0,0,0,0,0,0,0,1,0,1,No,No,No,Limited Access
+APP-10311,App Y12,Client Reporting,In-house developed,2,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10312,App Z12,Human Resources,Third-party vendor,2,1,2,3,2,1,1,2,2,3,No,No,No,General
+APP-10313,App A13,Corporate Finance,In-house developed,2,2,2,1,1,1,1,1,1,2,No,No,Yes,Limited Access
+APP-10314,App B13,Human Resources,In-house developed,3,2,3,3,3,3,3,3,3,3,No,No,Yes,Confidential
+APP-10315,App C13,Technology Infrastructure,In-house developed,3,2,2,3,1,2,2,1,1,2,Yes,No,Yes,Confidential
+APP-10316,App D13,Compliance & Legal,In-house developed,1,1,0,0,0,0,1,1,0,0,No,No,No,General
+APP-10317,App E13,Technology Infrastructure,In-house developed,3,1,2,1,1,0,3,3,1,1,No,No,No,Limited Access
+APP-10318,App F13,Corporate Finance,Third-party vendor,3,2,1,2,1,0,2,2,1,2,No,No,No,Limited Access
+APP-10319,App G13,Asset Servicing,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10320,App H13,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10321,App I13,Compliance & Legal,In-house developed,2,1,1,2,1,1,2,1,2,3,Yes,No,Yes,Limited Access
+APP-10322,App J13,Asset Servicing,In-house developed,3,3,3,1,1,2,2,3,1,3,No,Yes,No,Limited Access
+APP-10323,App K13,Client Reporting,In-house developed,3,2,1,2,0,2,1,1,1,0,No,Yes,No,General
+APP-10324,App L13,Human Resources,In-house developed,2,3,3,1,1,1,1,3,1,2,Yes,No,Yes,Limited Access
+APP-10325,App M13,Corporate Finance,Third-party vendor,2,1,1,2,2,1,0,2,2,2,Yes,No,No,Limited Access
+APP-10326,App N13,Investment Management,In-house developed,2,2,3,2,2,2,1,2,2,2,No,Yes,No,Limited Access
+APP-10327,App O13,Human Resources,In-house developed,3,2,1,0,1,1,1,1,2,1,Yes,Yes,Yes,Limited Access
+APP-10328,App P13,Corporate Finance,Third-party vendor,3,0,0,2,2,2,2,2,1,1,No,No,Yes,General
+APP-10329,App Q13,Compliance & Legal,Third-party vendor,3,2,2,2,2,3,2,3,2,3,Yes,No,Yes,Confidential
+APP-10330,App R13,Client Reporting,Third-party vendor,3,3,2,1,2,3,2,1,2,2,Yes,No,Yes,Confidential
+APP-10331,App S13,Corporate Finance,Third-party vendor,3,1,2,0,2,0,1,1,1,3,No,No,No,Limited Access
+APP-10332,App T13,Asset Servicing,Third-party vendor,2,3,2,2,2,2,2,2,2,3,Yes,No,No,Confidential
+APP-10333,App U13,Human Resources,Third-party vendor,1,2,0,1,1,1,2,1,1,2,No,Yes,No,Limited Access
+APP-10334,App V13,Global Markets,Third-party vendor,3,2,1,1,2,3,2,2,3,2,No,No,No,Confidential
+APP-10335,App W13,Investment Management,In-house developed,2,3,2,3,3,2,2,1,3,3,No,No,No,Confidential
+APP-10336,App X13,Technology Infrastructure,In-house developed,2,1,0,1,2,1,1,1,1,1,No,No,No,Limited Access
+APP-10337,App Y13,Compliance & Legal,In-house developed,2,2,2,2,1,2,3,2,2,3,No,Yes,No,Limited Access
+APP-10338,App Z13,Compliance & Legal,Third-party vendor,2,3,1,1,0,1,1,2,2,3,No,Yes,No,General
+APP-10339,App A14,Investment Management,Third-party vendor,3,2,3,3,2,3,3,1,3,3,No,No,Yes,Limited Access
+APP-10340,App B14,Compliance & Legal,Third-party vendor,3,3,3,3,3,3,2,2,2,3,No,Yes,Yes,Confidential
+APP-10341,App C14,Corporate Finance,In-house developed,3,2,3,3,3,3,3,3,2,3,No,Yes,Yes,Confidential
+APP-10342,App D14,Asset Servicing,In-house developed,3,3,3,2,2,3,3,3,3,3,Yes,No,No,Confidential
+APP-10343,App E14,Client Reporting,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10344,App F14,Corporate Finance,Third-party vendor,3,1,2,3,2,2,2,3,2,2,No,Yes,Yes,Limited Access
+APP-10345,App G14,Corporate Finance,In-house developed,3,2,2,2,3,1,3,1,2,3,Yes,No,No,Confidential
+APP-10346,App H14,Global Markets,In-house developed,2,2,1,2,2,0,2,2,1,3,No,No,Yes,General
+APP-10347,App I14,Human Resources,In-house developed,2,2,1,0,1,2,1,1,0,2,No,No,Yes,Limited Access
+APP-10348,App J14,Investment Management,Third-party vendor,0,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-10349,App K14,Investment Management,Third-party vendor,0,0,0,0,0,0,0,1,0,1,No,Yes,No,General
+APP-10350,App L14,Global Markets,Third-party vendor,3,1,2,3,2,2,1,3,3,2,No,No,No,Limited Access
+APP-10351,App M14,Technology Infrastructure,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,No,Confidential
+APP-10352,App N14,Investment Management,Third-party vendor,2,2,2,1,0,2,3,1,3,1,Yes,No,Yes,Limited Access
+APP-10353,App O14,Human Resources,Third-party vendor,0,0,1,0,0,0,1,0,0,1,No,No,No,General
+APP-10354,App P14,Compliance & Legal,In-house developed,2,2,1,1,1,2,1,2,1,2,Yes,No,No,General
+APP-10355,App Q14,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10356,App R14,Client Reporting,Third-party vendor,3,3,3,2,2,2,2,3,1,3,Yes,No,Yes,Confidential
+APP-10357,App S14,Corporate Finance,In-house developed,3,0,1,2,1,0,1,1,2,2,No,No,No,Limited Access
+APP-10358,App T14,Asset Servicing,Third-party vendor,3,1,3,2,2,0,1,1,1,2,No,Yes,No,Confidential
+APP-10359,App U14,Investment Management,Third-party vendor,2,1,1,2,1,0,2,1,2,2,No,No,No,General
+APP-10360,App V14,Client Reporting,Third-party vendor,2,2,2,2,0,1,2,3,3,1,No,No,No,Limited Access
+APP-10361,App W14,Compliance & Legal,Third-party vendor,3,3,1,2,1,2,2,3,2,2,No,No,No,Limited Access
+APP-10362,App X14,Asset Servicing,Third-party vendor,0,0,0,0,0,0,1,0,0,1,No,Yes,Yes,General
+APP-10363,App Y14,Investment Management,In-house developed,3,2,2,2,0,2,2,3,2,1,No,Yes,No,Confidential
+APP-10364,App Z14,Compliance & Legal,In-house developed,3,3,2,2,3,1,1,2,2,2,Yes,Yes,Yes,Limited Access
+APP-10365,App A15,Corporate Finance,In-house developed,3,3,3,3,3,2,3,2,2,3,No,Yes,Yes,Confidential
+APP-10366,App B15,Investment Management,Third-party vendor,3,2,1,3,0,1,2,2,0,1,No,No,No,General
+APP-10367,App C15,Human Resources,Third-party vendor,2,2,2,2,2,2,2,2,3,2,No,Yes,Yes,Confidential
+APP-10368,App D15,Compliance & Legal,In-house developed,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10369,App E15,Human Resources,In-house developed,3,2,3,3,2,2,2,3,2,3,No,Yes,No,Confidential
+APP-10370,App F15,Investment Management,In-house developed,1,0,0,0,0,1,0,0,0,1,No,No,No,Confidential
+APP-10371,App G15,Corporate Finance,In-house developed,3,1,1,2,2,1,1,3,1,3,No,No,No,Limited Access
+APP-10372,App H15,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-10373,App I15,Corporate Finance,In-house developed,3,3,3,1,2,2,1,3,2,3,No,Yes,Yes,General
+APP-10374,App J15,Client Reporting,In-house developed,2,0,2,1,1,1,2,2,0,2,No,No,No,General
+APP-10375,App K15,Asset Servicing,Third-party vendor,3,3,2,2,1,2,3,3,2,2,No,No,No,Confidential
+APP-10376,App L15,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10377,App M15,Human Resources,In-house developed,3,2,2,3,3,1,3,3,1,3,Yes,Yes,Yes,Confidential
+APP-10378,App N15,Asset Servicing,In-house developed,3,2,2,2,1,1,2,2,2,2,No,No,No,General
+APP-10379,App O15,Asset Servicing,In-house developed,1,0,0,0,0,0,1,0,1,0,No,Yes,No,General
+APP-10380,App P15,Corporate Finance,Third-party vendor,2,3,2,2,1,2,2,2,1,3,No,Yes,Yes,Limited Access
+APP-10381,App Q15,Client Reporting,In-house developed,1,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-10382,App R15,Corporate Finance,In-house developed,1,2,0,1,2,0,2,1,2,1,No,Yes,No,Limited Access
+APP-10383,App S15,Global Markets,In-house developed,1,1,1,2,1,2,2,2,2,2,No,No,Yes,General
+APP-10384,App T15,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10385,App U15,Client Reporting,Third-party vendor,2,2,2,2,1,2,2,2,2,2,No,No,No,Limited Access
+APP-10386,App V15,Human Resources,Third-party vendor,2,1,1,2,1,2,1,0,2,1,No,No,No,Limited Access
+APP-10387,App W15,Investment Management,Third-party vendor,0,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-10388,App X15,Technology Infrastructure,Third-party vendor,3,2,1,3,2,1,2,1,3,3,No,No,No,Confidential
+APP-10389,App Y15,Asset Servicing,In-house developed,2,1,3,2,1,1,2,2,2,2,No,Yes,No,Limited Access
+APP-10390,App Z15,Human Resources,Third-party vendor,0,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-10391,App A16,Global Markets,Third-party vendor,3,2,2,1,3,2,3,2,2,3,No,Yes,Yes,Limited Access
+APP-10392,App B16,Investment Management,Third-party vendor,2,2,1,2,1,1,2,2,1,2,No,Yes,No,Limited Access
+APP-10393,App C16,Corporate Finance,Third-party vendor,2,2,2,3,2,2,2,3,2,3,No,No,No,Confidential
+APP-10394,App D16,Client Reporting,Third-party vendor,2,1,2,1,1,2,2,2,2,2,No,Yes,No,Confidential
+APP-10395,App E16,Technology Infrastructure,Third-party vendor,3,3,2,1,1,0,2,3,3,3,No,No,Yes,Confidential
+APP-10396,App F16,Compliance & Legal,Third-party vendor,3,2,2,3,2,2,1,2,2,2,No,No,Yes,Confidential
+APP-10397,App G16,Investment Management,Third-party vendor,2,1,0,2,2,0,2,1,1,2,No,No,Yes,Confidential
+APP-10398,App H16,Human Resources,In-house developed,3,3,1,3,1,2,1,3,3,3,No,No,Yes,Confidential
+APP-10399,App I16,Investment Management,Third-party vendor,2,2,2,2,3,3,2,3,1,1,No,Yes,No,General
+APP-10400,App J16,Human Resources,In-house developed,3,3,3,2,1,2,2,2,2,1,Yes,No,No,Limited Access
+APP-10401,App K16,Human Resources,In-house developed,1,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-10402,App L16,Asset Servicing,In-house developed,1,2,1,1,1,2,2,2,2,1,No,No,No,General
+APP-10403,App M16,Compliance & Legal,Third-party vendor,3,2,1,2,0,1,2,2,2,3,Yes,No,Yes,Limited Access
+APP-10404,App N16,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10405,App O16,Technology Infrastructure,In-house developed,1,0,0,1,0,0,0,0,0,1,No,No,No,Limited Access
+APP-10406,App P16,Client Reporting,Third-party vendor,3,2,2,1,2,1,3,1,2,3,Yes,No,No,Confidential
+APP-10407,App Q16,Human Resources,Third-party vendor,2,1,2,1,0,1,2,1,3,1,Yes,No,Yes,General
+APP-10408,App R16,Compliance & Legal,Third-party vendor,2,2,1,2,3,1,3,2,2,3,No,No,No,Confidential
+APP-10409,App S16,Compliance & Legal,In-house developed,0,0,0,0,0,0,0,1,0,0,No,No,No,Limited Access
+APP-10410,App T16,Global Markets,Third-party vendor,3,2,2,1,2,2,3,2,1,2,No,Yes,No,Confidential
+APP-10411,App U16,Client Reporting,In-house developed,1,0,1,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10412,App V16,Corporate Finance,In-house developed,3,3,2,2,2,2,2,2,1,2,No,No,Yes,Confidential
+APP-10413,App W16,Investment Management,In-house developed,3,2,2,1,2,2,2,2,2,3,Yes,Yes,Yes,Confidential
+APP-10414,App X16,Compliance & Legal,In-house developed,2,2,2,2,1,2,2,3,1,3,Yes,No,Yes,General
+APP-10415,App Y16,Technology Infrastructure,In-house developed,2,1,2,2,1,1,1,1,1,1,No,No,No,General
+APP-10416,App Z16,Investment Management,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10417,App A17,Corporate Finance,Third-party vendor,3,3,3,3,0,1,3,2,3,3,No,No,Yes,Confidential
+APP-10418,App B17,Corporate Finance,In-house developed,3,2,3,2,1,1,1,1,0,2,No,No,Yes,Limited Access
+APP-10419,App C17,Client Reporting,In-house developed,0,0,0,1,0,0,0,0,0,1,No,Yes,No,General
+APP-10420,App D17,Corporate Finance,Third-party vendor,2,2,0,3,2,0,2,1,2,2,No,No,No,Limited Access
+APP-10421,App E17,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10422,App F17,Asset Servicing,Third-party vendor,3,1,0,2,1,1,0,0,1,1,No,No,No,Limited Access
+APP-10423,App G17,Human Resources,Third-party vendor,3,2,1,2,3,1,2,2,1,3,No,Yes,Yes,General
+APP-10424,App H17,Technology Infrastructure,In-house developed,3,2,2,2,2,1,2,2,2,3,Yes,No,No,Limited Access
+APP-10425,App I17,Asset Servicing,In-house developed,1,1,0,1,0,1,2,1,1,1,No,No,No,Limited Access
+APP-10426,App J17,Human Resources,In-house developed,2,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10427,App K17,Global Markets,In-house developed,1,1,2,3,1,2,2,2,2,2,Yes,No,No,Limited Access
+APP-10428,App L17,Human Resources,Third-party vendor,0,0,0,0,0,0,0,1,0,1,No,No,No,Limited Access
+APP-10429,App M17,Client Reporting,Third-party vendor,3,3,2,2,2,3,3,3,2,3,No,Yes,Yes,Confidential
+APP-10430,App N17,Human Resources,Third-party vendor,3,2,3,3,2,1,2,3,3,2,No,No,No,Limited Access
+APP-10431,App O17,Asset Servicing,Third-party vendor,3,2,1,2,1,1,3,2,3,3,No,No,Yes,Confidential
+APP-10432,App P17,Global Markets,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10433,App Q17,Client Reporting,Third-party vendor,1,0,0,1,0,0,0,0,1,1,No,Yes,No,General
+APP-10434,App R17,Client Reporting,In-house developed,3,3,3,3,2,3,2,3,3,3,No,No,Yes,Confidential
+APP-10435,App S17,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-10436,App T17,Investment Management,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10437,App U17,Global Markets,In-house developed,3,1,1,2,3,2,2,2,1,2,Yes,No,No,General
+APP-10438,App V17,Compliance & Legal,Third-party vendor,2,2,2,2,2,0,2,2,1,2,Yes,No,No,General
+APP-10439,App W17,Compliance & Legal,Third-party vendor,2,1,1,2,1,0,2,2,1,1,No,No,No,General
+APP-10440,App X17,Investment Management,Third-party vendor,3,1,1,0,1,1,1,2,0,2,Yes,No,Yes,General
+APP-10441,App Y17,Investment Management,In-house developed,3,2,2,3,2,1,2,3,3,3,No,No,Yes,Limited Access
+APP-10442,App Z17,Corporate Finance,In-house developed,2,2,1,2,1,1,3,2,2,2,No,No,No,Limited Access
+APP-10443,App A18,Global Markets,In-house developed,3,2,1,1,3,2,2,2,2,3,No,No,No,Confidential
+APP-10444,App B18,Asset Servicing,Third-party vendor,2,2,1,1,2,0,2,1,0,2,No,No,No,General
+APP-10445,App C18,Client Reporting,In-house developed,2,2,0,2,0,2,1,2,2,2,No,No,No,Confidential
+APP-10446,App D18,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,0,1,0,No,No,No,Limited Access
+APP-10447,App E18,Human Resources,Third-party vendor,2,2,1,3,3,1,2,2,3,2,Yes,Yes,Yes,Confidential
+APP-10448,App F18,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10449,App G18,Corporate Finance,Third-party vendor,3,1,2,1,2,2,1,2,2,3,No,No,No,General
+APP-10450,App H18,Investment Management,In-house developed,3,3,2,3,1,3,2,3,2,1,No,No,No,Confidential
+APP-10451,App I18,Client Reporting,In-house developed,3,3,2,3,1,3,2,3,3,3,Yes,Yes,No,Limited Access
+APP-10452,App J18,Corporate Finance,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10453,App K18,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,Yes,Limited Access
+APP-10454,App L18,Technology Infrastructure,In-house developed,3,3,1,3,2,1,2,3,2,2,No,No,No,Confidential
+APP-10455,App M18,Investment Management,In-house developed,2,2,1,0,1,0,2,1,0,2,No,Yes,No,Limited Access
+APP-10456,App N18,Client Reporting,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10457,App O18,Corporate Finance,In-house developed,3,2,3,3,2,2,3,3,3,2,No,Yes,Yes,Confidential
+APP-10458,App P18,Client Reporting,In-house developed,3,3,2,2,3,3,3,3,2,2,Yes,No,Yes,Limited Access
+APP-10459,App Q18,Client Reporting,Third-party vendor,1,1,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10460,App R18,Human Resources,In-house developed,1,0,1,0,0,0,0,1,0,1,No,No,No,General
+APP-10461,App S18,Client Reporting,Third-party vendor,3,1,3,1,2,3,1,1,2,3,Yes,Yes,No,Limited Access
+APP-10462,App T18,Corporate Finance,In-house developed,3,0,2,0,1,1,2,2,1,1,No,No,No,Confidential
+APP-10463,App U18,Technology Infrastructure,In-house developed,3,2,1,3,2,2,3,3,2,3,Yes,No,Yes,Confidential
+APP-10464,App V18,Compliance & Legal,In-house developed,2,3,1,2,1,0,1,1,2,2,No,No,Yes,Limited Access
+APP-10465,App W18,Corporate Finance,Third-party vendor,0,1,0,0,0,0,0,1,1,0,Yes,No,No,General
+APP-10466,App X18,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10467,App Y18,Asset Servicing,Third-party vendor,2,1,2,2,1,1,1,2,1,1,Yes,No,No,General
+APP-10468,App Z18,Human Resources,In-house developed,2,2,1,3,1,2,2,1,2,2,No,Yes,Yes,Confidential
+APP-10469,App A19,Corporate Finance,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10470,App B19,Global Markets,In-house developed,2,1,1,2,0,1,2,2,2,1,No,No,Yes,General
+APP-10471,App C19,Corporate Finance,Third-party vendor,3,2,2,2,0,0,1,0,2,1,No,Yes,No,Limited Access
+APP-10472,App D19,Human Resources,In-house developed,2,2,2,2,1,1,2,3,3,2,Yes,Yes,Yes,Limited Access
+APP-10473,App E19,Technology Infrastructure,Third-party vendor,0,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-10474,App F19,Compliance & Legal,Third-party vendor,2,2,2,2,2,2,3,3,3,3,No,Yes,Yes,Confidential
+APP-10475,App G19,Investment Management,In-house developed,1,2,1,2,0,1,0,3,0,2,No,No,No,General
+APP-10476,App H19,Client Reporting,Third-party vendor,3,2,2,2,0,2,3,3,3,2,No,Yes,Yes,Limited Access
+APP-10477,App I19,Global Markets,In-house developed,3,2,3,2,2,2,2,2,2,3,No,No,Yes,Confidential
+APP-10478,App J19,Investment Management,In-house developed,3,3,2,3,2,3,3,3,2,2,No,Yes,Yes,Confidential
+APP-10479,App K19,Asset Servicing,Third-party vendor,2,2,1,2,2,1,1,2,1,1,No,No,No,Confidential
+APP-10480,App L19,Technology Infrastructure,Third-party vendor,2,3,2,2,3,2,2,2,2,3,No,Yes,No,General
+APP-10481,App M19,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10482,App N19,Corporate Finance,In-house developed,1,1,1,3,1,1,1,1,1,2,No,No,No,Limited Access
+APP-10483,App O19,Human Resources,Third-party vendor,2,0,0,0,0,0,1,1,0,1,No,No,No,Limited Access
+APP-10484,App P19,Global Markets,In-house developed,3,1,1,2,1,1,2,2,1,1,Yes,No,No,Limited Access
+APP-10485,App Q19,Asset Servicing,Third-party vendor,0,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-10486,App R19,Technology Infrastructure,Third-party vendor,2,3,3,3,2,2,3,3,3,3,Yes,Yes,No,Limited Access
+APP-10487,App S19,Global Markets,In-house developed,1,0,0,1,0,0,1,1,0,0,No,No,No,Limited Access
+APP-10488,App T19,Asset Servicing,Third-party vendor,1,2,2,2,1,0,3,2,2,3,No,No,No,General
+APP-10489,App U19,Technology Infrastructure,Third-party vendor,2,2,2,1,2,2,1,3,1,3,No,Yes,Yes,Limited Access
+APP-10490,App V19,Corporate Finance,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10491,App W19,Technology Infrastructure,Third-party vendor,3,2,3,1,3,1,2,2,2,3,Yes,Yes,Yes,Limited Access
+APP-10492,App X19,Corporate Finance,Third-party vendor,2,3,1,1,0,0,1,1,1,1,Yes,Yes,No,General
+APP-10493,App Y19,Technology Infrastructure,Third-party vendor,2,3,2,2,1,2,2,3,1,2,Yes,No,No,Confidential
+APP-10494,App Z19,Client Reporting,In-house developed,3,3,2,3,2,2,2,3,2,3,No,No,Yes,Confidential
+APP-10495,App A20,Asset Servicing,In-house developed,3,2,1,2,3,2,2,2,3,3,No,No,No,Limited Access
+APP-10496,App B20,Global Markets,Third-party vendor,2,3,2,1,2,0,2,3,2,3,Yes,Yes,No,General
+APP-10497,App C20,Technology Infrastructure,In-house developed,3,2,1,3,1,2,2,3,3,2,No,Yes,No,Confidential
+APP-10498,App D20,Technology Infrastructure,In-house developed,2,1,1,2,1,1,1,1,3,1,Yes,No,No,Confidential
+APP-10499,App E20,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,Confidential
+APP-10500,App F20,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10501,App G20,Compliance & Legal,Third-party vendor,3,1,3,2,2,3,3,3,3,2,Yes,No,No,Limited Access
+APP-10502,App H20,Client Reporting,In-house developed,3,1,2,2,2,0,2,2,2,2,No,No,No,General
+APP-10503,App I20,Compliance & Legal,Third-party vendor,3,3,2,1,3,1,2,3,2,2,Yes,No,Yes,Confidential
+APP-10504,App J20,Client Reporting,Third-party vendor,2,1,2,2,0,1,2,2,3,2,No,No,No,Limited Access
+APP-10505,App K20,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10506,App L20,Corporate Finance,Third-party vendor,3,2,1,1,1,1,1,2,1,2,No,Yes,No,General
+APP-10507,App M20,Human Resources,In-house developed,2,0,2,2,1,1,2,2,1,1,No,No,No,General
+APP-10508,App N20,Compliance & Legal,Third-party vendor,0,0,0,0,0,0,0,0,1,0,No,No,No,Limited Access
+APP-10509,App O20,Technology Infrastructure,In-house developed,1,2,1,1,2,3,1,1,1,3,No,No,No,Limited Access
+APP-10510,App P20,Human Resources,Third-party vendor,2,1,2,2,2,2,2,2,3,3,No,Yes,Yes,Limited Access
+APP-10511,App Q20,Asset Servicing,In-house developed,2,1,2,1,0,0,2,1,1,2,No,Yes,No,General
+APP-10512,App R20,Technology Infrastructure,Third-party vendor,3,1,1,2,0,0,1,2,2,2,No,No,No,Limited Access
+APP-10513,App S20,Compliance & Legal,In-house developed,3,2,3,2,2,3,3,2,3,3,No,Yes,No,Confidential
+APP-10514,App T20,Investment Management,In-house developed,0,0,0,0,0,0,0,0,0,2,No,No,No,General
+APP-10515,App U20,Asset Servicing,Third-party vendor,2,1,2,2,1,0,1,2,1,2,No,No,No,General
+APP-10516,App V20,Investment Management,In-house developed,3,2,3,3,2,2,3,3,3,1,No,Yes,Yes,Confidential
+APP-10517,App W20,Global Markets,In-house developed,2,2,2,2,1,2,2,1,2,2,No,No,No,General
+APP-10518,App X20,Investment Management,In-house developed,3,3,2,1,1,2,2,1,2,1,No,Yes,Yes,Limited Access
+APP-10519,App Y20,Asset Servicing,In-house developed,3,2,1,0,0,1,1,1,1,2,No,No,No,General
+APP-10520,App Z20,Technology Infrastructure,In-house developed,1,0,1,0,0,0,0,1,0,0,No,No,No,General
+APP-10521,App A21,Technology Infrastructure,Third-party vendor,3,2,2,2,1,1,3,1,2,3,No,No,Yes,Limited Access
+APP-10522,App B21,Client Reporting,Third-party vendor,3,2,3,3,2,2,3,3,3,2,Yes,Yes,Yes,Confidential
+APP-10523,App C21,Asset Servicing,In-house developed,3,2,2,3,3,3,3,2,3,2,No,Yes,Yes,Confidential
+APP-10524,App D21,Global Markets,Third-party vendor,2,2,3,2,2,2,3,1,2,1,Yes,No,No,Limited Access
+APP-10525,App E21,Client Reporting,Third-party vendor,2,2,0,2,1,1,2,2,2,2,No,No,Yes,General
+APP-10526,App F21,Asset Servicing,Third-party vendor,3,3,2,2,1,2,2,2,3,2,No,No,No,Limited Access
+APP-10527,App G21,Investment Management,In-house developed,3,3,2,3,2,3,3,2,3,3,No,Yes,No,Confidential
+APP-10528,App H21,Investment Management,In-house developed,3,2,2,3,2,2,2,3,3,3,No,Yes,No,Confidential
+APP-10529,App I21,Investment Management,Third-party vendor,3,2,1,2,2,1,1,2,2,1,No,No,No,General
+APP-10530,App J21,Corporate Finance,Third-party vendor,3,3,2,3,2,2,2,3,3,3,No,Yes,Yes,Confidential
+APP-10531,App K21,Asset Servicing,In-house developed,3,2,1,2,1,1,2,2,3,3,No,No,No,Confidential
+APP-10532,App L21,Client Reporting,Third-party vendor,3,3,3,2,3,3,2,3,3,3,No,Yes,No,General
+APP-10533,App M21,Corporate Finance,In-house developed,0,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-10534,App N21,Client Reporting,Third-party vendor,3,3,3,2,2,2,3,3,3,2,Yes,No,Yes,Limited Access
+APP-10535,App O21,Asset Servicing,In-house developed,2,3,3,2,1,1,2,3,1,2,Yes,No,Yes,Limited Access
+APP-10536,App P21,Technology Infrastructure,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10537,App Q21,Human Resources,Third-party vendor,1,1,1,2,1,2,1,1,1,1,Yes,No,No,Confidential
+APP-10538,App R21,Global Markets,Third-party vendor,1,0,1,0,0,0,0,1,0,1,No,No,No,General
+APP-10539,App S21,Human Resources,In-house developed,3,2,2,3,1,1,2,2,2,2,Yes,No,No,Limited Access
+APP-10540,App T21,Global Markets,Third-party vendor,2,3,2,2,2,2,2,2,2,2,No,No,No,Confidential
+APP-10541,App U21,Global Markets,In-house developed,3,3,0,3,1,0,2,2,1,3,Yes,No,No,Confidential
+APP-10542,App V21,Asset Servicing,In-house developed,3,3,3,2,2,3,3,3,1,2,No,Yes,No,Limited Access
+APP-10543,App W21,Corporate Finance,Third-party vendor,3,3,2,2,2,2,3,3,1,2,No,No,No,Limited Access
+APP-10544,App X21,Corporate Finance,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,Yes,Confidential
+APP-10545,App Y21,Human Resources,Third-party vendor,3,3,1,2,1,2,2,2,2,2,Yes,Yes,No,General
+APP-10546,App Z21,Global Markets,In-house developed,2,2,2,1,2,2,1,2,0,1,No,Yes,Yes,Limited Access
+APP-10547,App A22,Asset Servicing,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10548,App B22,Corporate Finance,Third-party vendor,2,3,1,0,0,2,0,2,1,1,No,No,No,Limited Access
+APP-10549,App C22,Investment Management,In-house developed,3,1,0,2,1,0,2,1,1,1,No,Yes,Yes,Confidential
+APP-10550,App D22,Investment Management,In-house developed,2,2,2,3,2,2,1,2,3,3,Yes,No,Yes,Confidential
+APP-10551,App E22,Compliance & Legal,In-house developed,3,3,2,3,2,2,2,3,2,2,Yes,Yes,Yes,Confidential
+APP-10552,App F22,Asset Servicing,In-house developed,1,0,0,0,0,0,1,0,0,0,No,No,Yes,General
+APP-10553,App G22,Client Reporting,Third-party vendor,1,2,1,1,1,0,2,1,0,2,No,No,No,Limited Access
+APP-10554,App H22,Global Markets,Third-party vendor,3,2,3,2,2,2,1,3,2,1,No,No,No,Confidential
+APP-10555,App I22,Global Markets,In-house developed,3,1,1,2,2,0,1,1,3,2,No,Yes,No,Limited Access
+APP-10556,App J22,Global Markets,In-house developed,3,2,3,3,1,1,1,2,2,2,Yes,No,No,Confidential
+APP-10557,App K22,Asset Servicing,Third-party vendor,3,3,2,3,2,3,1,3,1,2,No,No,Yes,Limited Access
+APP-10558,App L22,Client Reporting,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10559,App M22,Asset Servicing,In-house developed,2,2,0,2,1,0,2,2,3,2,Yes,No,Yes,General
+APP-10560,App N22,Global Markets,Third-party vendor,0,0,3,2,1,1,1,2,0,1,No,No,No,General
+APP-10561,App O22,Compliance & Legal,In-house developed,3,2,3,3,3,1,3,2,2,3,No,Yes,No,Confidential
+APP-10562,App P22,Human Resources,In-house developed,2,1,1,2,1,2,2,1,1,3,No,No,No,Confidential
+APP-10563,App Q22,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10564,App R22,Technology Infrastructure,Third-party vendor,3,2,2,1,3,0,2,3,1,3,Yes,No,No,Confidential
+APP-10565,App S22,Global Markets,In-house developed,2,2,1,2,0,2,1,1,1,3,No,No,No,Limited Access
+APP-10566,App T22,Human Resources,Third-party vendor,1,2,1,1,0,1,1,2,1,2,Yes,No,No,Limited Access
+APP-10567,App U22,Compliance & Legal,In-house developed,3,3,2,2,2,2,3,3,3,2,Yes,Yes,Yes,Confidential
+APP-10568,App V22,Corporate Finance,Third-party vendor,3,1,2,3,0,0,2,1,1,3,Yes,Yes,No,Confidential
+APP-10569,App W22,Human Resources,In-house developed,2,2,3,1,1,1,1,2,2,2,Yes,No,No,Confidential
+APP-10570,App X22,Compliance & Legal,In-house developed,3,2,3,3,2,1,3,3,2,3,Yes,Yes,No,Confidential
+APP-10571,App Y22,Investment Management,In-house developed,3,3,3,1,1,2,1,2,2,2,No,No,Yes,Confidential
+APP-10572,App Z22,Compliance & Legal,Third-party vendor,3,2,2,2,1,2,3,3,2,2,No,No,No,Limited Access
+APP-10573,App A23,Client Reporting,Third-party vendor,2,2,1,1,2,1,0,2,2,3,Yes,Yes,Yes,Confidential
+APP-10574,App B23,Human Resources,Third-party vendor,2,2,2,1,2,2,1,3,2,3,No,Yes,No,Limited Access
+APP-10575,App C23,Corporate Finance,In-house developed,2,1,1,1,2,0,1,2,2,2,No,Yes,Yes,General
+APP-10576,App D23,Asset Servicing,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,Yes,Limited Access
+APP-10577,App E23,Compliance & Legal,Third-party vendor,2,2,1,1,1,2,3,1,0,2,No,No,Yes,Limited Access
+APP-10578,App F23,Investment Management,In-house developed,1,0,1,0,0,0,0,0,0,1,No,No,No,General
+APP-10579,App G23,Client Reporting,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10580,App H23,Asset Servicing,Third-party vendor,3,2,3,1,2,2,2,2,1,1,Yes,No,No,Limited Access
+APP-10581,App I23,Human Resources,In-house developed,3,2,1,3,2,0,2,1,2,3,No,No,No,Limited Access
+APP-10582,App J23,Investment Management,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10583,App K23,Global Markets,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10584,App L23,Compliance & Legal,Third-party vendor,3,1,1,2,2,1,3,2,3,2,No,No,Yes,Confidential
+APP-10585,App M23,Investment Management,In-house developed,3,2,1,1,0,0,1,1,1,3,Yes,No,No,General
+APP-10586,App N23,Investment Management,Third-party vendor,3,2,2,3,1,1,3,2,1,2,No,No,No,General
+APP-10587,App O23,Corporate Finance,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10588,App P23,Corporate Finance,In-house developed,3,2,3,3,2,1,2,1,2,3,Yes,No,Yes,Confidential
+APP-10589,App Q23,Asset Servicing,In-house developed,3,2,0,2,3,1,2,2,1,1,Yes,No,Yes,Confidential
+APP-10590,App R23,Corporate Finance,Third-party vendor,2,1,1,1,1,0,2,2,2,1,No,No,No,General
+APP-10591,App S23,Global Markets,In-house developed,2,2,1,1,1,1,1,2,0,2,No,No,Yes,General
+APP-10592,App T23,Compliance & Legal,In-house developed,3,3,2,2,2,2,3,3,1,2,No,Yes,No,Limited Access
+APP-10593,App U23,Investment Management,In-house developed,3,2,3,2,3,2,2,3,2,3,No,Yes,Yes,Confidential
+APP-10594,App V23,Asset Servicing,In-house developed,0,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-10595,App W23,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,0,1,0,No,No,No,General
+APP-10596,App X23,Compliance & Legal,Third-party vendor,1,0,0,0,0,0,1,0,0,0,No,No,No,Limited Access
+APP-10597,App Y23,Client Reporting,In-house developed,3,2,2,2,2,3,3,2,1,3,Yes,No,No,Limited Access
+APP-10598,App Z23,Human Resources,In-house developed,2,2,1,2,2,2,2,2,2,1,No,Yes,No,Confidential
+APP-10599,App A24,Global Markets,In-house developed,3,1,1,2,1,1,2,3,2,3,No,Yes,Yes,Confidential
+APP-10600,App B24,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10601,App C24,Compliance & Legal,In-house developed,2,2,2,1,1,2,2,2,3,1,Yes,No,No,Limited Access
+APP-10602,App D24,Asset Servicing,In-house developed,3,2,3,3,1,2,2,3,3,3,Yes,No,No,Limited Access
+APP-10603,App E24,Compliance & Legal,Third-party vendor,1,1,1,1,1,1,1,2,1,2,No,Yes,No,Confidential
+APP-10604,App F24,Client Reporting,Third-party vendor,3,2,2,1,1,2,2,1,1,2,No,No,No,General
+APP-10605,App G24,Corporate Finance,In-house developed,3,1,2,3,3,0,2,3,2,3,No,No,No,Confidential
+APP-10606,App H24,Investment Management,In-house developed,2,2,1,1,0,1,2,2,2,2,No,Yes,Yes,Limited Access
+APP-10607,App I24,Asset Servicing,Third-party vendor,3,2,2,2,3,1,2,2,2,2,No,No,No,Confidential
+APP-10608,App J24,Asset Servicing,Third-party vendor,1,1,0,1,0,0,0,0,0,0,No,Yes,No,General
+APP-10609,App K24,Client Reporting,Third-party vendor,3,2,3,2,1,2,3,1,2,2,No,Yes,No,General
+APP-10610,App L24,Human Resources,Third-party vendor,2,3,3,3,2,2,1,2,3,2,No,No,No,General
+APP-10611,App M24,Compliance & Legal,In-house developed,3,2,3,3,1,3,2,2,3,2,No,Yes,Yes,Limited Access
+APP-10612,App N24,Global Markets,In-house developed,1,0,0,0,0,0,0,1,1,0,No,No,No,General
+APP-10613,App O24,Investment Management,In-house developed,3,3,3,2,3,1,3,3,2,3,Yes,No,No,Confidential
+APP-10614,App P24,Technology Infrastructure,Third-party vendor,3,2,2,2,2,2,3,3,1,1,No,Yes,Yes,Limited Access
+APP-10615,App Q24,Compliance & Legal,In-house developed,3,2,1,2,2,2,3,3,2,3,No,No,No,Limited Access
+APP-10616,App R24,Corporate Finance,In-house developed,3,2,1,2,2,2,2,2,3,2,No,No,No,General
+APP-10617,App S24,Global Markets,In-house developed,2,1,1,2,1,1,3,2,1,2,No,No,No,Limited Access
+APP-10618,App T24,Client Reporting,Third-party vendor,3,2,2,2,1,3,3,2,2,2,No,No,No,Limited Access
+APP-10619,App U24,Human Resources,In-house developed,2,3,1,1,0,0,2,0,1,2,No,No,No,General
+APP-10620,App V24,Investment Management,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10621,App W24,Client Reporting,In-house developed,3,2,1,1,1,3,2,2,1,2,Yes,No,No,Limited Access
+APP-10622,App X24,Compliance & Legal,In-house developed,3,3,1,2,1,3,2,1,2,1,No,No,No,Limited Access
+APP-10623,App Y24,Global Markets,Third-party vendor,3,2,1,3,1,3,1,3,1,2,No,Yes,No,Confidential
+APP-10624,App Z24,Compliance & Legal,In-house developed,2,1,1,1,1,1,1,2,0,1,No,No,No,Limited Access
+APP-10625,App A25,Corporate Finance,In-house developed,2,3,2,1,1,2,2,3,2,3,No,No,No,Limited Access
+APP-10626,App B25,Investment Management,Third-party vendor,3,2,2,2,3,1,3,2,2,2,No,Yes,No,Limited Access
+APP-10627,App C25,Investment Management,In-house developed,3,2,1,2,1,1,2,0,1,3,No,No,Yes,General
+APP-10628,App D25,Asset Servicing,In-house developed,3,2,2,2,1,1,3,1,1,3,No,No,Yes,Limited Access
+APP-10629,App E25,Client Reporting,Third-party vendor,3,3,3,2,3,2,3,2,2,2,Yes,Yes,No,General
+APP-10630,App F25,Compliance & Legal,In-house developed,2,2,1,2,0,1,1,2,3,1,No,No,Yes,Limited Access
+APP-10631,App G25,Client Reporting,In-house developed,3,0,2,3,0,1,1,1,1,2,No,No,No,Limited Access
+APP-10632,App H25,Technology Infrastructure,Third-party vendor,3,3,2,2,1,1,3,1,2,2,No,Yes,No,Limited Access
+APP-10633,App I25,Asset Servicing,Third-party vendor,3,2,3,2,2,2,3,2,2,2,Yes,Yes,Yes,Limited Access
+APP-10634,App J25,Corporate Finance,Third-party vendor,2,2,0,3,2,2,2,2,3,2,No,No,No,Limited Access
+APP-10635,App K25,Corporate Finance,In-house developed,3,3,2,2,2,2,3,3,2,3,No,Yes,No,Confidential
+APP-10636,App L25,Asset Servicing,Third-party vendor,3,3,2,3,3,3,3,2,2,3,Yes,No,Yes,Confidential
+APP-10637,App M25,Human Resources,Third-party vendor,2,2,1,2,3,2,1,2,2,3,No,No,No,Limited Access
+APP-10638,App N25,Global Markets,Third-party vendor,3,1,3,2,1,1,2,3,1,2,Yes,No,No,Limited Access
+APP-10639,App O25,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10640,App P25,Human Resources,Third-party vendor,3,2,2,1,0,2,1,2,2,1,No,Yes,No,General
+APP-10641,App Q25,Technology Infrastructure,In-house developed,3,3,2,2,2,2,2,2,1,1,Yes,No,Yes,Confidential
+APP-10642,App R25,Technology Infrastructure,Third-party vendor,0,1,1,2,0,1,3,2,1,1,Yes,No,Yes,Limited Access
+APP-10643,App S25,Asset Servicing,Third-party vendor,1,0,1,0,0,0,0,0,0,1,No,No,No,General
+APP-10644,App T25,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10645,App U25,Investment Management,In-house developed,1,1,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10646,App V25,Client Reporting,In-house developed,3,3,1,1,1,1,1,3,1,3,No,No,Yes,Limited Access
+APP-10647,App W25,Corporate Finance,Third-party vendor,3,2,3,3,2,2,1,3,2,3,No,Yes,No,Confidential
+APP-10648,App X25,Corporate Finance,In-house developed,2,1,2,1,1,1,2,2,1,3,Yes,No,No,Limited Access
+APP-10649,App Y25,Technology Infrastructure,In-house developed,3,2,3,3,2,1,2,2,2,3,No,No,No,Limited Access
+APP-10650,App Z25,Global Markets,Third-party vendor,1,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-10651,App A26,Asset Servicing,Third-party vendor,3,1,2,3,2,1,2,2,2,2,No,No,No,Limited Access
+APP-10652,App B26,Asset Servicing,Third-party vendor,3,3,2,3,2,2,2,3,3,3,Yes,Yes,Yes,Limited Access
+APP-10653,App C26,Human Resources,Third-party vendor,3,2,2,1,1,1,2,2,1,1,No,Yes,No,Limited Access
+APP-10654,App D26,Client Reporting,Third-party vendor,2,0,0,1,2,2,0,2,1,1,No,No,No,General
+APP-10655,App E26,Human Resources,In-house developed,3,3,3,1,2,3,3,2,3,2,Yes,Yes,Yes,General
+APP-10656,App F26,Global Markets,In-house developed,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10657,App G26,Compliance & Legal,In-house developed,3,3,3,3,3,2,3,3,3,3,Yes,Yes,No,Confidential
+APP-10658,App H26,Compliance & Legal,Third-party vendor,3,3,2,2,2,2,2,3,2,3,Yes,Yes,No,Confidential
+APP-10659,App I26,Global Markets,Third-party vendor,2,2,3,3,2,2,2,3,3,3,No,No,Yes,Confidential
+APP-10660,App J26,Client Reporting,In-house developed,3,3,2,3,1,2,3,2,1,3,Yes,Yes,No,Confidential
+APP-10661,App K26,Corporate Finance,In-house developed,3,0,1,1,2,0,1,3,1,0,No,No,No,General
+APP-10662,App L26,Compliance & Legal,In-house developed,3,2,3,2,2,1,2,3,2,3,No,No,Yes,Limited Access
+APP-10663,App M26,Compliance & Legal,Third-party vendor,1,0,1,3,2,0,2,1,1,0,No,No,No,Confidential
+APP-10664,App N26,Technology Infrastructure,In-house developed,3,1,1,1,1,1,1,0,2,2,No,No,No,Limited Access
+APP-10665,App O26,Compliance & Legal,In-house developed,3,2,2,3,3,3,3,3,2,3,No,No,Yes,Limited Access
+APP-10666,App P26,Asset Servicing,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10667,App Q26,Technology Infrastructure,In-house developed,2,1,1,1,0,1,2,2,1,2,No,No,No,Limited Access
+APP-10668,App R26,Asset Servicing,Third-party vendor,3,2,2,3,2,2,2,3,2,3,No,Yes,Yes,Confidential
+APP-10669,App S26,Asset Servicing,In-house developed,3,2,3,3,3,2,2,3,3,2,No,No,No,Limited Access
+APP-10670,App T26,Human Resources,Third-party vendor,2,2,2,2,2,1,1,0,1,2,No,Yes,No,General
+APP-10671,App U26,Compliance & Legal,Third-party vendor,3,2,2,3,2,2,2,2,2,2,No,Yes,Yes,Confidential
+APP-10672,App V26,Compliance & Legal,In-house developed,3,2,3,3,2,1,3,3,2,3,Yes,No,Yes,Limited Access
+APP-10673,App W26,Asset Servicing,In-house developed,2,2,2,2,0,2,3,2,2,2,Yes,No,No,Limited Access
+APP-10674,App X26,Client Reporting,In-house developed,2,1,1,2,0,1,2,2,2,1,No,Yes,No,General
+APP-10675,App Y26,Investment Management,In-house developed,2,3,1,0,0,2,1,2,2,1,No,No,No,General
+APP-10676,App Z26,Asset Servicing,Third-party vendor,2,0,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-10677,App A27,Human Resources,In-house developed,2,1,2,1,0,0,1,1,2,1,No,Yes,No,Confidential
+APP-10678,App B27,Global Markets,In-house developed,2,1,0,2,1,1,2,2,1,2,No,No,No,General
+APP-10679,App C27,Investment Management,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-10680,App D27,Global Markets,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10681,App E27,Compliance & Legal,Third-party vendor,3,1,2,2,1,0,1,0,1,3,No,No,No,General
+APP-10682,App F27,Compliance & Legal,In-house developed,3,1,0,2,1,1,2,2,2,1,No,No,No,Confidential
+APP-10683,App G27,Client Reporting,In-house developed,3,1,2,2,3,3,2,2,2,3,Yes,Yes,Yes,General
+APP-10684,App H27,Client Reporting,Third-party vendor,2,2,2,2,2,2,2,3,3,3,Yes,Yes,No,Limited Access
+APP-10685,App I27,Asset Servicing,In-house developed,2,1,1,1,0,1,1,1,1,3,No,No,No,Limited Access
+APP-10686,App J27,Global Markets,In-house developed,3,3,2,3,3,3,2,3,2,3,No,No,Yes,Limited Access
+APP-10687,App K27,Client Reporting,In-house developed,3,3,2,3,2,1,3,2,1,3,No,Yes,No,Limited Access
+APP-10688,App L27,Asset Servicing,Third-party vendor,3,2,0,1,2,0,2,2,2,1,No,No,No,Confidential
+APP-10689,App M27,Human Resources,Third-party vendor,3,1,2,2,1,2,3,1,3,2,Yes,No,Yes,Limited Access
+APP-10690,App N27,Asset Servicing,Third-party vendor,3,3,3,3,2,1,3,3,3,3,Yes,No,Yes,Confidential
+APP-10691,App O27,Human Resources,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10692,App P27,Client Reporting,In-house developed,2,1,2,1,1,2,1,2,2,2,No,No,No,Limited Access
+APP-10693,App Q27,Technology Infrastructure,In-house developed,3,2,2,2,1,2,1,2,2,3,No,Yes,No,Limited Access
+APP-10694,App R27,Corporate Finance,In-house developed,2,1,0,2,1,2,1,1,2,1,Yes,No,Yes,Limited Access
+APP-10695,App S27,Compliance & Legal,In-house developed,3,2,2,2,1,2,2,3,3,1,No,No,Yes,Confidential
+APP-10696,App T27,Human Resources,In-house developed,3,2,2,2,2,2,2,3,1,3,No,Yes,No,General
+APP-10697,App U27,Investment Management,Third-party vendor,3,2,3,3,2,1,2,3,2,3,No,No,Yes,Limited Access
+APP-10698,App V27,Global Markets,Third-party vendor,2,0,1,1,2,0,1,2,1,3,No,No,Yes,Confidential
+APP-10699,App W27,Asset Servicing,In-house developed,3,2,3,3,2,1,2,2,1,2,Yes,No,No,Confidential
+APP-10700,App X27,Technology Infrastructure,In-house developed,3,1,1,2,2,1,1,3,2,3,No,Yes,Yes,General
+APP-10701,App Y27,Technology Infrastructure,In-house developed,2,1,1,1,0,0,2,1,1,2,No,No,No,General
+APP-10702,App Z27,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10703,App A28,Corporate Finance,In-house developed,3,2,3,2,2,2,3,3,2,1,Yes,No,Yes,Confidential
+APP-10704,App B28,Corporate Finance,In-house developed,1,2,2,1,1,1,1,2,0,2,No,No,Yes,General
+APP-10705,App C28,Corporate Finance,In-house developed,3,1,2,1,1,0,1,2,3,2,No,No,No,Limited Access
+APP-10706,App D28,Compliance & Legal,Third-party vendor,1,3,1,2,1,1,1,1,0,2,No,No,No,General
+APP-10707,App E28,Compliance & Legal,Third-party vendor,3,2,2,0,2,2,1,2,0,1,Yes,No,No,Confidential
+APP-10708,App F28,Client Reporting,In-house developed,2,2,2,1,0,3,2,1,1,2,Yes,No,No,General
+APP-10709,App G28,Global Markets,In-house developed,3,1,1,2,2,1,2,2,1,2,No,No,Yes,General
+APP-10710,App H28,Client Reporting,In-house developed,2,3,1,2,2,0,2,1,1,1,No,No,Yes,Confidential
+APP-10711,App I28,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,1,Yes,No,No,Limited Access
+APP-10712,App J28,Corporate Finance,Third-party vendor,3,3,2,3,2,1,2,3,2,3,No,No,Yes,Limited Access
+APP-10713,App K28,Corporate Finance,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,Yes,Confidential
+APP-10714,App L28,Client Reporting,Third-party vendor,3,3,3,2,3,2,3,3,2,2,Yes,Yes,No,Confidential
+APP-10715,App M28,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,1,No,Yes,No,General
+APP-10716,App N28,Compliance & Legal,In-house developed,1,1,2,1,0,0,0,2,1,2,No,No,No,Limited Access
+APP-10717,App O28,Global Markets,In-house developed,2,2,3,1,1,2,3,1,2,2,No,Yes,No,Limited Access
+APP-10718,App P28,Client Reporting,In-house developed,3,2,2,2,3,1,3,3,2,1,No,No,Yes,Limited Access
+APP-10719,App Q28,Technology Infrastructure,Third-party vendor,3,1,2,2,1,2,1,3,1,3,No,No,No,General
+APP-10720,App R28,Human Resources,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10721,App S28,Compliance & Legal,In-house developed,3,2,1,1,2,1,2,3,2,3,No,Yes,No,Confidential
+APP-10722,App T28,Compliance & Legal,In-house developed,3,2,2,3,2,2,2,3,2,1,Yes,Yes,No,General
+APP-10723,App U28,Investment Management,Third-party vendor,3,3,3,3,3,1,2,3,2,3,Yes,Yes,Yes,Confidential
+APP-10724,App V28,Client Reporting,Third-party vendor,3,3,2,2,2,2,3,3,2,3,Yes,No,Yes,Confidential
+APP-10725,App W28,Client Reporting,Third-party vendor,2,2,1,2,2,0,3,3,2,3,No,Yes,Yes,Confidential
+APP-10726,App X28,Technology Infrastructure,In-house developed,3,2,1,2,2,1,3,1,2,2,Yes,Yes,Yes,Confidential
+APP-10727,App Y28,Corporate Finance,Third-party vendor,3,3,1,2,2,2,2,3,2,3,No,No,Yes,Limited Access
+APP-10728,App Z28,Client Reporting,Third-party vendor,3,2,2,2,3,1,2,3,3,3,Yes,Yes,No,Limited Access
+APP-10729,App A29,Client Reporting,In-house developed,3,3,0,2,1,1,1,1,2,3,No,No,No,Limited Access
+APP-10730,App B29,Corporate Finance,In-house developed,3,2,1,2,1,0,2,2,1,2,No,No,No,General
+APP-10731,App C29,Corporate Finance,Third-party vendor,2,3,2,0,1,2,2,0,1,2,No,No,No,General
+APP-10732,App D29,Investment Management,In-house developed,3,2,3,1,1,2,1,1,2,3,Yes,Yes,No,Limited Access
+APP-10733,App E29,Human Resources,In-house developed,2,2,2,2,2,1,2,3,2,1,No,No,Yes,General
+APP-10734,App F29,Human Resources,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10735,App G29,Investment Management,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10736,App H29,Compliance & Legal,In-house developed,2,1,2,1,2,2,2,2,1,1,Yes,No,No,Limited Access
+APP-10737,App I29,Compliance & Legal,Third-party vendor,1,1,1,1,1,0,2,1,0,1,No,No,No,Limited Access
+APP-10738,App J29,Human Resources,In-house developed,3,2,2,2,1,2,3,1,2,3,No,Yes,No,Limited Access
+APP-10739,App K29,Human Resources,Third-party vendor,3,2,2,3,2,2,2,3,3,3,No,Yes,Yes,Limited Access
+APP-10740,App L29,Human Resources,In-house developed,1,2,0,2,1,2,1,2,2,2,No,No,No,General
+APP-10741,App M29,Global Markets,In-house developed,3,2,3,1,1,1,1,3,2,2,No,No,Yes,Limited Access
+APP-10742,App N29,Investment Management,In-house developed,1,1,1,1,0,1,3,1,1,3,No,No,No,Limited Access
+APP-10743,App O29,Technology Infrastructure,Third-party vendor,3,2,2,2,1,2,3,2,1,2,No,No,No,Limited Access
+APP-10744,App P29,Asset Servicing,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10745,App Q29,Investment Management,Third-party vendor,3,2,3,3,3,2,2,1,0,3,No,Yes,No,Confidential
+APP-10746,App R29,Client Reporting,Third-party vendor,2,2,1,2,1,1,1,0,2,1,No,No,Yes,General
+APP-10747,App S29,Corporate Finance,In-house developed,3,2,2,2,1,1,3,2,1,3,No,No,Yes,Confidential
+APP-10748,App T29,Corporate Finance,In-house developed,2,0,0,0,0,0,1,0,1,0,No,No,No,Confidential
+APP-10749,App U29,Human Resources,In-house developed,0,2,1,1,1,2,2,1,1,1,Yes,No,No,Limited Access
+APP-10750,App V29,Asset Servicing,Third-party vendor,3,1,1,2,2,1,2,3,2,2,Yes,Yes,Yes,Limited Access
+APP-10751,App W29,Compliance & Legal,Third-party vendor,3,2,2,2,2,2,2,2,2,3,No,No,No,Limited Access
+APP-10752,App X29,Asset Servicing,Third-party vendor,0,0,0,1,0,0,0,1,0,0,Yes,No,No,General
+APP-10753,App Y29,Technology Infrastructure,Third-party vendor,3,3,2,1,2,1,3,3,3,3,No,Yes,No,Limited Access
+APP-10754,App Z29,Client Reporting,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10755,App A30,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10756,App B30,Investment Management,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10757,App C30,Human Resources,In-house developed,3,2,1,2,2,2,2,1,2,3,No,Yes,No,Confidential
+APP-10758,App D30,Client Reporting,Third-party vendor,3,2,1,1,2,2,2,2,2,2,No,Yes,No,Limited Access
+APP-10759,App E30,Technology Infrastructure,Third-party vendor,3,2,3,2,2,2,3,3,3,2,No,Yes,No,Confidential
+APP-10760,App F30,Corporate Finance,In-house developed,3,3,2,2,1,2,2,2,1,3,No,No,No,Confidential
+APP-10761,App G30,Asset Servicing,In-house developed,3,2,3,3,3,2,2,3,2,2,No,Yes,Yes,Confidential
+APP-10762,App H30,Global Markets,Third-party vendor,2,2,2,2,2,3,2,3,3,3,Yes,Yes,Yes,Confidential
+APP-10763,App I30,Client Reporting,Third-party vendor,3,2,1,3,1,1,1,2,1,1,No,No,No,General
+APP-10764,App J30,Asset Servicing,In-house developed,3,3,1,1,3,2,2,2,2,3,No,No,No,Confidential
+APP-10765,App K30,Compliance & Legal,Third-party vendor,3,3,1,3,2,2,2,2,3,3,No,No,Yes,Confidential
+APP-10766,App L30,Corporate Finance,In-house developed,2,2,1,2,1,0,2,1,1,3,No,No,No,General
+APP-10767,App M30,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10768,App N30,Global Markets,Third-party vendor,3,2,3,3,2,2,2,2,3,3,No,No,Yes,Limited Access
+APP-10769,App O30,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10770,App P30,Compliance & Legal,Third-party vendor,3,3,1,2,2,1,2,2,2,1,Yes,Yes,No,Confidential
+APP-10771,App Q30,Compliance & Legal,Third-party vendor,3,2,3,3,1,2,3,3,2,3,No,No,No,Confidential
+APP-10772,App R30,Compliance & Legal,In-house developed,3,3,3,2,1,2,2,2,3,2,No,No,No,Limited Access
+APP-10773,App S30,Global Markets,In-house developed,2,2,2,3,1,2,3,2,1,3,No,No,No,Confidential
+APP-10774,App T30,Compliance & Legal,Third-party vendor,3,2,1,2,2,1,2,2,2,2,No,No,No,General
+APP-10775,App U30,Corporate Finance,In-house developed,3,1,1,1,1,0,1,2,1,1,No,No,No,Limited Access
+APP-10776,App V30,Compliance & Legal,In-house developed,3,1,0,1,0,1,3,1,2,1,No,Yes,No,Confidential
+APP-10777,App W30,Global Markets,In-house developed,3,2,3,1,1,1,1,2,2,1,No,No,Yes,General
+APP-10778,App X30,Global Markets,Third-party vendor,3,1,0,1,1,1,1,1,0,1,No,No,Yes,General
+APP-10779,App Y30,Technology Infrastructure,In-house developed,3,2,2,3,1,3,1,3,3,2,No,Yes,Yes,Confidential
+APP-10780,App Z30,Technology Infrastructure,Third-party vendor,2,2,1,1,2,3,2,3,2,3,Yes,Yes,Yes,Confidential
+APP-10781,App A31,Human Resources,Third-party vendor,3,1,2,3,3,2,2,1,2,2,Yes,No,No,Limited Access
+APP-10782,App B31,Asset Servicing,Third-party vendor,2,3,2,3,2,2,3,3,2,3,Yes,Yes,Yes,General
+APP-10783,App C31,Global Markets,Third-party vendor,2,2,2,3,2,2,2,2,2,3,Yes,No,No,Limited Access
+APP-10784,App D31,Corporate Finance,In-house developed,3,1,0,2,1,1,1,0,1,1,No,No,No,Limited Access
+APP-10785,App E31,Corporate Finance,In-house developed,2,1,1,2,2,1,3,1,1,2,No,Yes,No,General
+APP-10786,App F31,Global Markets,In-house developed,2,3,3,1,1,1,2,2,2,3,Yes,Yes,Yes,Confidential
+APP-10787,App G31,Asset Servicing,Third-party vendor,2,2,2,1,2,1,3,2,3,3,No,Yes,No,General
+APP-10788,App H31,Technology Infrastructure,In-house developed,3,3,3,3,2,1,2,2,2,2,Yes,Yes,Yes,Confidential
+APP-10789,App I31,Compliance & Legal,In-house developed,0,0,0,0,0,0,0,0,1,0,No,No,No,General
+APP-10790,App J31,Client Reporting,In-house developed,2,0,1,2,0,0,1,2,2,1,No,Yes,No,Limited Access
+APP-10791,App K31,Technology Infrastructure,In-house developed,0,0,0,1,0,0,0,0,0,1,No,No,No,General
+APP-10792,App L31,Corporate Finance,Third-party vendor,1,1,1,2,2,0,2,1,1,2,No,No,No,Limited Access
+APP-10793,App M31,Technology Infrastructure,In-house developed,2,2,1,2,0,0,2,0,2,1,Yes,No,No,Confidential
+APP-10794,App N31,Technology Infrastructure,Third-party vendor,1,0,0,1,0,0,0,0,0,1,No,No,No,General
+APP-10795,App O31,Investment Management,Third-party vendor,3,3,2,1,3,3,3,3,2,3,Yes,Yes,Yes,General
+APP-10796,App P31,Client Reporting,In-house developed,3,3,1,2,1,1,3,2,2,3,No,No,Yes,Confidential
+APP-10797,App Q31,Technology Infrastructure,Third-party vendor,1,1,1,2,1,0,2,2,1,1,No,No,No,General
+APP-10798,App R31,Compliance & Legal,Third-party vendor,3,3,3,3,2,2,3,3,2,2,Yes,No,Yes,Confidential
+APP-10799,App S31,Client Reporting,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10800,App T31,Corporate Finance,Third-party vendor,2,0,0,2,0,0,2,2,2,2,Yes,No,No,General
+APP-10801,App U31,Corporate Finance,In-house developed,3,3,2,1,2,2,1,2,0,2,Yes,Yes,Yes,Confidential
+APP-10802,App V31,Compliance & Legal,Third-party vendor,3,1,2,1,1,1,1,3,2,1,No,No,No,General
+APP-10803,App W31,Technology Infrastructure,In-house developed,2,2,2,2,1,2,1,2,2,1,No,No,Yes,Confidential
+APP-10804,App X31,Compliance & Legal,Third-party vendor,3,2,2,1,1,1,2,2,1,2,No,No,No,General
+APP-10805,App Y31,Asset Servicing,Third-party vendor,1,0,1,1,0,0,0,0,0,1,No,No,No,Confidential
+APP-10806,App Z31,Asset Servicing,In-house developed,2,1,1,2,1,2,1,1,1,0,No,No,No,General
+APP-10807,App A32,Corporate Finance,In-house developed,2,3,1,1,2,2,3,3,2,3,No,Yes,Yes,Limited Access
+APP-10808,App B32,Client Reporting,In-house developed,3,2,2,2,3,2,2,2,3,3,Yes,No,No,Confidential
+APP-10809,App C32,Asset Servicing,In-house developed,3,3,2,2,3,3,3,3,2,2,No,No,No,Limited Access
+APP-10810,App D32,Corporate Finance,In-house developed,2,3,2,3,2,2,2,2,2,3,Yes,Yes,Yes,Confidential
+APP-10811,App E32,Technology Infrastructure,In-house developed,3,1,2,0,0,2,1,2,1,2,No,No,No,General
+APP-10812,App F32,Client Reporting,In-house developed,3,2,2,2,3,3,2,2,3,3,Yes,No,No,General
+APP-10813,App G32,Global Markets,In-house developed,2,2,3,2,3,3,3,2,3,3,No,No,No,Confidential
+APP-10814,App H32,Investment Management,In-house developed,2,1,1,1,1,2,2,2,0,1,No,No,No,Confidential
+APP-10815,App I32,Investment Management,In-house developed,1,0,0,0,0,0,0,0,0,0,No,Yes,No,General
+APP-10816,App J32,Investment Management,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10817,App K32,Corporate Finance,Third-party vendor,3,2,3,1,1,2,3,2,3,3,No,Yes,No,Confidential
+APP-10818,App L32,Human Resources,In-house developed,2,3,3,2,1,3,1,3,2,3,No,No,No,Limited Access
+APP-10819,App M32,Global Markets,Third-party vendor,2,1,1,2,1,0,2,1,1,2,No,Yes,No,General
+APP-10820,App N32,Client Reporting,Third-party vendor,3,3,3,3,2,2,2,2,2,2,Yes,Yes,No,Confidential
+APP-10821,App O32,Client Reporting,In-house developed,2,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10822,App P32,Compliance & Legal,Third-party vendor,3,2,2,3,1,2,3,2,2,2,No,No,No,Confidential
+APP-10823,App Q32,Global Markets,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10824,App R32,Corporate Finance,Third-party vendor,3,3,2,2,1,0,2,2,2,3,No,Yes,No,Limited Access
+APP-10825,App S32,Client Reporting,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10826,App T32,Corporate Finance,In-house developed,3,2,3,2,2,1,3,3,2,3,No,No,Yes,Confidential
+APP-10827,App U32,Corporate Finance,Third-party vendor,2,1,1,1,0,1,1,2,2,0,No,No,No,Confidential
+APP-10828,App V32,Investment Management,In-house developed,3,2,1,1,1,3,2,3,1,2,No,Yes,No,Confidential
+APP-10829,App W32,Global Markets,Third-party vendor,3,2,3,1,2,2,2,3,3,2,Yes,Yes,No,Limited Access
+APP-10830,App X32,Human Resources,Third-party vendor,2,2,0,2,1,1,1,2,1,1,No,No,No,General
+APP-10831,App Y32,Global Markets,In-house developed,3,2,3,2,1,3,2,2,3,3,No,No,No,Confidential
+APP-10832,App Z32,Technology Infrastructure,In-house developed,3,2,1,1,1,1,2,2,2,2,No,No,No,General
+APP-10833,App A33,Global Markets,Third-party vendor,1,1,1,1,2,1,1,1,2,2,No,No,No,General
+APP-10834,App B33,Corporate Finance,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-10835,App C33,Investment Management,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10836,App D33,Investment Management,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10837,App E33,Compliance & Legal,In-house developed,3,2,2,2,2,1,2,2,2,2,No,No,Yes,Limited Access
+APP-10838,App F33,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,0,1,0,No,Yes,No,General
+APP-10839,App G33,Technology Infrastructure,In-house developed,3,3,3,1,3,0,2,2,3,1,Yes,Yes,No,Confidential
+APP-10840,App H33,Corporate Finance,Third-party vendor,2,2,3,1,1,2,3,1,2,3,No,No,Yes,Confidential
+APP-10841,App I33,Asset Servicing,In-house developed,3,2,1,2,3,2,3,3,2,2,No,No,No,Confidential
+APP-10842,App J33,Client Reporting,Third-party vendor,3,2,1,3,1,1,2,2,2,2,No,No,No,Limited Access
+APP-10843,App K33,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,0,1,0,No,No,No,General
+APP-10844,App L33,Compliance & Legal,Third-party vendor,0,0,0,1,0,0,0,0,0,1,No,No,No,General
+APP-10845,App M33,Asset Servicing,In-house developed,3,3,2,2,2,3,3,3,2,1,No,No,Yes,Limited Access
+APP-10846,App N33,Corporate Finance,Third-party vendor,3,3,2,3,2,2,3,3,2,3,Yes,No,Yes,Confidential
+APP-10847,App O33,Technology Infrastructure,Third-party vendor,2,1,1,0,1,2,2,2,1,2,No,No,No,General
+APP-10848,App P33,Corporate Finance,Third-party vendor,3,1,2,0,2,1,0,1,1,2,No,No,Yes,General
+APP-10849,App Q33,Global Markets,Third-party vendor,2,3,2,2,2,2,3,3,3,3,Yes,Yes,No,Limited Access
+APP-10850,App R33,Compliance & Legal,Third-party vendor,1,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-10851,App S33,Corporate Finance,In-house developed,3,3,2,2,0,1,3,2,3,3,No,No,No,General
+APP-10852,App T33,Investment Management,Third-party vendor,3,2,2,3,2,2,2,3,3,3,Yes,No,Yes,Confidential
+APP-10853,App U33,Client Reporting,Third-party vendor,1,3,2,2,1,1,1,2,1,2,Yes,No,No,Confidential
+APP-10854,App V33,Global Markets,Third-party vendor,3,1,1,2,0,1,3,1,1,2,No,Yes,No,General
+APP-10855,App W33,Client Reporting,In-house developed,3,0,0,2,0,1,2,2,1,2,No,No,No,General
+APP-10856,App X33,Technology Infrastructure,Third-party vendor,2,2,1,1,0,1,1,1,0,2,No,No,No,Limited Access
+APP-10857,App Y33,Client Reporting,In-house developed,3,3,1,3,2,2,3,3,2,2,No,Yes,Yes,Limited Access
+APP-10858,App Z33,Global Markets,Third-party vendor,2,2,1,2,1,3,1,3,2,2,No,Yes,No,General
+APP-10859,App A34,Client Reporting,Third-party vendor,2,2,1,1,1,2,2,0,0,2,No,No,No,Limited Access
+APP-10860,App B34,Global Markets,In-house developed,3,1,1,3,2,1,2,2,1,1,No,No,No,General
+APP-10861,App C34,Global Markets,In-house developed,1,3,2,1,3,2,2,2,2,3,No,Yes,No,Limited Access
+APP-10862,App D34,Asset Servicing,Third-party vendor,3,2,1,2,2,2,3,2,1,1,No,No,Yes,Limited Access
+APP-10863,App E34,Investment Management,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10864,App F34,Technology Infrastructure,Third-party vendor,2,2,1,0,0,2,3,2,0,1,No,No,Yes,General
+APP-10865,App G34,Client Reporting,In-house developed,3,1,2,3,2,2,2,3,1,2,No,No,No,Confidential
+APP-10866,App H34,Client Reporting,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10867,App I34,Asset Servicing,Third-party vendor,2,2,3,2,1,2,1,3,2,2,No,No,No,Confidential
+APP-10868,App J34,Asset Servicing,Third-party vendor,1,0,0,1,0,0,0,0,0,1,No,No,No,General
+APP-10869,App K34,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,0,Yes,No,No,General
+APP-10870,App L34,Asset Servicing,In-house developed,3,2,1,3,1,0,1,0,1,2,Yes,No,Yes,General
+APP-10871,App M34,Technology Infrastructure,In-house developed,3,3,3,3,2,2,2,1,2,3,No,No,No,Confidential
+APP-10872,App N34,Compliance & Legal,In-house developed,3,2,2,3,0,2,2,3,2,1,No,No,Yes,Limited Access
+APP-10873,App O34,Technology Infrastructure,In-house developed,3,3,2,3,2,0,2,1,1,3,No,No,No,General
+APP-10874,App P34,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-10875,App Q34,Global Markets,Third-party vendor,2,1,1,2,1,1,1,2,1,2,Yes,No,No,General
+APP-10876,App R34,Global Markets,In-house developed,3,3,1,3,1,1,1,1,1,2,No,No,No,General
+APP-10877,App S34,Technology Infrastructure,Third-party vendor,1,0,0,0,1,0,0,0,0,1,No,No,No,General
+APP-10878,App T34,Corporate Finance,Third-party vendor,3,2,2,3,3,3,2,3,2,2,No,No,Yes,Confidential
+APP-10879,App U34,Investment Management,Third-party vendor,0,0,0,0,0,0,0,0,1,1,No,No,No,General
+APP-10880,App V34,Client Reporting,Third-party vendor,2,1,2,1,2,1,0,2,1,1,No,No,No,Confidential
+APP-10881,App W34,Global Markets,In-house developed,2,2,2,1,1,0,1,2,1,3,No,No,No,General
+APP-10882,App X34,Compliance & Legal,Third-party vendor,3,2,2,2,2,2,1,3,1,2,No,No,No,Limited Access
+APP-10883,App Y34,Asset Servicing,In-house developed,3,3,2,3,3,0,1,2,3,3,No,Yes,No,Confidential
+APP-10884,App Z34,Human Resources,In-house developed,2,2,2,2,3,2,1,2,3,1,No,No,No,Confidential
+APP-10885,App A35,Client Reporting,Third-party vendor,0,1,0,0,0,0,0,0,1,0,No,No,No,General
+APP-10886,App B35,Asset Servicing,In-house developed,0,0,0,0,1,0,0,1,0,0,No,No,No,General
+APP-10887,App C35,Compliance & Legal,In-house developed,1,1,2,1,1,2,1,2,1,3,No,No,No,Confidential
+APP-10888,App D35,Client Reporting,In-house developed,2,2,2,2,1,0,2,1,1,1,No,No,Yes,Limited Access
+APP-10889,App E35,Technology Infrastructure,In-house developed,3,3,2,2,2,0,3,3,2,2,No,No,Yes,Limited Access
+APP-10890,App F35,Corporate Finance,Third-party vendor,3,3,2,1,0,2,1,1,2,1,No,Yes,Yes,Limited Access
+APP-10891,App G35,Client Reporting,In-house developed,2,1,0,2,0,2,2,3,1,2,No,No,No,Limited Access
+APP-10892,App H35,Client Reporting,In-house developed,3,1,2,3,1,2,3,2,2,3,No,No,No,Confidential
+APP-10893,App I35,Corporate Finance,In-house developed,1,1,1,1,0,0,0,3,2,2,No,Yes,No,General
+APP-10894,App J35,Asset Servicing,In-house developed,2,3,1,3,2,0,3,1,2,2,No,No,Yes,Confidential
+APP-10895,App K35,Client Reporting,Third-party vendor,2,2,2,3,1,0,1,1,2,1,No,Yes,Yes,General
+APP-10896,App L35,Asset Servicing,In-house developed,3,3,2,2,2,2,2,3,2,3,No,Yes,Yes,Confidential
+APP-10897,App M35,Asset Servicing,In-house developed,2,2,3,3,2,2,2,2,2,3,No,Yes,Yes,Confidential
+APP-10898,App N35,Human Resources,Third-party vendor,3,2,1,2,1,2,1,3,2,3,No,Yes,No,Limited Access
+APP-10899,App O35,Asset Servicing,Third-party vendor,2,3,2,3,1,2,2,3,1,3,No,No,Yes,Confidential
+APP-10900,App P35,Corporate Finance,In-house developed,3,2,3,3,2,1,2,3,1,1,Yes,No,No,General
+APP-10901,App Q35,Asset Servicing,In-house developed,2,2,2,1,3,3,1,3,3,2,No,No,Yes,Limited Access
+APP-10902,App R35,Human Resources,In-house developed,3,2,2,2,2,2,3,3,3,2,No,No,No,Confidential
+APP-10903,App S35,Global Markets,In-house developed,3,1,1,1,2,3,1,2,2,2,No,No,Yes,Limited Access
+APP-10904,App T35,Corporate Finance,In-house developed,2,1,2,2,2,0,2,3,2,1,Yes,Yes,No,General
+APP-10905,App U35,Technology Infrastructure,In-house developed,1,0,0,0,0,0,1,0,0,1,No,No,No,Limited Access
+APP-10906,App V35,Global Markets,Third-party vendor,3,2,2,3,3,3,2,2,3,3,Yes,Yes,Yes,Limited Access
+APP-10907,App W35,Global Markets,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,Yes,No,General
+APP-10908,App X35,Corporate Finance,In-house developed,3,3,2,3,2,2,2,2,2,3,Yes,No,No,Confidential
+APP-10909,App Y35,Client Reporting,Third-party vendor,3,3,1,0,2,1,1,2,1,3,No,No,No,Limited Access
+APP-10910,App Z35,Client Reporting,Third-party vendor,3,3,2,3,2,1,3,2,1,3,Yes,Yes,Yes,Limited Access
+APP-10911,App A36,Client Reporting,Third-party vendor,2,0,0,0,0,0,0,0,1,1,Yes,No,Yes,General
+APP-10912,App B36,Investment Management,In-house developed,2,0,0,0,0,0,0,1,0,0,No,No,No,Limited Access
+APP-10913,App C36,Asset Servicing,In-house developed,3,3,2,2,1,1,3,2,2,2,Yes,Yes,No,Limited Access
+APP-10914,App D36,Compliance & Legal,In-house developed,2,2,1,2,1,2,2,1,0,3,No,No,No,General
+APP-10915,App E36,Client Reporting,Third-party vendor,2,2,1,1,1,2,2,2,0,2,No,No,Yes,Limited Access
+APP-10916,App F36,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10917,App G36,Human Resources,In-house developed,0,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-10918,App H36,Asset Servicing,Third-party vendor,1,2,1,2,2,1,3,2,3,2,No,No,No,Confidential
+APP-10919,App I36,Asset Servicing,In-house developed,3,3,1,2,1,2,2,1,2,3,No,Yes,No,General
+APP-10920,App J36,Technology Infrastructure,Third-party vendor,3,3,3,2,2,3,3,2,2,3,No,Yes,Yes,Limited Access
+APP-10921,App K36,Compliance & Legal,Third-party vendor,3,3,1,2,0,0,2,2,1,2,No,No,No,Limited Access
+APP-10922,App L36,Asset Servicing,Third-party vendor,3,0,1,3,0,2,1,2,3,1,No,Yes,No,General
+APP-10923,App M36,Global Markets,Third-party vendor,3,3,3,2,1,2,3,3,3,3,No,Yes,Yes,Confidential
+APP-10924,App N36,Client Reporting,In-house developed,1,3,3,2,2,2,3,3,2,3,Yes,No,No,Limited Access
+APP-10925,App O36,Global Markets,In-house developed,3,2,3,1,2,2,1,2,1,3,No,Yes,No,Confidential
+APP-10926,App P36,Client Reporting,In-house developed,3,2,1,3,1,1,1,2,2,0,Yes,No,Yes,Confidential
+APP-10927,App Q36,Compliance & Legal,Third-party vendor,1,0,0,0,0,0,1,1,0,1,No,No,No,Confidential
+APP-10928,App R36,Corporate Finance,In-house developed,3,2,1,1,1,1,3,2,0,2,No,No,No,General
+APP-10929,App S36,Technology Infrastructure,In-house developed,0,2,3,2,1,1,1,1,0,3,No,No,No,Confidential
+APP-10930,App T36,Investment Management,Third-party vendor,2,0,1,1,1,1,2,1,1,3,No,Yes,No,Limited Access
+APP-10931,App U36,Corporate Finance,In-house developed,2,2,1,1,1,0,1,2,1,2,No,Yes,No,General
+APP-10932,App V36,Asset Servicing,In-house developed,3,3,2,1,3,2,3,3,2,2,No,No,No,Confidential
+APP-10933,App W36,Investment Management,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10934,App X36,Global Markets,Third-party vendor,3,3,2,2,3,2,2,3,1,3,Yes,No,No,Confidential
+APP-10935,App Y36,Human Resources,In-house developed,0,0,1,1,0,0,0,1,0,0,No,No,No,Limited Access
+APP-10936,App Z36,Compliance & Legal,In-house developed,3,2,2,2,2,1,3,3,2,3,No,No,No,Confidential
+APP-10937,App A37,Technology Infrastructure,Third-party vendor,2,1,1,2,1,1,1,1,2,3,No,No,No,Confidential
+APP-10938,App B37,Human Resources,Third-party vendor,3,2,2,3,1,1,2,2,3,2,Yes,No,No,Limited Access
+APP-10939,App C37,Global Markets,In-house developed,2,1,2,1,2,1,1,2,1,2,Yes,No,No,Limited Access
+APP-10940,App D37,Human Resources,Third-party vendor,1,3,1,2,0,0,0,3,2,2,No,Yes,No,General
+APP-10941,App E37,Corporate Finance,Third-party vendor,3,2,3,1,2,2,3,3,2,3,Yes,No,Yes,Limited Access
+APP-10942,App F37,Investment Management,Third-party vendor,3,1,2,2,2,2,2,3,3,3,No,No,No,Limited Access
+APP-10943,App G37,Investment Management,In-house developed,2,3,3,2,2,2,3,1,2,2,Yes,Yes,No,Limited Access
+APP-10944,App H37,Asset Servicing,In-house developed,0,1,0,0,0,0,0,0,0,1,No,Yes,No,General
+APP-10945,App I37,Technology Infrastructure,In-house developed,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10946,App J37,Client Reporting,In-house developed,1,0,1,0,0,0,0,0,0,1,No,No,No,General
+APP-10947,App K37,Client Reporting,Third-party vendor,1,2,1,1,1,1,2,2,1,2,No,No,No,Limited Access
+APP-10948,App L37,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-10949,App M37,Client Reporting,In-house developed,3,3,2,3,1,3,2,2,2,2,Yes,No,No,Confidential
+APP-10950,App N37,Human Resources,In-house developed,3,1,2,2,1,2,3,3,1,1,No,No,Yes,Limited Access
+APP-10951,App O37,Global Markets,In-house developed,2,1,3,1,2,1,1,1,1,1,No,No,No,Limited Access
+APP-10952,App P37,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,1,0,No,No,No,General
+APP-10953,App Q37,Corporate Finance,Third-party vendor,2,1,1,2,0,1,0,1,1,1,No,No,Yes,General
+APP-10954,App R37,Asset Servicing,In-house developed,3,1,1,2,1,1,1,3,0,3,No,No,No,Limited Access
+APP-10955,App S37,Global Markets,In-house developed,2,1,2,2,1,0,1,1,1,2,No,No,No,Confidential
+APP-10956,App T37,Investment Management,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-10957,App U37,Investment Management,In-house developed,2,3,1,2,2,1,2,2,1,2,No,No,No,Confidential
+APP-10958,App V37,Corporate Finance,In-house developed,3,3,3,2,2,2,3,3,3,2,Yes,No,Yes,Confidential
+APP-10959,App W37,Technology Infrastructure,Third-party vendor,1,1,0,0,0,0,0,1,0,0,No,Yes,No,General
+APP-10960,App X37,Compliance & Legal,Third-party vendor,0,0,0,0,0,0,0,1,1,0,No,No,No,General
+APP-10961,App Y37,Corporate Finance,In-house developed,3,2,2,2,1,2,2,3,1,2,Yes,No,No,Limited Access
+APP-10962,App Z37,Technology Infrastructure,Third-party vendor,2,2,2,2,1,2,1,2,1,0,No,No,No,Confidential
+APP-10963,App A38,Technology Infrastructure,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10964,App B38,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10965,App C38,Asset Servicing,In-house developed,2,3,1,3,2,2,2,2,2,3,Yes,Yes,Yes,Confidential
+APP-10966,App D38,Client Reporting,Third-party vendor,3,1,3,3,1,1,3,2,2,2,No,Yes,Yes,Limited Access
+APP-10967,App E38,Corporate Finance,In-house developed,2,1,1,1,0,1,1,1,1,2,No,No,No,Confidential
+APP-10968,App F38,Global Markets,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10969,App G38,Corporate Finance,In-house developed,3,3,2,2,2,2,2,3,3,3,No,No,No,Confidential
+APP-10970,App H38,Compliance & Legal,In-house developed,2,0,2,0,0,1,2,1,1,2,No,Yes,No,Confidential
+APP-10971,App I38,Compliance & Legal,Third-party vendor,3,1,1,3,2,2,2,2,1,3,No,No,No,General
+APP-10972,App J38,Client Reporting,In-house developed,3,3,2,2,2,2,2,3,0,3,Yes,No,Yes,Confidential
+APP-10973,App K38,Global Markets,In-house developed,3,2,2,2,1,2,1,1,3,3,Yes,Yes,Yes,Confidential
+APP-10974,App L38,Investment Management,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-10975,App M38,Human Resources,Third-party vendor,2,3,2,1,1,1,0,2,0,2,No,No,Yes,General
+APP-10976,App N38,Compliance & Legal,In-house developed,2,2,0,1,1,1,0,2,1,2,No,No,No,General
+APP-10977,App O38,Client Reporting,In-house developed,3,2,3,2,1,2,2,3,3,3,No,Yes,Yes,Confidential
+APP-10978,App P38,Technology Infrastructure,Third-party vendor,3,2,0,1,0,2,2,2,2,2,No,No,No,Limited Access
+APP-10979,App Q38,Technology Infrastructure,Third-party vendor,3,2,2,1,1,0,2,2,1,3,No,Yes,No,Limited Access
+APP-10980,App R38,Asset Servicing,In-house developed,3,1,1,2,0,1,2,3,2,2,Yes,No,Yes,Limited Access
+APP-10981,App S38,Global Markets,In-house developed,3,3,2,3,2,1,3,2,3,2,Yes,No,No,Confidential
+APP-10982,App T38,Global Markets,In-house developed,2,2,2,1,1,3,3,3,2,2,Yes,Yes,Yes,Confidential
+APP-10983,App U38,Asset Servicing,In-house developed,3,2,2,1,1,0,2,2,2,2,No,No,No,General
+APP-10984,App V38,Investment Management,In-house developed,1,0,0,0,0,0,0,0,1,0,No,No,No,General
+APP-10985,App W38,Asset Servicing,Third-party vendor,1,1,1,3,0,1,1,2,1,3,No,No,No,General
+APP-10986,App X38,Compliance & Legal,In-house developed,3,2,2,2,1,2,3,3,2,2,Yes,No,No,Limited Access
+APP-10987,App Y38,Asset Servicing,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10988,App Z38,Global Markets,Third-party vendor,3,2,2,3,1,3,3,3,1,2,No,No,No,Confidential
+APP-10989,App A39,Technology Infrastructure,Third-party vendor,3,2,2,3,2,1,3,2,3,2,Yes,No,No,Confidential
+APP-10990,App B39,Compliance & Legal,In-house developed,2,0,2,2,1,2,2,2,2,3,No,No,Yes,Limited Access
+APP-10991,App C39,Client Reporting,In-house developed,2,0,2,1,1,1,2,2,1,2,No,No,No,General
+APP-10992,App D39,Technology Infrastructure,Third-party vendor,3,3,2,2,2,2,3,3,2,3,Yes,No,No,Confidential
+APP-10993,App E39,Human Resources,In-house developed,2,3,3,2,1,2,2,1,2,2,No,No,No,Confidential
+APP-10994,App F39,Compliance & Legal,Third-party vendor,2,2,2,2,0,1,2,3,2,2,No,No,No,Confidential
+APP-10995,App G39,Human Resources,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-10996,App H39,Human Resources,In-house developed,3,3,2,3,3,2,1,2,2,3,No,No,Yes,Limited Access
+APP-10997,App I39,Human Resources,In-house developed,2,3,2,1,3,3,1,2,2,3,Yes,No,Yes,Confidential
+APP-10998,App J39,Corporate Finance,In-house developed,2,0,0,0,0,0,0,0,1,0,No,No,No,General
+APP-10999,App K39,Global Markets,In-house developed,1,0,1,0,2,2,3,2,2,1,No,No,No,Limited Access
+APP-11000,App L39,Technology Infrastructure,In-house developed,2,2,1,1,1,0,3,2,0,1,No,Yes,No,General
+APP-11001,App M39,Corporate Finance,Third-party vendor,3,2,2,3,1,2,3,3,3,2,No,Yes,No,Limited Access
+APP-11002,App N39,Client Reporting,Third-party vendor,0,1,1,0,0,0,0,0,0,0,No,Yes,No,General
+APP-11003,App O39,Asset Servicing,In-house developed,3,2,2,2,2,1,2,2,1,3,No,Yes,No,Confidential
+APP-11004,App P39,Compliance & Legal,Third-party vendor,3,2,2,2,1,0,2,0,1,1,No,No,No,Limited Access
+APP-11005,App Q39,Asset Servicing,Third-party vendor,2,3,3,3,2,2,2,1,2,2,Yes,No,No,Confidential
+APP-11006,App R39,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,1,Yes,No,Yes,Limited Access
+APP-11007,App S39,Global Markets,In-house developed,3,2,3,3,2,2,2,3,3,3,No,No,No,Confidential
+APP-11008,App T39,Compliance & Legal,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,Yes,No,Limited Access
+APP-11009,App U39,Corporate Finance,In-house developed,3,2,2,2,2,2,3,3,1,3,No,Yes,No,Confidential
+APP-11010,App V39,Asset Servicing,Third-party vendor,1,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-11011,App W39,Client Reporting,Third-party vendor,3,2,2,1,2,2,3,2,2,3,No,Yes,Yes,Limited Access
+APP-11012,App X39,Investment Management,In-house developed,2,2,1,0,1,1,2,2,1,1,Yes,No,No,General
+APP-11013,App Y39,Investment Management,Third-party vendor,2,2,3,1,2,1,2,1,1,2,No,No,Yes,General
+APP-11014,App Z39,Asset Servicing,In-house developed,3,3,2,2,3,2,3,3,2,3,No,Yes,No,Limited Access
+APP-11015,App A40,Investment Management,Third-party vendor,2,2,1,2,1,1,2,2,1,2,No,No,No,General
+APP-11016,App B40,Human Resources,In-house developed,3,1,1,1,2,0,1,1,2,2,No,No,No,General
+APP-11017,App C40,Compliance & Legal,In-house developed,3,2,1,3,2,2,2,2,1,2,No,Yes,No,Limited Access
+APP-11018,App D40,Asset Servicing,In-house developed,0,0,0,0,0,0,0,1,0,0,No,No,No,Confidential
+APP-11019,App E40,Human Resources,In-house developed,3,2,2,3,1,1,2,2,1,2,Yes,No,No,Limited Access
+APP-11020,App F40,Asset Servicing,In-house developed,3,3,2,3,2,2,3,2,3,3,Yes,No,Yes,General
+APP-11021,App G40,Human Resources,In-house developed,2,1,1,1,0,1,1,2,1,1,No,No,No,General
+APP-11022,App H40,Investment Management,Third-party vendor,3,3,2,3,1,2,2,3,2,1,No,No,No,Confidential
+APP-11023,App I40,Client Reporting,In-house developed,0,0,0,0,0,0,0,0,0,0,No,Yes,No,General
+APP-11024,App J40,Global Markets,In-house developed,1,1,1,2,0,0,2,1,2,2,Yes,No,No,Limited Access
+APP-11025,App K40,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11026,App L40,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11027,App M40,Global Markets,Third-party vendor,3,3,2,2,2,2,2,3,1,2,Yes,Yes,Yes,General
+APP-11028,App N40,Human Resources,In-house developed,2,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11029,App O40,Global Markets,In-house developed,3,3,2,3,2,3,2,2,2,3,No,Yes,No,Confidential
+APP-11030,App P40,Technology Infrastructure,Third-party vendor,3,2,2,2,2,3,1,2,1,3,No,No,No,Confidential
+APP-11031,App Q40,Corporate Finance,In-house developed,1,3,1,3,1,1,1,1,1,2,Yes,No,No,Confidential
+APP-11032,App R40,Investment Management,In-house developed,2,3,2,1,1,1,2,3,2,2,No,No,Yes,General
+APP-11033,App S40,Client Reporting,Third-party vendor,2,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11034,App T40,Compliance & Legal,Third-party vendor,3,2,1,1,2,3,3,2,1,2,No,Yes,No,Confidential
+APP-11035,App U40,Corporate Finance,Third-party vendor,3,2,1,2,2,1,2,3,1,3,No,Yes,Yes,Confidential
+APP-11036,App V40,Investment Management,Third-party vendor,2,3,3,1,1,2,1,2,3,3,No,Yes,Yes,General
+APP-11037,App W40,Technology Infrastructure,In-house developed,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11038,App X40,Investment Management,Third-party vendor,0,0,0,1,0,0,1,1,0,0,No,No,No,General
+APP-11039,App Y40,Investment Management,In-house developed,2,3,2,2,1,1,2,3,2,3,No,Yes,No,Confidential
+APP-11040,App Z40,Global Markets,Third-party vendor,3,2,1,1,2,0,1,3,1,1,Yes,No,No,General
+APP-11041,App A41,Compliance & Legal,Third-party vendor,3,1,2,3,2,3,2,2,2,3,No,Yes,No,Confidential
+APP-11042,App B41,Compliance & Legal,Third-party vendor,3,3,2,1,1,0,1,2,1,2,No,No,Yes,Limited Access
+APP-11043,App C41,Investment Management,Third-party vendor,3,3,1,1,0,1,2,2,2,2,No,No,No,Limited Access
+APP-11044,App D41,Client Reporting,In-house developed,2,3,1,1,0,1,2,3,1,3,No,No,Yes,Confidential
+APP-11045,App E41,Human Resources,Third-party vendor,3,2,2,1,2,2,1,3,1,2,No,Yes,Yes,Confidential
+APP-11046,App F41,Human Resources,In-house developed,3,1,1,2,1,2,2,2,1,1,No,No,No,Limited Access
+APP-11047,App G41,Asset Servicing,Third-party vendor,2,1,3,2,3,2,2,2,1,2,No,No,No,Limited Access
+APP-11048,App H41,Client Reporting,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11049,App I41,Client Reporting,In-house developed,3,2,3,3,2,2,3,3,3,2,Yes,Yes,Yes,Confidential
+APP-11050,App J41,Technology Infrastructure,Third-party vendor,3,2,2,3,2,3,3,3,2,3,No,Yes,Yes,Confidential
+APP-11051,App K41,Compliance & Legal,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11052,App L41,Asset Servicing,Third-party vendor,1,1,2,2,1,2,0,1,2,2,No,Yes,No,General
+APP-11053,App M41,Human Resources,Third-party vendor,3,2,2,2,2,1,3,3,2,3,No,Yes,Yes,Confidential
+APP-11054,App N41,Investment Management,Third-party vendor,2,2,2,2,2,3,2,2,2,2,No,Yes,No,Limited Access
+APP-11055,App O41,Compliance & Legal,In-house developed,1,2,0,2,1,0,1,2,1,1,No,No,No,General
+APP-11056,App P41,Human Resources,In-house developed,1,2,1,3,1,1,1,1,1,1,No,No,No,General
+APP-11057,App Q41,Asset Servicing,In-house developed,3,2,2,2,1,2,2,2,2,0,No,No,No,Limited Access
+APP-11058,App R41,Technology Infrastructure,Third-party vendor,3,3,2,1,1,2,1,3,1,2,No,No,No,Confidential
+APP-11059,App S41,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11060,App T41,Compliance & Legal,Third-party vendor,1,2,1,0,0,1,2,1,3,0,No,No,Yes,Limited Access
+APP-11061,App U41,Asset Servicing,In-house developed,3,1,1,1,1,2,3,3,0,2,Yes,Yes,Yes,Confidential
+APP-11062,App V41,Technology Infrastructure,Third-party vendor,3,3,2,2,0,2,3,1,1,2,No,No,No,Limited Access
+APP-11063,App W41,Technology Infrastructure,Third-party vendor,2,2,2,2,3,2,1,3,1,3,No,No,No,Limited Access
+APP-11064,App X41,Compliance & Legal,Third-party vendor,2,1,2,2,2,1,2,1,2,3,No,Yes,Yes,Limited Access
+APP-11065,App Y41,Technology Infrastructure,Third-party vendor,3,2,3,2,2,1,2,1,1,3,No,No,No,Confidential
+APP-11066,App Z41,Client Reporting,Third-party vendor,3,2,1,2,2,3,2,3,2,2,No,No,Yes,Limited Access
+APP-11067,App A42,Asset Servicing,In-house developed,1,2,1,1,0,2,2,0,2,2,No,Yes,No,Limited Access
+APP-11068,App B42,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11069,App C42,Investment Management,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-11070,App D42,Technology Infrastructure,In-house developed,3,3,1,2,2,1,3,1,2,2,No,Yes,No,Confidential
+APP-11071,App E42,Investment Management,In-house developed,0,1,0,0,0,0,0,1,1,0,No,No,No,General
+APP-11072,App F42,Asset Servicing,Third-party vendor,3,2,3,2,2,2,2,2,2,2,No,No,Yes,Confidential
+APP-11073,App G42,Compliance & Legal,Third-party vendor,0,2,0,1,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11074,App H42,Corporate Finance,In-house developed,3,3,3,2,2,3,2,3,2,2,No,No,No,General
+APP-11075,App I42,Global Markets,In-house developed,2,3,0,1,1,2,2,2,1,0,Yes,No,No,General
+APP-11076,App J42,Asset Servicing,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11077,App K42,Corporate Finance,Third-party vendor,2,0,3,1,3,0,1,3,1,2,No,No,No,General
+APP-11078,App L42,Compliance & Legal,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11079,App M42,Investment Management,In-house developed,1,0,0,0,0,0,0,1,1,0,No,No,No,General
+APP-11080,App N42,Client Reporting,Third-party vendor,1,0,0,1,0,0,0,0,0,1,No,No,No,General
+APP-11081,App O42,Human Resources,In-house developed,3,2,2,3,2,3,3,2,3,3,Yes,Yes,Yes,Confidential
+APP-11082,App P42,Human Resources,Third-party vendor,2,2,2,1,2,3,1,2,1,1,Yes,No,No,Limited Access
+APP-11083,App Q42,Investment Management,Third-party vendor,2,2,2,1,1,2,0,1,1,3,No,No,No,Limited Access
+APP-11084,App R42,Global Markets,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11085,App S42,Technology Infrastructure,Third-party vendor,0,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11086,App T42,Technology Infrastructure,Third-party vendor,3,3,3,2,2,3,1,1,3,3,No,Yes,Yes,Limited Access
+APP-11087,App U42,Asset Servicing,In-house developed,2,3,0,1,1,1,2,2,1,1,No,No,No,General
+APP-11088,App V42,Corporate Finance,In-house developed,1,2,1,1,1,3,1,1,3,0,No,No,No,Confidential
+APP-11089,App W42,Client Reporting,In-house developed,0,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-11090,App X42,Human Resources,Third-party vendor,3,3,1,2,3,2,2,3,2,3,No,No,No,Limited Access
+APP-11091,App Y42,Corporate Finance,Third-party vendor,2,2,2,3,2,2,3,3,2,3,No,Yes,Yes,Confidential
+APP-11092,App Z42,Corporate Finance,In-house developed,2,1,0,2,2,0,2,0,1,1,No,Yes,No,General
+APP-11093,App A43,Human Resources,In-house developed,2,1,2,1,1,1,2,1,1,1,No,No,Yes,Confidential
+APP-11094,App B43,Human Resources,Third-party vendor,2,2,3,1,1,1,1,1,1,2,No,No,Yes,General
+APP-11095,App C43,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11096,App D43,Global Markets,Third-party vendor,2,2,1,2,1,2,2,1,1,3,No,No,Yes,Limited Access
+APP-11097,App E43,Technology Infrastructure,Third-party vendor,3,3,2,3,1,0,1,2,3,3,Yes,Yes,No,Limited Access
+APP-11098,App F43,Global Markets,In-house developed,1,0,0,1,0,0,0,1,0,0,No,No,No,Confidential
+APP-11099,App G43,Client Reporting,Third-party vendor,3,2,2,0,3,0,2,3,2,2,No,No,No,Confidential
+APP-11100,App H43,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11101,App I43,Client Reporting,In-house developed,3,1,2,2,0,1,1,1,1,2,No,No,No,Limited Access
+APP-11102,App J43,Corporate Finance,In-house developed,3,2,2,1,1,2,3,3,2,3,Yes,No,No,General
+APP-11103,App K43,Technology Infrastructure,Third-party vendor,2,2,2,2,1,0,0,2,1,1,No,Yes,No,Confidential
+APP-11104,App L43,Asset Servicing,Third-party vendor,3,2,3,3,3,3,2,2,3,3,Yes,No,Yes,Confidential
+APP-11105,App M43,Asset Servicing,In-house developed,2,1,1,2,2,2,2,3,2,3,No,No,No,Limited Access
+APP-11106,App N43,Global Markets,In-house developed,2,2,3,3,2,1,2,3,2,3,Yes,No,No,Confidential
+APP-11107,App O43,Technology Infrastructure,In-house developed,2,2,1,2,1,1,1,2,2,1,No,No,No,General
+APP-11108,App P43,Asset Servicing,In-house developed,1,0,1,0,0,0,0,1,0,1,No,No,No,General
+APP-11109,App Q43,Technology Infrastructure,In-house developed,3,1,2,2,3,1,2,3,2,2,Yes,Yes,Yes,General
+APP-11110,App R43,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11111,App S43,Investment Management,Third-party vendor,3,2,2,3,3,3,3,3,3,3,No,No,Yes,Confidential
+APP-11112,App T43,Global Markets,Third-party vendor,2,2,3,3,3,2,3,3,1,3,Yes,No,Yes,General
+APP-11113,App U43,Asset Servicing,In-house developed,1,1,1,3,2,1,0,1,1,1,No,No,No,Limited Access
+APP-11114,App V43,Corporate Finance,In-house developed,3,3,2,3,2,1,2,3,1,1,No,No,No,General
+APP-11115,App W43,Compliance & Legal,In-house developed,2,2,0,1,2,2,2,3,2,3,No,No,Yes,General
+APP-11116,App X43,Corporate Finance,In-house developed,1,2,1,2,1,1,3,3,2,2,No,No,No,General
+APP-11117,App Y43,Investment Management,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11118,App Z43,Technology Infrastructure,In-house developed,3,2,2,2,2,2,1,1,1,2,No,No,No,General
+APP-11119,App A44,Corporate Finance,In-house developed,2,2,2,2,0,2,3,2,2,2,Yes,No,No,General
+APP-11120,App B44,Technology Infrastructure,Third-party vendor,2,2,2,2,1,2,2,1,2,2,No,No,No,Confidential
+APP-11121,App C44,Technology Infrastructure,In-house developed,3,2,3,2,3,1,2,2,3,3,No,Yes,No,Confidential
+APP-11122,App D44,Corporate Finance,In-house developed,2,0,0,1,1,0,0,0,0,1,No,No,No,Limited Access
+APP-11123,App E44,Asset Servicing,Third-party vendor,3,2,1,3,2,2,3,2,3,3,No,Yes,No,Confidential
+APP-11124,App F44,Human Resources,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11125,App G44,Human Resources,Third-party vendor,1,0,1,1,0,0,0,1,0,1,No,No,No,General
+APP-11126,App H44,Client Reporting,Third-party vendor,0,0,0,0,0,0,0,1,0,1,No,No,Yes,General
+APP-11127,App I44,Compliance & Legal,Third-party vendor,2,1,1,1,2,1,2,1,2,1,Yes,No,Yes,Limited Access
+APP-11128,App J44,Investment Management,Third-party vendor,3,2,2,2,3,1,1,3,3,2,No,Yes,No,Confidential
+APP-11129,App K44,Asset Servicing,Third-party vendor,3,1,2,2,1,1,2,3,1,3,No,No,Yes,Limited Access
+APP-11130,App L44,Client Reporting,In-house developed,2,2,2,1,1,2,2,2,2,3,No,No,No,Confidential
+APP-11131,App M44,Compliance & Legal,In-house developed,3,3,2,3,2,3,2,2,2,3,No,Yes,No,Confidential
+APP-11132,App N44,Human Resources,In-house developed,2,3,2,2,2,2,2,3,2,2,No,Yes,Yes,Confidential
+APP-11133,App O44,Corporate Finance,In-house developed,2,2,1,2,3,2,1,2,2,2,No,No,No,Limited Access
+APP-11134,App P44,Global Markets,In-house developed,3,3,3,2,1,2,1,3,2,2,Yes,Yes,Yes,Confidential
+APP-11135,App Q44,Compliance & Legal,Third-party vendor,3,1,1,3,1,2,2,3,2,3,No,Yes,Yes,Confidential
+APP-11136,App R44,Human Resources,In-house developed,2,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-11137,App S44,Human Resources,Third-party vendor,2,1,1,3,1,2,2,3,3,2,Yes,No,Yes,General
+APP-11138,App T44,Investment Management,In-house developed,2,2,3,2,3,3,3,1,1,2,No,No,Yes,Limited Access
+APP-11139,App U44,Technology Infrastructure,In-house developed,3,1,0,0,0,1,1,2,0,1,No,No,No,Limited Access
+APP-11140,App V44,Asset Servicing,In-house developed,3,2,2,2,1,1,2,2,2,2,No,No,Yes,Limited Access
+APP-11141,App W44,Client Reporting,Third-party vendor,3,1,1,1,0,1,2,1,2,2,No,No,No,General
+APP-11142,App X44,Compliance & Legal,In-house developed,3,1,2,3,3,1,3,3,3,2,Yes,No,Yes,Confidential
+APP-11143,App Y44,Asset Servicing,Third-party vendor,3,3,2,3,2,1,2,2,2,3,Yes,Yes,No,Confidential
+APP-11144,App Z44,Investment Management,Third-party vendor,1,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-11145,App A45,Asset Servicing,In-house developed,3,2,3,3,2,1,2,3,1,2,No,No,No,Limited Access
+APP-11146,App B45,Client Reporting,In-house developed,3,3,2,2,3,2,2,3,1,1,Yes,No,No,General
+APP-11147,App C45,Global Markets,Third-party vendor,1,1,1,1,1,1,2,2,1,1,Yes,No,No,General
+APP-11148,App D45,Asset Servicing,In-house developed,3,2,1,2,0,2,2,0,1,1,No,No,No,General
+APP-11149,App E45,Compliance & Legal,In-house developed,2,1,3,1,1,2,0,1,1,2,No,No,No,Limited Access
+APP-11150,App F45,Compliance & Legal,In-house developed,3,2,2,3,3,2,2,2,1,3,Yes,No,Yes,General
+APP-11151,App G45,Global Markets,Third-party vendor,2,2,2,2,0,1,2,0,1,2,No,No,No,Limited Access
+APP-11152,App H45,Asset Servicing,In-house developed,3,2,1,1,3,2,3,3,3,2,Yes,No,No,General
+APP-11153,App I45,Global Markets,In-house developed,3,2,1,3,2,2,3,3,2,2,Yes,No,No,Limited Access
+APP-11154,App J45,Global Markets,Third-party vendor,2,3,2,3,2,1,2,3,3,3,No,Yes,Yes,Confidential
+APP-11155,App K45,Technology Infrastructure,In-house developed,2,2,2,2,1,2,1,2,1,3,Yes,No,No,General
+APP-11156,App L45,Investment Management,In-house developed,1,0,0,0,0,0,0,1,0,1,No,No,Yes,General
+APP-11157,App M45,Human Resources,Third-party vendor,1,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-11158,App N45,Investment Management,Third-party vendor,2,1,0,3,3,3,2,3,3,2,No,Yes,Yes,Confidential
+APP-11159,App O45,Corporate Finance,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11160,App P45,Global Markets,In-house developed,2,1,1,2,1,0,2,2,2,2,No,No,No,General
+APP-11161,App Q45,Human Resources,In-house developed,3,2,1,1,2,0,2,1,2,2,Yes,No,No,Limited Access
+APP-11162,App R45,Global Markets,In-house developed,1,1,1,0,0,0,0,0,0,0,No,No,Yes,General
+APP-11163,App S45,Client Reporting,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11164,App T45,Asset Servicing,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11165,App U45,Technology Infrastructure,Third-party vendor,1,1,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11166,App V45,Technology Infrastructure,In-house developed,3,2,3,2,3,3,2,3,3,2,No,Yes,No,Limited Access
+APP-11167,App W45,Investment Management,In-house developed,3,2,2,1,1,0,2,2,1,0,No,No,No,General
+APP-11168,App X45,Compliance & Legal,Third-party vendor,2,2,2,2,2,2,2,2,2,3,Yes,No,Yes,Confidential
+APP-11169,App Y45,Corporate Finance,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-11170,App Z45,Client Reporting,Third-party vendor,3,2,2,2,2,1,2,3,3,2,Yes,No,No,Confidential
+APP-11171,App A46,Corporate Finance,Third-party vendor,2,2,1,1,1,1,2,1,2,3,No,No,No,General
+APP-11172,App B46,Asset Servicing,In-house developed,3,3,1,3,2,2,3,2,2,3,No,No,Yes,Confidential
+APP-11173,App C46,Human Resources,In-house developed,2,2,3,1,1,1,2,2,2,1,Yes,Yes,No,Limited Access
+APP-11174,App D46,Corporate Finance,Third-party vendor,2,2,1,3,1,0,2,1,1,3,No,Yes,Yes,General
+APP-11175,App E46,Corporate Finance,Third-party vendor,3,3,2,2,1,1,2,2,1,2,Yes,No,Yes,Limited Access
+APP-11176,App F46,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-11177,App G46,Compliance & Legal,In-house developed,2,2,1,2,1,3,3,3,2,3,No,Yes,No,Confidential
+APP-11178,App H46,Client Reporting,In-house developed,2,2,0,2,1,2,1,0,2,0,No,No,No,Limited Access
+APP-11179,App I46,Client Reporting,In-house developed,1,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-11180,App J46,Human Resources,Third-party vendor,2,2,1,2,1,0,1,2,1,0,No,No,No,Limited Access
+APP-11181,App K46,Global Markets,In-house developed,0,0,0,1,0,0,0,1,0,0,No,No,No,General
+APP-11182,App L46,Investment Management,Third-party vendor,2,2,2,3,1,1,2,2,2,2,No,Yes,No,Limited Access
+APP-11183,App M46,Global Markets,In-house developed,3,3,1,0,2,0,2,2,0,3,No,Yes,No,Confidential
+APP-11184,App N46,Investment Management,In-house developed,3,1,1,2,1,2,3,1,2,1,No,No,No,General
+APP-11185,App O46,Corporate Finance,In-house developed,3,2,2,3,2,1,1,2,1,3,No,No,Yes,Confidential
+APP-11186,App P46,Compliance & Legal,Third-party vendor,2,1,1,2,1,0,2,2,2,2,Yes,No,No,General
+APP-11187,App Q46,Corporate Finance,In-house developed,3,3,2,2,2,3,3,3,3,3,No,No,No,Confidential
+APP-11188,App R46,Compliance & Legal,In-house developed,3,2,3,3,2,1,1,1,2,3,Yes,Yes,Yes,Limited Access
+APP-11189,App S46,Asset Servicing,Third-party vendor,2,2,1,3,2,2,2,3,2,3,Yes,No,No,Confidential
+APP-11190,App T46,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11191,App U46,Technology Infrastructure,In-house developed,3,1,1,1,1,1,2,2,1,2,Yes,No,Yes,General
+APP-11192,App V46,Client Reporting,In-house developed,2,2,2,2,2,1,1,2,1,2,No,No,No,General
+APP-11193,App W46,Asset Servicing,In-house developed,3,2,2,2,1,1,2,3,2,2,No,No,No,Limited Access
+APP-11194,App X46,Client Reporting,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-11195,App Y46,Client Reporting,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-11196,App Z46,Human Resources,Third-party vendor,2,2,2,1,2,2,1,3,1,3,No,No,Yes,Limited Access
+APP-11197,App A47,Global Markets,Third-party vendor,1,1,1,2,1,1,1,2,2,2,No,No,No,General
+APP-11198,App B47,Asset Servicing,In-house developed,3,0,0,2,2,0,2,0,2,2,No,No,Yes,Limited Access
+APP-11199,App C47,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,Yes,No,General
+APP-11200,App D47,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-11201,App E47,Client Reporting,Third-party vendor,2,0,1,1,2,1,2,2,1,1,Yes,No,Yes,Confidential
+APP-11202,App F47,Global Markets,Third-party vendor,3,2,2,0,1,2,2,2,1,3,No,No,No,Limited Access
+APP-11203,App G47,Technology Infrastructure,Third-party vendor,3,2,3,2,2,2,1,3,2,2,Yes,No,Yes,Limited Access
+APP-11204,App H47,Investment Management,In-house developed,3,2,1,2,2,2,1,2,2,3,No,No,No,Limited Access
+APP-11205,App I47,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11206,App J47,Compliance & Legal,Third-party vendor,3,1,2,2,2,1,2,2,1,2,No,No,No,Confidential
+APP-11207,App K47,Corporate Finance,In-house developed,1,0,0,1,0,0,0,1,0,0,No,No,No,General
+APP-11208,App L47,Technology Infrastructure,In-house developed,3,3,3,3,1,1,1,2,1,2,No,Yes,Yes,Confidential
+APP-11209,App M47,Global Markets,Third-party vendor,1,2,1,1,1,1,1,1,0,2,No,No,No,General
+APP-11210,App N47,Technology Infrastructure,Third-party vendor,2,2,2,1,1,1,2,3,1,3,Yes,No,No,Limited Access
+APP-11211,App O47,Corporate Finance,In-house developed,2,3,2,3,3,1,2,3,3,3,Yes,No,Yes,Confidential
+APP-11212,App P47,Human Resources,In-house developed,3,3,3,3,3,2,2,3,2,3,Yes,Yes,Yes,Confidential
+APP-11213,App Q47,Client Reporting,In-house developed,2,2,1,1,1,1,1,2,1,1,Yes,No,No,Confidential
+APP-11214,App R47,Compliance & Legal,Third-party vendor,0,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11215,App S47,Corporate Finance,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,Yes,No,General
+APP-11216,App T47,Global Markets,In-house developed,3,2,2,1,2,1,2,2,1,2,No,No,No,General
+APP-11217,App U47,Client Reporting,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-11218,App V47,Global Markets,In-house developed,3,2,1,2,2,1,3,2,3,2,No,No,Yes,Confidential
+APP-11219,App W47,Technology Infrastructure,In-house developed,3,3,2,3,1,1,3,3,2,2,No,Yes,Yes,Confidential
+APP-11220,App X47,Global Markets,Third-party vendor,2,1,2,2,1,1,2,2,1,1,Yes,No,Yes,Limited Access
+APP-11221,App Y47,Global Markets,Third-party vendor,3,3,1,0,0,0,3,2,2,1,Yes,No,Yes,General
+APP-11222,App Z47,Human Resources,Third-party vendor,2,3,3,3,1,1,3,2,1,2,No,Yes,Yes,General
+APP-11223,App A48,Compliance & Legal,Third-party vendor,3,3,3,1,3,1,2,3,3,3,No,Yes,No,Confidential
+APP-11224,App B48,Compliance & Legal,In-house developed,1,1,1,2,1,3,1,3,0,3,No,No,No,Limited Access
+APP-11225,App C48,Compliance & Legal,In-house developed,1,2,2,2,1,1,0,2,2,1,No,No,No,General
+APP-11226,App D48,Corporate Finance,In-house developed,2,2,0,2,1,0,2,2,2,2,No,No,Yes,General
+APP-11227,App E48,Human Resources,Third-party vendor,3,2,2,2,2,2,2,2,1,3,No,Yes,No,Limited Access
+APP-11228,App F48,Client Reporting,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11229,App G48,Technology Infrastructure,In-house developed,2,2,2,2,2,2,3,3,2,3,No,Yes,No,Confidential
+APP-11230,App H48,Technology Infrastructure,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-11231,App I48,Asset Servicing,Third-party vendor,3,2,1,2,0,1,3,3,1,3,No,Yes,No,Limited Access
+APP-11232,App J48,Compliance & Legal,In-house developed,3,3,2,3,3,2,3,2,2,2,Yes,Yes,Yes,Confidential
+APP-11233,App K48,Global Markets,In-house developed,0,0,0,0,0,0,1,0,0,1,No,No,No,Confidential
+APP-11234,App L48,Human Resources,In-house developed,2,2,2,2,2,3,2,3,2,3,No,No,Yes,Limited Access
+APP-11235,App M48,Compliance & Legal,Third-party vendor,2,2,2,2,0,1,2,2,1,3,No,No,No,Limited Access
+APP-11236,App N48,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-11237,App O48,Investment Management,Third-party vendor,2,2,2,1,2,2,1,2,0,2,No,No,Yes,Limited Access
+APP-11238,App P48,Corporate Finance,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,Yes,No,Limited Access
+APP-11239,App Q48,Human Resources,In-house developed,1,0,2,2,2,0,1,1,1,2,No,Yes,Yes,Limited Access
+APP-11240,App R48,Global Markets,In-house developed,3,3,2,2,2,2,3,2,1,2,Yes,No,Yes,Confidential
+APP-11241,App S48,Client Reporting,In-house developed,2,2,3,3,2,0,2,3,3,3,No,No,No,General
+APP-11242,App T48,Investment Management,In-house developed,2,1,1,1,1,1,2,2,2,3,Yes,Yes,No,General
+APP-11243,App U48,Compliance & Legal,In-house developed,3,3,1,2,2,1,2,3,2,3,No,No,Yes,Limited Access
+APP-11244,App V48,Global Markets,Third-party vendor,1,2,2,1,1,2,2,1,1,3,Yes,Yes,No,Confidential
+APP-11245,App W48,Corporate Finance,In-house developed,3,3,2,2,1,3,2,3,3,3,No,No,Yes,General
+APP-11246,App X48,Technology Infrastructure,In-house developed,3,3,2,3,2,2,3,3,3,2,No,Yes,Yes,Confidential
+APP-11247,App Y48,Compliance & Legal,Third-party vendor,2,1,0,2,0,1,1,2,1,1,No,No,No,Limited Access
+APP-11248,App Z48,Investment Management,Third-party vendor,1,0,0,1,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11249,App A49,Client Reporting,Third-party vendor,3,2,2,1,0,1,2,1,1,2,No,No,No,Confidential
+APP-11250,App B49,Client Reporting,In-house developed,3,1,2,2,1,1,2,2,2,3,Yes,No,Yes,General
+APP-11251,App C49,Corporate Finance,Third-party vendor,2,1,1,1,1,2,0,0,1,1,Yes,No,No,General
+APP-11252,App D49,Technology Infrastructure,Third-party vendor,0,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-11253,App E49,Global Markets,In-house developed,1,2,2,3,3,2,3,3,3,3,No,No,Yes,Limited Access
+APP-11254,App F49,Client Reporting,In-house developed,3,3,2,1,2,1,1,2,3,2,No,No,Yes,General
+APP-11255,App G49,Corporate Finance,In-house developed,0,0,0,0,0,0,1,0,0,0,No,No,No,Limited Access
+APP-11256,App H49,Corporate Finance,In-house developed,3,2,2,2,1,2,3,3,2,2,Yes,Yes,Yes,Confidential
+APP-11257,App I49,Corporate Finance,In-house developed,2,1,2,2,1,2,1,2,2,2,No,No,No,General
+APP-11258,App J49,Asset Servicing,In-house developed,2,0,1,2,1,1,1,1,1,3,No,No,Yes,Confidential
+APP-11259,App K49,Corporate Finance,Third-party vendor,2,2,1,2,1,2,2,1,1,2,No,Yes,No,General
+APP-11260,App L49,Compliance & Legal,Third-party vendor,2,1,1,1,2,1,3,1,1,2,Yes,No,No,General
+APP-11261,App M49,Corporate Finance,Third-party vendor,3,3,2,2,2,2,3,3,3,3,No,Yes,Yes,Limited Access
+APP-11262,App N49,Human Resources,In-house developed,3,2,2,3,2,2,2,3,3,3,No,No,No,Confidential
+APP-11263,App O49,Compliance & Legal,In-house developed,2,1,2,3,2,1,1,2,3,1,No,Yes,Yes,Limited Access
+APP-11264,App P49,Client Reporting,Third-party vendor,2,1,2,1,2,1,2,1,2,0,No,No,No,Confidential
+APP-11265,App Q49,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11266,App R49,Corporate Finance,In-house developed,2,1,2,1,3,1,1,1,1,1,No,No,No,Confidential
+APP-11267,App S49,Client Reporting,In-house developed,3,3,1,2,2,2,1,2,3,3,Yes,No,No,Confidential
+APP-11268,App T49,Technology Infrastructure,In-house developed,0,2,2,3,2,2,1,2,1,1,No,No,No,Limited Access
+APP-11269,App U49,Investment Management,In-house developed,3,2,2,2,2,2,3,3,2,3,No,No,No,Confidential
+APP-11270,App V49,Global Markets,In-house developed,2,2,2,1,1,2,1,1,0,2,No,No,No,General
+APP-11271,App W49,Asset Servicing,Third-party vendor,3,2,2,2,0,1,1,3,2,3,No,Yes,Yes,Confidential
+APP-11272,App X49,Global Markets,In-house developed,1,0,0,1,0,0,1,0,0,0,No,No,Yes,General
+APP-11273,App Y49,Compliance & Legal,In-house developed,1,1,0,0,0,0,1,1,0,0,No,No,No,General
+APP-11274,App Z49,Global Markets,Third-party vendor,3,3,2,1,1,0,1,2,0,2,No,No,No,Confidential
+APP-11275,App A50,Asset Servicing,In-house developed,3,3,2,2,3,2,3,2,2,2,Yes,Yes,No,Confidential
+APP-11276,App B50,Human Resources,Third-party vendor,3,1,2,1,1,1,2,2,2,2,No,Yes,No,Limited Access
+APP-11277,App C50,Investment Management,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11278,App D50,Human Resources,In-house developed,3,1,2,1,2,0,2,1,0,0,No,No,Yes,Limited Access
+APP-11279,App E50,Investment Management,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11280,App F50,Investment Management,In-house developed,3,3,2,1,2,2,2,3,1,3,No,No,No,Limited Access
+APP-11281,App G50,Asset Servicing,Third-party vendor,3,3,2,3,2,1,3,2,2,3,No,Yes,No,Confidential
+APP-11282,App H50,Human Resources,Third-party vendor,3,3,3,2,2,3,0,3,2,2,No,No,Yes,Confidential
+APP-11283,App I50,Compliance & Legal,In-house developed,2,2,1,1,2,1,1,3,1,2,No,No,Yes,Limited Access
+APP-11284,App J50,Asset Servicing,In-house developed,2,2,1,1,1,0,3,1,0,1,No,No,Yes,Limited Access
+APP-11285,App K50,Compliance & Legal,In-house developed,3,2,2,2,2,1,3,3,2,2,No,No,No,Confidential
+APP-11286,App L50,Global Markets,In-house developed,2,1,1,2,2,1,2,2,1,2,No,Yes,Yes,General
+APP-11287,App M50,Human Resources,Third-party vendor,2,2,2,3,2,1,2,2,2,2,Yes,No,Yes,Limited Access
+APP-11288,App N50,Client Reporting,Third-party vendor,3,3,0,1,1,1,2,1,1,1,No,No,Yes,General
+APP-11289,App O50,Human Resources,In-house developed,3,2,1,3,1,3,2,1,2,3,Yes,No,Yes,Confidential
+APP-11290,App P50,Compliance & Legal,In-house developed,2,0,0,0,0,0,0,1,0,1,No,No,Yes,General
+APP-11291,App Q50,Corporate Finance,Third-party vendor,2,2,1,2,0,1,2,1,2,2,No,No,Yes,Limited Access
+APP-11292,App R50,Corporate Finance,In-house developed,2,2,2,1,1,2,2,3,2,2,No,No,No,General
+APP-11293,App S50,Global Markets,In-house developed,3,2,2,2,0,1,2,2,2,1,No,No,No,Limited Access
+APP-11294,App T50,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11295,App U50,Technology Infrastructure,In-house developed,3,2,2,3,2,1,1,2,3,3,Yes,Yes,No,Confidential
+APP-11296,App V50,Global Markets,In-house developed,3,3,2,2,1,2,2,3,2,2,Yes,No,No,General
+APP-11297,App W50,Technology Infrastructure,Third-party vendor,1,0,0,0,0,1,0,0,0,0,No,No,No,General
+APP-11298,App X50,Technology Infrastructure,Third-party vendor,3,3,2,3,2,2,2,3,1,3,No,No,No,General
+APP-11299,App Y50,Human Resources,In-house developed,3,3,2,2,1,2,3,1,2,2,Yes,Yes,No,Limited Access
+APP-11300,App Z50,Investment Management,In-house developed,3,2,2,2,1,2,1,3,2,3,Yes,Yes,Yes,Limited Access
+APP-11301,App A51,Investment Management,In-house developed,3,3,2,2,2,1,3,3,3,2,No,No,Yes,General
+APP-11302,App B51,Asset Servicing,In-house developed,3,2,2,1,2,2,2,3,2,2,Yes,No,No,Confidential
+APP-11303,App C51,Investment Management,In-house developed,3,3,2,3,3,2,3,3,2,3,No,No,Yes,Confidential
+APP-11304,App D51,Corporate Finance,In-house developed,3,3,2,2,3,3,2,2,3,2,Yes,Yes,No,Limited Access
+APP-11305,App E51,Investment Management,In-house developed,3,2,2,2,2,2,3,3,3,3,No,Yes,Yes,Confidential
+APP-11306,App F51,Compliance & Legal,Third-party vendor,3,3,2,2,2,2,2,2,2,3,Yes,Yes,Yes,Limited Access
+APP-11307,App G51,Asset Servicing,Third-party vendor,2,2,2,1,1,3,0,2,1,3,No,Yes,No,General
+APP-11308,App H51,Global Markets,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11309,App I51,Investment Management,In-house developed,3,2,2,2,2,2,3,2,2,2,No,Yes,Yes,Confidential
+APP-11310,App J51,Global Markets,Third-party vendor,2,1,2,0,1,0,1,0,2,3,No,No,No,General
+APP-11311,App K51,Client Reporting,Third-party vendor,2,2,3,2,1,3,3,3,2,3,Yes,Yes,Yes,General
+APP-11312,App L51,Investment Management,In-house developed,3,3,3,2,2,2,3,3,2,3,Yes,Yes,No,Confidential
+APP-11313,App M51,Client Reporting,In-house developed,2,2,2,2,1,3,2,1,3,2,No,No,No,Limited Access
+APP-11314,App N51,Client Reporting,In-house developed,2,2,1,2,2,1,2,1,1,3,No,No,No,Confidential
+APP-11315,App O51,Corporate Finance,In-house developed,2,3,2,3,2,1,1,2,2,2,No,No,No,General
+APP-11316,App P51,Corporate Finance,In-house developed,3,3,2,2,1,1,3,3,3,3,Yes,No,No,Confidential
+APP-11317,App Q51,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11318,App R51,Asset Servicing,Third-party vendor,3,3,2,3,1,2,2,3,2,2,Yes,Yes,Yes,Limited Access
+APP-11319,App S51,Client Reporting,In-house developed,3,2,3,2,2,2,2,1,2,2,Yes,Yes,Yes,Limited Access
+APP-11320,App T51,Human Resources,In-house developed,3,1,2,3,1,3,3,3,2,2,Yes,Yes,No,Confidential
+APP-11321,App U51,Client Reporting,In-house developed,3,2,1,1,1,2,2,2,1,1,No,No,No,Limited Access
+APP-11322,App V51,Corporate Finance,In-house developed,3,3,3,3,1,3,3,2,2,3,No,Yes,No,Confidential
+APP-11323,App W51,Investment Management,Third-party vendor,0,0,0,0,1,0,0,1,0,0,No,No,Yes,General
+APP-11324,App X51,Human Resources,Third-party vendor,3,2,2,3,0,1,3,2,2,3,Yes,Yes,No,General
+APP-11325,App Y51,Client Reporting,In-house developed,3,2,3,3,2,2,3,2,3,3,Yes,No,Yes,Limited Access
+APP-11326,App Z51,Asset Servicing,In-house developed,3,2,2,1,1,1,1,2,0,1,No,No,No,Limited Access
+APP-11327,App A52,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11328,App B52,Global Markets,Third-party vendor,3,3,3,3,3,2,3,3,3,3,Yes,Yes,No,Limited Access
+APP-11329,App C52,Asset Servicing,Third-party vendor,2,2,2,1,0,2,2,3,3,3,No,Yes,Yes,Confidential
+APP-11330,App D52,Client Reporting,Third-party vendor,1,2,2,1,2,0,1,2,2,1,Yes,No,No,Limited Access
+APP-11331,App E52,Human Resources,In-house developed,3,3,2,2,1,1,3,3,2,2,No,Yes,Yes,Limited Access
+APP-11332,App F52,Technology Infrastructure,Third-party vendor,3,2,2,3,2,2,2,2,1,3,Yes,Yes,No,Confidential
+APP-11333,App G52,Investment Management,In-house developed,3,2,3,3,3,2,2,3,2,3,No,No,Yes,Confidential
+APP-11334,App H52,Investment Management,Third-party vendor,3,2,1,1,3,2,3,1,1,3,No,No,Yes,General
+APP-11335,App I52,Corporate Finance,In-house developed,1,0,0,1,0,0,0,0,0,1,No,No,No,General
+APP-11336,App J52,Technology Infrastructure,In-house developed,2,2,2,2,1,0,2,1,2,2,No,No,Yes,Confidential
+APP-11337,App K52,Client Reporting,In-house developed,2,1,2,0,0,0,1,1,2,2,No,Yes,Yes,Limited Access
+APP-11338,App L52,Global Markets,In-house developed,1,1,1,2,1,0,0,2,2,2,No,No,No,Limited Access
+APP-11339,App M52,Corporate Finance,In-house developed,1,0,0,1,0,0,0,0,0,1,No,No,No,General
+APP-11340,App N52,Client Reporting,Third-party vendor,3,1,2,1,1,1,1,1,2,1,No,No,Yes,Limited Access
+APP-11341,App O52,Human Resources,Third-party vendor,2,1,1,3,1,2,2,0,1,2,No,No,No,General
+APP-11342,App P52,Technology Infrastructure,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11343,App Q52,Compliance & Legal,In-house developed,2,1,1,2,1,1,1,2,3,2,No,No,No,Limited Access
+APP-11344,App R52,Technology Infrastructure,In-house developed,2,2,1,1,2,0,1,0,1,2,No,No,No,Confidential
+APP-11345,App S52,Human Resources,In-house developed,3,2,2,1,3,2,2,3,2,2,No,No,No,Confidential
+APP-11346,App T52,Corporate Finance,In-house developed,3,1,1,1,1,3,1,1,2,2,Yes,No,No,Limited Access
+APP-11347,App U52,Compliance & Legal,Third-party vendor,2,2,2,2,2,1,1,1,1,2,Yes,Yes,No,General
+APP-11348,App V52,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,Confidential
+APP-11349,App W52,Compliance & Legal,Third-party vendor,0,0,1,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11350,App X52,Investment Management,In-house developed,2,1,2,2,1,2,2,1,2,3,No,No,Yes,General
+APP-11351,App Y52,Technology Infrastructure,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11352,App Z52,Compliance & Legal,In-house developed,2,1,2,2,1,0,3,2,2,1,No,No,No,Limited Access
+APP-11353,App A53,Human Resources,Third-party vendor,2,0,2,2,1,1,1,2,2,1,No,No,No,General
+APP-11354,App B53,Investment Management,Third-party vendor,1,0,0,0,0,0,1,0,0,1,No,No,No,General
+APP-11355,App C53,Compliance & Legal,Third-party vendor,3,2,1,1,2,1,1,2,1,2,No,No,No,General
+APP-11356,App D53,Asset Servicing,Third-party vendor,3,1,1,1,1,1,3,3,2,2,Yes,No,Yes,Limited Access
+APP-11357,App E53,Asset Servicing,Third-party vendor,2,2,0,1,1,0,2,2,1,3,No,No,No,Confidential
+APP-11358,App F53,Technology Infrastructure,In-house developed,1,1,1,1,2,1,2,0,1,1,No,No,No,Limited Access
+APP-11359,App G53,Client Reporting,Third-party vendor,2,3,2,1,2,0,3,2,1,3,No,No,No,Confidential
+APP-11360,App H53,Client Reporting,Third-party vendor,3,2,2,3,2,2,3,2,2,3,No,No,No,Confidential
+APP-11361,App I53,Client Reporting,Third-party vendor,3,3,2,3,1,1,2,3,2,1,Yes,Yes,No,Limited Access
+APP-11362,App J53,Client Reporting,Third-party vendor,3,1,3,3,2,2,3,2,1,3,No,Yes,Yes,Limited Access
+APP-11363,App K53,Technology Infrastructure,In-house developed,1,0,1,0,0,0,0,1,0,0,Yes,Yes,No,General
+APP-11364,App L53,Technology Infrastructure,In-house developed,3,2,2,1,2,1,2,2,2,2,No,No,No,Confidential
+APP-11365,App M53,Corporate Finance,In-house developed,3,1,1,3,1,3,2,3,2,3,No,No,No,Limited Access
+APP-11366,App N53,Corporate Finance,Third-party vendor,3,2,1,3,2,2,2,2,3,2,No,Yes,Yes,Limited Access
+APP-11367,App O53,Investment Management,In-house developed,1,0,1,0,0,0,1,0,0,0,No,No,Yes,General
+APP-11368,App P53,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,1,0,No,No,No,General
+APP-11369,App Q53,Global Markets,In-house developed,3,2,2,3,1,3,3,3,2,3,Yes,Yes,No,General
+APP-11370,App R53,Investment Management,In-house developed,2,2,1,2,1,2,1,1,2,1,No,Yes,No,Limited Access
+APP-11371,App S53,Human Resources,In-house developed,3,3,2,3,2,2,3,3,2,3,No,No,Yes,Confidential
+APP-11372,App T53,Compliance & Legal,Third-party vendor,3,3,2,3,1,2,3,2,2,2,No,Yes,Yes,Confidential
+APP-11373,App U53,Human Resources,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,Limited Access
+APP-11374,App V53,Client Reporting,In-house developed,3,2,2,2,2,0,2,3,2,3,No,No,No,Limited Access
+APP-11375,App W53,Global Markets,In-house developed,2,1,1,1,2,0,1,2,2,0,No,Yes,No,Confidential
+APP-11376,App X53,Investment Management,Third-party vendor,2,2,3,2,1,2,2,3,2,3,Yes,No,No,Confidential
+APP-11377,App Y53,Corporate Finance,Third-party vendor,3,3,1,3,3,1,2,2,0,2,No,No,No,Limited Access
+APP-11378,App Z53,Technology Infrastructure,Third-party vendor,3,3,3,2,2,0,1,2,3,2,No,Yes,No,Limited Access
+APP-11379,App A54,Global Markets,In-house developed,1,2,1,0,0,1,3,1,1,2,Yes,No,No,General
+APP-11380,App B54,Corporate Finance,In-house developed,0,1,0,0,0,0,0,0,1,0,No,No,No,General
+APP-11381,App C54,Human Resources,Third-party vendor,2,1,1,1,2,1,0,2,1,2,No,No,No,Limited Access
+APP-11382,App D54,Technology Infrastructure,In-house developed,3,2,2,1,3,1,2,2,3,3,Yes,Yes,No,Confidential
+APP-11383,App E54,Investment Management,In-house developed,3,3,2,2,2,2,3,2,2,3,No,Yes,No,Confidential
+APP-11384,App F54,Technology Infrastructure,In-house developed,3,2,2,2,1,2,2,3,2,1,No,Yes,No,General
+APP-11385,App G54,Compliance & Legal,In-house developed,3,2,1,1,1,1,1,2,0,0,No,No,No,Limited Access
+APP-11386,App H54,Investment Management,In-house developed,3,2,3,2,3,2,3,2,1,2,No,Yes,Yes,Confidential
+APP-11387,App I54,Global Markets,Third-party vendor,3,1,1,2,1,1,2,0,1,1,No,Yes,Yes,Limited Access
+APP-11388,App J54,Compliance & Legal,Third-party vendor,3,2,3,3,1,2,2,2,1,3,Yes,No,No,Confidential
+APP-11389,App K54,Client Reporting,In-house developed,3,3,2,2,3,2,2,2,3,3,Yes,No,Yes,Confidential
+APP-11390,App L54,Human Resources,In-house developed,2,3,2,2,0,2,3,2,2,2,No,No,No,Confidential
+APP-11391,App M54,Asset Servicing,In-house developed,1,0,0,0,0,0,1,0,0,0,No,No,No,Limited Access
+APP-11392,App N54,Asset Servicing,In-house developed,3,2,3,2,2,2,3,2,3,3,No,No,Yes,Confidential
+APP-11393,App O54,Corporate Finance,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11394,App P54,Technology Infrastructure,In-house developed,1,2,2,1,2,1,2,1,1,1,No,Yes,No,Limited Access
+APP-11395,App Q54,Corporate Finance,In-house developed,3,3,2,2,1,2,3,2,2,2,No,No,No,Confidential
+APP-11396,App R54,Human Resources,Third-party vendor,3,2,2,2,2,3,1,2,2,3,No,No,Yes,General
+APP-11397,App S54,Human Resources,In-house developed,1,0,0,0,0,0,1,0,0,1,No,No,No,Limited Access
+APP-11398,App T54,Asset Servicing,In-house developed,2,3,2,1,1,2,2,3,3,3,No,No,Yes,Confidential
+APP-11399,App U54,Human Resources,In-house developed,2,1,0,2,0,1,1,1,0,2,Yes,Yes,No,Limited Access
+APP-11400,App V54,Global Markets,In-house developed,3,2,3,2,2,1,2,3,3,2,No,No,No,Confidential
+APP-11401,App W54,Human Resources,Third-party vendor,2,3,2,3,2,0,1,3,2,3,Yes,No,No,Limited Access
+APP-11402,App X54,Compliance & Legal,Third-party vendor,3,3,2,3,1,2,2,3,1,3,No,No,No,General
+APP-11403,App Y54,Human Resources,Third-party vendor,2,2,1,3,2,2,3,2,2,3,No,No,Yes,General
+APP-11404,App Z54,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,1,0,No,No,No,General
+APP-11405,App A55,Compliance & Legal,In-house developed,2,2,1,1,1,0,2,2,1,1,Yes,No,No,General
+APP-11406,App B55,Client Reporting,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11407,App C55,Compliance & Legal,Third-party vendor,2,2,1,2,2,1,1,1,1,1,Yes,No,No,General
+APP-11408,App D55,Technology Infrastructure,In-house developed,3,2,2,1,0,1,2,2,1,2,No,No,No,Confidential
+APP-11409,App E55,Investment Management,In-house developed,2,1,1,1,1,1,1,1,2,2,No,No,No,General
+APP-11410,App F55,Compliance & Legal,In-house developed,2,3,1,1,1,1,1,1,2,1,No,No,No,Limited Access
+APP-11411,App G55,Corporate Finance,Third-party vendor,0,0,0,0,0,0,1,0,0,1,No,No,No,General
+APP-11412,App H55,Technology Infrastructure,In-house developed,3,2,2,3,2,2,1,2,1,3,No,Yes,Yes,General
+APP-11413,App I55,Asset Servicing,In-house developed,1,1,0,0,0,0,0,0,0,0,No,Yes,No,General
+APP-11414,App J55,Corporate Finance,In-house developed,2,1,0,0,0,2,0,2,2,3,No,No,No,General
+APP-11415,App K55,Human Resources,In-house developed,3,1,3,2,1,1,2,3,2,2,Yes,No,No,Limited Access
+APP-11416,App L55,Human Resources,In-house developed,1,1,0,0,0,0,1,0,1,0,No,No,No,General
+APP-11417,App M55,Client Reporting,Third-party vendor,2,2,2,2,1,1,2,0,0,0,No,No,No,General
+APP-11418,App N55,Client Reporting,In-house developed,2,2,1,2,1,1,1,3,0,2,No,No,No,General
+APP-11419,App O55,Investment Management,In-house developed,3,3,3,2,1,2,2,2,2,3,No,Yes,No,Limited Access
+APP-11420,App P55,Asset Servicing,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11421,App Q55,Client Reporting,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11422,App R55,Human Resources,In-house developed,2,1,2,1,1,2,1,2,1,2,No,No,No,General
+APP-11423,App S55,Client Reporting,Third-party vendor,3,1,2,3,2,2,3,2,3,3,Yes,Yes,No,Confidential
+APP-11424,App T55,Investment Management,In-house developed,3,2,2,2,1,2,2,2,3,3,No,Yes,No,Confidential
+APP-11425,App U55,Global Markets,Third-party vendor,3,2,0,1,0,2,1,1,1,2,No,No,No,General
+APP-11426,App V55,Corporate Finance,In-house developed,3,3,2,3,2,2,3,3,3,3,No,No,No,Confidential
+APP-11427,App W55,Compliance & Legal,In-house developed,3,2,2,2,2,2,2,2,2,2,Yes,No,Yes,Limited Access
+APP-11428,App X55,Asset Servicing,In-house developed,3,3,2,2,1,1,3,3,2,2,Yes,No,Yes,Limited Access
+APP-11429,App Y55,Asset Servicing,Third-party vendor,3,2,3,1,1,2,3,3,1,3,No,No,Yes,Confidential
+APP-11430,App Z55,Corporate Finance,Third-party vendor,3,3,2,3,2,2,2,2,3,3,Yes,No,Yes,Confidential
+APP-11431,App A56,Technology Infrastructure,In-house developed,1,0,0,1,0,0,0,0,0,0,Yes,No,No,General
+APP-11432,App B56,Investment Management,In-house developed,3,2,3,2,2,3,3,2,3,3,No,Yes,Yes,Limited Access
+APP-11433,App C56,Human Resources,In-house developed,3,2,2,1,2,2,3,2,2,2,No,No,Yes,Confidential
+APP-11434,App D56,Corporate Finance,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11435,App E56,Technology Infrastructure,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11436,App F56,Investment Management,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11437,App G56,Global Markets,Third-party vendor,1,2,2,0,0,1,3,1,0,2,No,No,No,General
+APP-11438,App H56,Investment Management,Third-party vendor,1,0,0,0,0,0,1,0,0,0,No,No,No,Confidential
+APP-11439,App I56,Asset Servicing,In-house developed,3,0,2,2,2,2,2,1,1,2,No,Yes,No,General
+APP-11440,App J56,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11441,App K56,Investment Management,In-house developed,0,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11442,App L56,Technology Infrastructure,In-house developed,2,0,1,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11443,App M56,Client Reporting,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11444,App N56,Investment Management,In-house developed,3,3,2,3,3,3,2,3,3,3,Yes,No,Yes,Confidential
+APP-11445,App O56,Client Reporting,Third-party vendor,3,3,3,1,1,2,3,1,2,2,No,No,No,Confidential
+APP-11446,App P56,Global Markets,In-house developed,3,3,3,2,3,2,2,3,0,2,No,Yes,No,Limited Access
+APP-11447,App Q56,Client Reporting,In-house developed,3,1,3,2,2,3,2,3,3,3,No,Yes,Yes,Confidential
+APP-11448,App R56,Technology Infrastructure,Third-party vendor,3,2,1,2,1,0,2,1,1,1,No,No,Yes,Confidential
+APP-11449,App S56,Corporate Finance,In-house developed,3,3,3,2,2,2,2,2,3,2,Yes,No,Yes,Confidential
+APP-11450,App T56,Asset Servicing,Third-party vendor,3,2,1,2,1,3,2,2,3,2,No,Yes,No,Limited Access
+APP-11451,App U56,Corporate Finance,In-house developed,2,0,1,1,1,0,2,2,1,2,No,No,No,Limited Access
+APP-11452,App V56,Human Resources,In-house developed,3,1,1,0,2,1,2,2,2,2,No,Yes,Yes,Confidential
+APP-11453,App W56,Asset Servicing,Third-party vendor,2,2,1,1,1,1,2,1,1,2,Yes,No,No,General
+APP-11454,App X56,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11455,App Y56,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11456,App Z56,Investment Management,In-house developed,3,3,3,3,1,1,3,3,2,3,No,Yes,Yes,Confidential
+APP-11457,App A57,Client Reporting,In-house developed,3,1,1,2,2,0,1,2,2,0,No,No,No,General
+APP-11458,App B57,Client Reporting,Third-party vendor,2,1,2,1,2,2,2,2,2,2,No,Yes,No,Limited Access
+APP-11459,App C57,Technology Infrastructure,Third-party vendor,3,2,2,1,1,0,2,1,2,2,Yes,No,No,General
+APP-11460,App D57,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11461,App E57,Technology Infrastructure,Third-party vendor,2,2,2,2,2,1,2,1,0,1,No,No,No,Limited Access
+APP-11462,App F57,Investment Management,In-house developed,0,1,0,0,0,0,0,0,0,0,No,No,No,Confidential
+APP-11463,App G57,Global Markets,In-house developed,3,2,2,1,2,2,2,2,2,3,Yes,Yes,No,General
+APP-11464,App H57,Compliance & Legal,Third-party vendor,1,1,2,2,1,1,2,2,1,1,No,No,No,General
+APP-11465,App I57,Global Markets,In-house developed,2,2,2,2,1,1,2,3,1,3,No,No,No,Confidential
+APP-11466,App J57,Client Reporting,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11467,App K57,Compliance & Legal,In-house developed,0,0,0,0,0,1,0,0,0,0,No,No,No,Limited Access
+APP-11468,App L57,Investment Management,In-house developed,1,0,0,0,0,0,0,1,0,1,No,No,No,Limited Access
+APP-11469,App M57,Corporate Finance,In-house developed,3,2,2,2,1,1,3,3,2,3,No,No,Yes,Confidential
+APP-11470,App N57,Asset Servicing,Third-party vendor,3,1,1,0,0,1,2,2,0,2,No,No,No,Limited Access
+APP-11471,App O57,Human Resources,Third-party vendor,3,3,3,2,2,3,3,2,2,3,No,No,No,Limited Access
+APP-11472,App P57,Corporate Finance,Third-party vendor,2,1,2,1,1,1,2,2,1,2,No,No,No,General
+APP-11473,App Q57,Compliance & Legal,In-house developed,1,1,1,0,0,0,1,0,0,0,No,No,No,General
+APP-11474,App R57,Corporate Finance,Third-party vendor,1,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-11475,App S57,Client Reporting,Third-party vendor,3,2,0,2,2,1,1,3,2,1,No,Yes,No,Limited Access
+APP-11476,App T57,Corporate Finance,In-house developed,2,2,1,2,2,1,1,1,3,2,No,No,No,General
+APP-11477,App U57,Investment Management,In-house developed,3,3,1,3,3,2,3,3,3,3,No,Yes,Yes,Confidential
+APP-11478,App V57,Asset Servicing,In-house developed,3,2,3,2,3,1,3,2,3,2,No,No,No,Confidential
+APP-11479,App W57,Technology Infrastructure,In-house developed,3,2,1,3,2,2,1,3,3,3,Yes,Yes,Yes,Limited Access
+APP-11480,App X57,Human Resources,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-11481,App Y57,Technology Infrastructure,In-house developed,1,1,1,2,2,2,2,2,1,1,No,No,Yes,General
+APP-11482,App Z57,Investment Management,In-house developed,1,0,1,1,0,0,0,0,0,0,No,No,No,General
+APP-11483,App A58,Asset Servicing,In-house developed,3,2,1,1,0,2,1,3,2,2,No,Yes,Yes,Limited Access
+APP-11484,App B58,Global Markets,Third-party vendor,3,2,0,2,2,1,1,2,1,2,No,No,No,General
+APP-11485,App C58,Global Markets,In-house developed,2,3,2,0,1,1,2,2,1,1,No,No,Yes,General
+APP-11486,App D58,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11487,App E58,Global Markets,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11488,App F58,Asset Servicing,In-house developed,3,3,3,3,2,1,1,3,2,2,Yes,Yes,Yes,Confidential
+APP-11489,App G58,Compliance & Legal,In-house developed,3,2,1,1,1,2,0,2,1,2,No,No,No,General
+APP-11490,App H58,Client Reporting,Third-party vendor,3,2,1,0,0,1,1,0,1,1,Yes,No,No,Limited Access
+APP-11491,App I58,Global Markets,In-house developed,3,3,3,2,2,2,2,2,1,1,No,No,Yes,Limited Access
+APP-11492,App J58,Compliance & Legal,In-house developed,2,2,0,1,1,1,2,1,2,2,No,Yes,No,Limited Access
+APP-11493,App K58,Investment Management,Third-party vendor,3,2,1,2,3,1,3,1,3,1,Yes,No,No,General
+APP-11494,App L58,Corporate Finance,Third-party vendor,3,3,2,1,2,2,2,3,2,3,Yes,Yes,Yes,Confidential
+APP-11495,App M58,Investment Management,In-house developed,1,1,0,0,0,0,0,0,0,1,No,Yes,No,Confidential
+APP-11496,App N58,Compliance & Legal,Third-party vendor,2,1,1,1,1,1,1,1,1,2,No,No,No,General
+APP-11497,App O58,Compliance & Legal,Third-party vendor,1,0,0,1,0,0,0,0,0,1,No,No,No,Limited Access
+APP-11498,App P58,Human Resources,Third-party vendor,3,2,3,1,1,1,2,2,0,3,No,No,No,General
+APP-11499,App Q58,Technology Infrastructure,In-house developed,2,0,2,1,0,2,1,2,2,1,Yes,No,No,Limited Access
+APP-11500,App R58,Global Markets,In-house developed,3,3,3,2,2,2,1,2,1,2,No,Yes,Yes,Limited Access
+APP-11501,App S58,Human Resources,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11502,App T58,Corporate Finance,In-house developed,3,2,3,3,2,3,2,2,3,2,No,Yes,Yes,Limited Access
+APP-11503,App U58,Corporate Finance,In-house developed,1,1,1,1,2,1,0,1,1,2,No,No,No,Limited Access
+APP-11504,App V58,Technology Infrastructure,In-house developed,3,2,1,2,2,2,2,3,2,3,No,Yes,No,Limited Access
+APP-11505,App W58,Human Resources,In-house developed,3,1,2,2,1,2,2,2,1,2,No,No,No,General
+APP-11506,App X58,Corporate Finance,Third-party vendor,1,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-11507,App Y58,Investment Management,In-house developed,3,1,2,1,2,2,2,3,2,2,Yes,No,No,Limited Access
+APP-11508,App Z58,Global Markets,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11509,App A59,Corporate Finance,Third-party vendor,3,2,2,1,1,1,2,1,2,3,No,Yes,No,Limited Access
+APP-11510,App B59,Corporate Finance,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,Yes,Limited Access
+APP-11511,App C59,Human Resources,Third-party vendor,1,0,1,1,0,0,0,1,0,1,No,No,No,General
+APP-11512,App D59,Global Markets,Third-party vendor,3,2,3,2,3,1,3,3,2,2,Yes,No,Yes,Confidential
+APP-11513,App E59,Human Resources,In-house developed,3,2,1,1,2,3,1,3,1,3,No,No,No,General
+APP-11514,App F59,Technology Infrastructure,Third-party vendor,3,1,2,0,0,0,3,2,1,1,No,No,No,Limited Access
+APP-11515,App G59,Client Reporting,In-house developed,0,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11516,App H59,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,1,Yes,No,No,Limited Access
+APP-11517,App I59,Global Markets,In-house developed,3,0,2,2,0,2,1,3,1,2,No,No,No,General
+APP-11518,App J59,Investment Management,In-house developed,2,3,1,1,0,1,1,2,0,2,Yes,No,No,General
+APP-11519,App K59,Corporate Finance,Third-party vendor,2,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11520,App L59,Human Resources,In-house developed,3,1,1,1,0,1,2,1,2,2,No,No,No,Limited Access
+APP-11521,App M59,Investment Management,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11522,App N59,Human Resources,In-house developed,0,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11523,App O59,Asset Servicing,In-house developed,3,1,2,1,2,1,0,3,2,2,No,No,Yes,Limited Access
+APP-11524,App P59,Compliance & Legal,Third-party vendor,3,1,1,1,1,3,3,2,2,2,No,No,No,Confidential
+APP-11525,App Q59,Human Resources,In-house developed,2,2,2,3,1,1,1,2,1,2,No,Yes,Yes,Confidential
+APP-11526,App R59,Human Resources,Third-party vendor,2,2,3,2,0,2,2,1,2,2,No,Yes,No,Confidential
+APP-11527,App S59,Client Reporting,Third-party vendor,1,1,2,3,1,0,2,2,0,2,No,No,No,Limited Access
+APP-11528,App T59,Corporate Finance,In-house developed,3,1,3,3,3,2,3,1,2,1,No,No,No,Limited Access
+APP-11529,App U59,Asset Servicing,In-house developed,2,3,3,3,2,3,3,3,2,3,No,Yes,No,Confidential
+APP-11530,App V59,Compliance & Legal,In-house developed,3,3,3,3,2,3,3,3,3,3,Yes,Yes,Yes,Confidential
+APP-11531,App W59,Asset Servicing,In-house developed,2,2,2,1,0,0,0,1,2,2,No,No,No,Confidential
+APP-11532,App X59,Client Reporting,In-house developed,3,2,3,3,3,2,2,2,3,3,No,No,No,Confidential
+APP-11533,App Y59,Human Resources,In-house developed,3,2,2,3,2,2,2,0,2,2,Yes,Yes,No,Limited Access
+APP-11534,App Z59,Asset Servicing,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11535,App A60,Human Resources,In-house developed,3,1,1,2,3,0,0,2,2,2,No,Yes,No,Confidential
+APP-11536,App B60,Asset Servicing,In-house developed,1,1,2,1,0,0,2,0,1,1,No,No,No,Limited Access
+APP-11537,App C60,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,1,1,0,No,No,No,General
+APP-11538,App D60,Client Reporting,Third-party vendor,3,2,0,1,2,1,2,2,3,1,No,No,Yes,General
+APP-11539,App E60,Client Reporting,Third-party vendor,2,2,2,3,2,2,3,3,2,2,Yes,Yes,No,Confidential
+APP-11540,App F60,Global Markets,Third-party vendor,1,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-11541,App G60,Compliance & Legal,Third-party vendor,2,1,2,1,1,0,2,2,1,3,No,No,No,Limited Access
+APP-11542,App H60,Technology Infrastructure,Third-party vendor,2,0,1,1,1,1,1,0,1,2,No,No,No,General
+APP-11543,App I60,Investment Management,In-house developed,0,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11544,App J60,Investment Management,Third-party vendor,3,1,1,3,3,1,2,2,2,2,Yes,No,No,General
+APP-11545,App K60,Compliance & Legal,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11546,App L60,Corporate Finance,In-house developed,3,2,1,2,1,1,3,3,2,3,No,No,No,Limited Access
+APP-11547,App M60,Human Resources,In-house developed,2,1,3,2,2,2,2,2,3,3,Yes,No,Yes,Confidential
+APP-11548,App N60,Technology Infrastructure,Third-party vendor,3,3,2,2,2,2,3,3,3,3,No,No,Yes,Limited Access
+APP-11549,App O60,Asset Servicing,Third-party vendor,1,0,0,0,1,0,0,0,0,0,No,No,No,General
+APP-11550,App P60,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,1,No,Yes,No,General
+APP-11551,App Q60,Technology Infrastructure,In-house developed,1,1,1,1,1,1,2,1,1,1,No,No,No,General
+APP-11552,App R60,Global Markets,In-house developed,3,2,2,2,0,0,2,2,1,3,No,No,No,General
+APP-11553,App S60,Compliance & Legal,In-house developed,2,1,1,2,1,1,1,2,2,3,No,No,Yes,Confidential
+APP-11554,App T60,Client Reporting,In-house developed,3,3,2,2,1,3,1,3,2,2,No,Yes,No,Limited Access
+APP-11555,App U60,Technology Infrastructure,In-house developed,2,2,2,0,1,2,0,2,1,0,No,No,No,General
+APP-11556,App V60,Global Markets,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11557,App W60,Global Markets,In-house developed,1,0,0,0,0,0,0,1,0,0,Yes,No,Yes,General
+APP-11558,App X60,Compliance & Legal,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,Yes,No,Confidential
+APP-11559,App Y60,Asset Servicing,Third-party vendor,3,2,2,1,1,2,3,2,2,2,No,Yes,Yes,Confidential
+APP-11560,App Z60,Corporate Finance,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11561,App A61,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-11562,App B61,Investment Management,In-house developed,2,2,1,2,2,2,2,3,3,3,No,No,No,Limited Access
+APP-11563,App C61,Human Resources,In-house developed,0,1,0,0,0,0,0,0,0,1,Yes,No,No,General
+APP-11564,App D61,Global Markets,Third-party vendor,2,2,1,2,2,3,2,2,1,1,No,No,No,General
+APP-11565,App E61,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11566,App F61,Global Markets,In-house developed,3,2,2,2,3,3,3,2,2,2,Yes,No,No,Limited Access
+APP-11567,App G61,Global Markets,In-house developed,2,1,1,2,2,1,1,3,1,2,No,Yes,No,General
+APP-11568,App H61,Global Markets,In-house developed,1,1,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-11569,App I61,Client Reporting,In-house developed,3,2,3,3,1,1,1,3,3,3,No,Yes,Yes,Confidential
+APP-11570,App J61,Corporate Finance,Third-party vendor,1,0,0,0,0,0,0,0,1,0,No,No,No,General
+APP-11571,App K61,Corporate Finance,In-house developed,2,2,2,1,0,2,2,2,2,2,No,Yes,No,Limited Access
+APP-11572,App L61,Global Markets,In-house developed,3,2,3,2,2,2,2,3,2,3,Yes,Yes,No,Limited Access
+APP-11573,App M61,Human Resources,Third-party vendor,1,1,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11574,App N61,Human Resources,In-house developed,3,2,1,1,1,1,2,2,3,1,No,Yes,No,Limited Access
+APP-11575,App O61,Technology Infrastructure,In-house developed,3,3,2,3,1,3,2,2,3,3,Yes,Yes,No,Limited Access
+APP-11576,App P61,Investment Management,In-house developed,2,2,1,2,0,2,2,2,0,2,Yes,No,Yes,Limited Access
+APP-11577,App Q61,Investment Management,In-house developed,2,2,2,1,1,2,1,3,1,3,No,Yes,No,Limited Access
+APP-11578,App R61,Asset Servicing,In-house developed,1,0,0,0,1,0,0,0,0,0,No,No,No,General
+APP-11579,App S61,Compliance & Legal,In-house developed,3,1,0,1,1,0,1,2,2,3,No,No,No,General
+APP-11580,App T61,Global Markets,Third-party vendor,2,2,0,1,2,2,2,2,1,1,No,Yes,No,General
+APP-11581,App U61,Corporate Finance,Third-party vendor,2,3,1,3,1,2,1,2,2,2,No,No,No,General
+APP-11582,App V61,Asset Servicing,Third-party vendor,3,3,2,2,2,2,2,1,3,3,Yes,No,No,Confidential
+APP-11583,App W61,Technology Infrastructure,In-house developed,3,2,2,1,3,0,3,2,2,2,No,No,Yes,Confidential
+APP-11584,App X61,Compliance & Legal,Third-party vendor,3,3,3,2,3,1,3,2,2,3,Yes,No,Yes,Confidential
+APP-11585,App Y61,Global Markets,In-house developed,3,3,2,3,2,2,2,2,3,3,No,No,No,Limited Access
+APP-11586,App Z61,Asset Servicing,Third-party vendor,2,0,0,0,0,0,0,0,0,1,No,Yes,No,General
+APP-11587,App A62,Global Markets,In-house developed,3,2,2,3,1,2,2,2,2,1,No,Yes,Yes,Confidential
+APP-11588,App B62,Client Reporting,Third-party vendor,2,2,1,1,1,1,1,1,1,1,No,Yes,No,General
+APP-11589,App C62,Human Resources,In-house developed,2,1,1,1,1,2,0,2,0,3,No,Yes,No,General
+APP-11590,App D62,Investment Management,In-house developed,3,2,1,2,2,2,2,3,3,3,No,Yes,Yes,Confidential
+APP-11591,App E62,Asset Servicing,In-house developed,3,2,0,2,1,0,1,1,2,2,No,No,No,General
+APP-11592,App F62,Human Resources,In-house developed,2,1,3,3,2,1,2,1,1,2,No,No,No,Limited Access
+APP-11593,App G62,Global Markets,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,Limited Access
+APP-11594,App H62,Human Resources,In-house developed,2,2,2,2,2,1,3,2,2,3,No,No,No,Confidential
+APP-11595,App I62,Asset Servicing,In-house developed,2,1,3,2,1,1,3,1,1,3,No,Yes,Yes,Confidential
+APP-11596,App J62,Compliance & Legal,Third-party vendor,3,2,2,2,1,0,3,3,3,2,No,No,No,Limited Access
+APP-11597,App K62,Technology Infrastructure,Third-party vendor,3,3,2,2,0,2,1,1,2,2,No,No,Yes,Limited Access
+APP-11598,App L62,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11599,App M62,Asset Servicing,In-house developed,3,2,1,2,1,1,2,1,2,2,No,No,No,General
+APP-11600,App N62,Technology Infrastructure,In-house developed,2,3,1,1,1,1,1,0,1,2,No,Yes,No,General
+APP-11601,App O62,Compliance & Legal,Third-party vendor,2,2,2,0,2,2,2,3,2,3,No,No,Yes,Confidential
+APP-11602,App P62,Asset Servicing,In-house developed,1,1,1,0,0,0,0,0,0,0,No,No,No,General
+APP-11603,App Q62,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11604,App R62,Human Resources,Third-party vendor,3,3,3,2,2,1,3,3,2,3,Yes,Yes,Yes,Confidential
+APP-11605,App S62,Compliance & Legal,In-house developed,1,0,0,0,0,0,1,1,0,0,No,No,No,General
+APP-11606,App T62,Global Markets,In-house developed,3,2,2,3,3,1,2,3,2,3,No,No,No,Confidential
+APP-11607,App U62,Compliance & Legal,In-house developed,2,1,2,1,1,0,1,1,1,3,No,Yes,No,Limited Access
+APP-11608,App V62,Investment Management,In-house developed,2,2,2,3,2,2,3,2,3,3,Yes,Yes,No,Confidential
+APP-11609,App W62,Client Reporting,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-11610,App X62,Compliance & Legal,In-house developed,3,3,2,2,1,1,2,3,2,2,No,Yes,Yes,Limited Access
+APP-11611,App Y62,Corporate Finance,In-house developed,3,3,3,2,3,3,2,2,2,3,No,Yes,No,Limited Access
+APP-11612,App Z62,Asset Servicing,In-house developed,2,3,1,1,2,1,1,2,2,2,No,No,No,Limited Access
+APP-11613,App A63,Corporate Finance,Third-party vendor,2,2,0,2,1,2,2,2,2,1,No,No,Yes,Limited Access
+APP-11614,App B63,Asset Servicing,Third-party vendor,3,2,2,2,3,3,2,3,2,3,Yes,Yes,Yes,Confidential
+APP-11615,App C63,Client Reporting,Third-party vendor,3,3,3,2,1,2,3,2,3,3,No,No,No,Limited Access
+APP-11616,App D63,Client Reporting,In-house developed,3,2,2,1,2,2,1,3,2,2,Yes,No,No,General
+APP-11617,App E63,Asset Servicing,Third-party vendor,1,2,2,1,0,1,2,1,2,3,No,No,Yes,Limited Access
+APP-11618,App F63,Compliance & Legal,Third-party vendor,2,2,2,3,2,2,3,2,2,3,No,Yes,No,Limited Access
+APP-11619,App G63,Human Resources,In-house developed,3,3,2,2,2,2,3,3,2,2,No,Yes,No,Confidential
+APP-11620,App H63,Corporate Finance,In-house developed,3,1,3,3,2,2,2,3,1,1,Yes,Yes,No,Limited Access
+APP-11621,App I63,Investment Management,In-house developed,3,2,3,1,0,1,1,1,2,2,No,No,No,Limited Access
+APP-11622,App J63,Human Resources,Third-party vendor,2,3,2,3,3,1,3,3,3,3,Yes,Yes,No,Limited Access
+APP-11623,App K63,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,Yes,Yes,General
+APP-11624,App L63,Human Resources,In-house developed,2,2,2,2,1,1,2,1,2,2,No,No,No,Confidential
+APP-11625,App M63,Client Reporting,In-house developed,3,2,2,2,2,1,2,3,3,3,No,Yes,Yes,Confidential
+APP-11626,App N63,Client Reporting,In-house developed,3,1,2,1,3,1,3,2,2,1,No,Yes,No,Confidential
+APP-11627,App O63,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11628,App P63,Investment Management,Third-party vendor,3,1,1,1,1,1,2,2,1,2,No,No,No,Confidential
+APP-11629,App Q63,Global Markets,Third-party vendor,3,2,3,3,3,3,3,3,2,3,Yes,No,No,Confidential
+APP-11630,App R63,Investment Management,Third-party vendor,3,3,1,3,3,2,3,3,2,2,No,Yes,Yes,Confidential
+APP-11631,App S63,Global Markets,Third-party vendor,2,2,2,2,1,1,2,2,0,1,No,No,No,Confidential
+APP-11632,App T63,Global Markets,Third-party vendor,0,1,0,0,0,0,1,0,0,0,No,No,No,General
+APP-11633,App U63,Investment Management,Third-party vendor,3,2,1,2,0,1,1,2,2,2,No,No,No,Confidential
+APP-11634,App V63,Technology Infrastructure,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11635,App W63,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11636,App X63,Compliance & Legal,Third-party vendor,3,1,2,1,0,0,3,3,1,1,No,No,No,General
+APP-11637,App Y63,Client Reporting,In-house developed,2,3,2,3,2,1,1,2,3,2,No,No,No,Limited Access
+APP-11638,App Z63,Compliance & Legal,In-house developed,3,1,1,3,2,1,2,1,1,1,No,No,No,General
+APP-11639,App A64,Human Resources,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11640,App B64,Client Reporting,Third-party vendor,3,2,2,3,1,2,2,2,2,3,Yes,Yes,Yes,Limited Access
+APP-11641,App C64,Global Markets,In-house developed,1,1,0,2,0,1,2,0,1,2,No,No,Yes,General
+APP-11642,App D64,Client Reporting,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11643,App E64,Human Resources,Third-party vendor,3,3,2,2,1,1,0,3,2,3,No,No,No,Confidential
+APP-11644,App F64,Human Resources,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11645,App G64,Human Resources,In-house developed,0,1,0,0,0,0,0,0,0,0,No,No,No,Confidential
+APP-11646,App H64,Client Reporting,In-house developed,2,3,2,2,3,3,3,2,2,2,No,No,Yes,Confidential
+APP-11647,App I64,Client Reporting,In-house developed,1,2,0,1,1,0,1,3,2,2,Yes,No,No,General
+APP-11648,App J64,Technology Infrastructure,Third-party vendor,2,2,2,1,2,1,1,1,2,3,Yes,No,No,Limited Access
+APP-11649,App K64,Technology Infrastructure,In-house developed,3,1,2,1,2,1,2,1,2,3,No,No,No,Limited Access
+APP-11650,App L64,Corporate Finance,In-house developed,3,2,3,3,2,3,2,2,3,2,No,Yes,Yes,General
+APP-11651,App M64,Compliance & Legal,In-house developed,0,0,1,0,0,0,0,0,0,0,No,No,No,General
+APP-11652,App N64,Compliance & Legal,In-house developed,3,3,2,2,3,3,3,2,3,2,No,No,No,Confidential
+APP-11653,App O64,Human Resources,Third-party vendor,3,1,3,1,2,1,1,3,3,2,Yes,No,No,General
+APP-11654,App P64,Corporate Finance,In-house developed,2,2,2,3,2,2,1,3,3,2,No,No,No,Confidential
+APP-11655,App Q64,Compliance & Legal,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11656,App R64,Compliance & Legal,In-house developed,1,2,2,1,1,3,1,2,1,1,No,No,No,General
+APP-11657,App S64,Client Reporting,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11658,App T64,Asset Servicing,In-house developed,3,2,2,2,2,3,3,3,2,3,No,No,No,Confidential
+APP-11659,App U64,Human Resources,In-house developed,3,2,2,1,1,2,3,2,1,2,Yes,No,No,Limited Access
+APP-11660,App V64,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,Yes,No,Limited Access
+APP-11661,App W64,Compliance & Legal,Third-party vendor,3,1,3,2,1,1,0,1,2,1,No,No,No,Confidential
+APP-11662,App X64,Corporate Finance,Third-party vendor,3,3,3,3,3,2,2,1,2,3,No,Yes,Yes,General
+APP-11663,App Y64,Investment Management,Third-party vendor,2,2,2,1,1,1,2,1,1,2,No,No,No,Confidential
+APP-11664,App Z64,Asset Servicing,Third-party vendor,2,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11665,App A65,Client Reporting,Third-party vendor,3,1,0,1,1,1,1,1,1,2,No,No,No,Limited Access
+APP-11666,App B65,Investment Management,In-house developed,2,2,1,1,2,3,2,3,1,3,No,Yes,Yes,Confidential
+APP-11667,App C65,Client Reporting,In-house developed,2,3,2,3,1,2,0,1,1,2,No,No,No,Limited Access
+APP-11668,App D65,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11669,App E65,Client Reporting,In-house developed,2,2,2,1,2,1,0,1,0,2,No,Yes,Yes,Confidential
+APP-11670,App F65,Compliance & Legal,In-house developed,3,1,1,2,1,3,2,2,2,2,No,No,No,Limited Access
+APP-11671,App G65,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11672,App H65,Human Resources,Third-party vendor,3,1,1,2,2,2,2,2,2,2,No,Yes,Yes,Limited Access
+APP-11673,App I65,Corporate Finance,In-house developed,3,2,2,3,2,2,2,2,2,3,No,No,Yes,Limited Access
+APP-11674,App J65,Corporate Finance,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-11675,App K65,Asset Servicing,In-house developed,2,3,1,1,1,2,1,2,3,3,No,Yes,No,Confidential
+APP-11676,App L65,Investment Management,In-house developed,2,2,1,2,0,2,2,2,2,3,No,No,No,General
+APP-11677,App M65,Asset Servicing,Third-party vendor,2,1,1,2,0,0,1,2,1,2,No,No,Yes,Confidential
+APP-11678,App N65,Corporate Finance,In-house developed,3,1,1,1,0,2,2,0,1,1,No,No,No,Limited Access
+APP-11679,App O65,Investment Management,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11680,App P65,Investment Management,In-house developed,3,1,0,1,2,1,1,2,1,1,No,No,No,Confidential
+APP-11681,App Q65,Global Markets,In-house developed,3,3,1,2,2,1,2,3,2,3,Yes,No,Yes,Confidential
+APP-11682,App R65,Global Markets,In-house developed,2,1,1,2,2,1,0,1,1,2,No,No,No,General
+APP-11683,App S65,Human Resources,Third-party vendor,3,3,2,3,2,1,3,2,2,2,No,No,Yes,Confidential
+APP-11684,App T65,Corporate Finance,Third-party vendor,2,2,3,1,1,1,2,2,0,3,No,No,No,Limited Access
+APP-11685,App U65,Human Resources,In-house developed,1,0,1,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11686,App V65,Compliance & Legal,Third-party vendor,2,1,1,1,0,1,1,1,1,2,No,No,No,General
+APP-11687,App W65,Corporate Finance,Third-party vendor,2,2,3,2,1,2,2,3,1,3,Yes,Yes,No,Confidential
+APP-11688,App X65,Investment Management,In-house developed,2,1,3,2,1,2,1,1,1,1,No,No,No,Confidential
+APP-11689,App Y65,Human Resources,In-house developed,1,1,0,0,0,0,0,0,1,0,No,No,No,General
+APP-11690,App Z65,Human Resources,In-house developed,0,1,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11691,App A66,Asset Servicing,In-house developed,1,0,2,1,1,1,1,1,2,2,No,No,No,General
+APP-11692,App B66,Corporate Finance,In-house developed,3,1,1,1,1,2,1,1,1,2,No,No,No,Limited Access
+APP-11693,App C66,Human Resources,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11694,App D66,Technology Infrastructure,Third-party vendor,2,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11695,App E66,Asset Servicing,Third-party vendor,3,1,3,2,2,0,3,3,3,3,Yes,Yes,Yes,Limited Access
+APP-11696,App F66,Human Resources,Third-party vendor,2,2,2,2,0,1,1,2,1,1,Yes,No,No,General
+APP-11697,App G66,Human Resources,In-house developed,3,3,3,1,1,2,2,2,3,2,Yes,Yes,Yes,Confidential
+APP-11698,App H66,Asset Servicing,Third-party vendor,2,2,1,2,0,2,1,0,1,1,No,No,No,Limited Access
+APP-11699,App I66,Corporate Finance,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11700,App J66,Human Resources,Third-party vendor,3,1,2,2,1,1,1,3,2,1,No,No,No,Limited Access
+APP-11701,App K66,Asset Servicing,Third-party vendor,0,1,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11702,App L66,Investment Management,In-house developed,2,0,2,1,2,1,1,2,1,2,No,No,No,Limited Access
+APP-11703,App M66,Asset Servicing,Third-party vendor,1,2,0,2,1,1,0,1,1,2,No,No,No,General
+APP-11704,App N66,Compliance & Legal,Third-party vendor,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11705,App O66,Compliance & Legal,In-house developed,3,2,2,2,2,3,2,3,3,3,No,No,Yes,General
+APP-11706,App P66,Investment Management,In-house developed,2,1,1,0,0,0,2,2,1,2,No,Yes,No,Limited Access
+APP-11707,App Q66,Investment Management,In-house developed,3,2,2,2,1,1,2,2,1,2,No,No,Yes,Limited Access
+APP-11708,App R66,Client Reporting,In-house developed,3,1,1,0,2,1,1,3,2,3,Yes,No,No,General
+APP-11709,App S66,Investment Management,In-house developed,2,2,2,1,1,2,3,3,2,2,No,Yes,No,Confidential
+APP-11710,App T66,Global Markets,Third-party vendor,3,2,2,2,2,1,2,2,2,2,No,No,No,Confidential
+APP-11711,App U66,Human Resources,Third-party vendor,0,0,0,1,0,0,0,0,1,1,No,No,No,General
+APP-11712,App V66,Asset Servicing,In-house developed,2,1,1,1,1,1,1,2,0,2,No,No,No,Limited Access
+APP-11713,App W66,Technology Infrastructure,In-house developed,2,2,1,1,2,2,2,2,3,2,No,No,No,Limited Access
+APP-11714,App X66,Global Markets,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11715,App Y66,Corporate Finance,Third-party vendor,3,3,2,2,1,2,3,2,1,2,Yes,No,No,Limited Access
+APP-11716,App Z66,Client Reporting,Third-party vendor,3,3,3,3,3,3,3,2,3,3,Yes,Yes,Yes,Limited Access
+APP-11717,App A67,Global Markets,In-house developed,2,2,2,3,3,2,1,2,2,3,No,No,Yes,Limited Access
+APP-11718,App B67,Asset Servicing,Third-party vendor,2,1,2,1,1,2,3,2,0,1,No,Yes,No,General
+APP-11719,App C67,Global Markets,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11720,App D67,Global Markets,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,Yes,General
+APP-11721,App E67,Corporate Finance,In-house developed,3,3,3,2,2,2,2,3,2,3,No,Yes,Yes,Confidential
+APP-11722,App F67,Technology Infrastructure,In-house developed,3,3,1,3,2,2,2,2,2,2,No,Yes,Yes,Limited Access
+APP-11723,App G67,Corporate Finance,Third-party vendor,3,3,1,3,0,2,1,2,3,3,Yes,No,Yes,General
+APP-11724,App H67,Asset Servicing,In-house developed,2,2,2,2,1,2,2,0,3,2,No,No,No,General
+APP-11725,App I67,Global Markets,Third-party vendor,2,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11726,App J67,Client Reporting,In-house developed,2,1,2,2,1,0,1,2,2,2,No,No,No,General
+APP-11727,App K67,Client Reporting,Third-party vendor,1,2,0,1,2,0,1,1,1,2,Yes,Yes,No,General
+APP-11728,App L67,Human Resources,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-11729,App M67,Compliance & Legal,In-house developed,3,2,0,0,0,1,2,2,3,2,No,No,No,Limited Access
+APP-11730,App N67,Global Markets,Third-party vendor,3,3,1,2,1,1,3,2,2,1,No,No,Yes,Limited Access
+APP-11731,App O67,Compliance & Legal,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,Yes,No,General
+APP-11732,App P67,Asset Servicing,In-house developed,3,2,1,2,1,2,1,1,0,2,No,No,No,Limited Access
+APP-11733,App Q67,Human Resources,Third-party vendor,1,0,0,1,0,0,0,0,0,1,No,No,No,General
+APP-11734,App R67,Client Reporting,Third-party vendor,3,2,1,1,2,2,2,2,2,3,No,No,No,Confidential
+APP-11735,App S67,Technology Infrastructure,In-house developed,3,1,0,2,1,2,1,2,1,0,No,No,No,Confidential
+APP-11736,App T67,Investment Management,Third-party vendor,3,2,3,1,3,1,2,3,1,2,Yes,No,Yes,Limited Access
+APP-11737,App U67,Corporate Finance,In-house developed,3,1,3,2,1,0,2,1,1,2,No,Yes,No,General
+APP-11738,App V67,Asset Servicing,In-house developed,2,2,3,1,1,1,2,2,0,3,No,No,No,General
+APP-11739,App W67,Global Markets,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11740,App X67,Human Resources,Third-party vendor,3,1,0,1,0,0,1,1,1,2,No,No,Yes,Limited Access
+APP-11741,App Y67,Compliance & Legal,In-house developed,3,3,2,3,2,2,2,3,3,3,Yes,Yes,Yes,Limited Access
+APP-11742,App Z67,Technology Infrastructure,In-house developed,3,2,2,1,1,3,2,3,2,2,Yes,No,Yes,Limited Access
+APP-11743,App A68,Technology Infrastructure,Third-party vendor,3,2,2,3,2,2,2,2,2,3,No,No,Yes,Limited Access
+APP-11744,App B68,Investment Management,In-house developed,3,3,1,2,2,1,3,3,3,3,Yes,No,No,Limited Access
+APP-11745,App C68,Compliance & Legal,Third-party vendor,1,0,1,1,0,0,0,0,0,0,No,No,No,General
+APP-11746,App D68,Asset Servicing,Third-party vendor,3,3,2,2,1,1,2,3,2,2,No,Yes,No,Limited Access
+APP-11747,App E68,Global Markets,Third-party vendor,3,3,3,2,1,1,2,3,2,2,No,No,No,Limited Access
+APP-11748,App F68,Compliance & Legal,Third-party vendor,2,1,1,3,2,1,1,2,3,2,Yes,Yes,No,Limited Access
+APP-11749,App G68,Global Markets,In-house developed,3,3,2,2,2,2,2,3,3,3,No,No,Yes,Confidential
+APP-11750,App H68,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11751,App I68,Investment Management,Third-party vendor,1,0,0,0,0,0,0,0,0,1,Yes,No,No,General
+APP-11752,App J68,Asset Servicing,In-house developed,3,3,3,1,2,2,2,3,2,3,Yes,Yes,No,Confidential
+APP-11753,App K68,Client Reporting,In-house developed,1,1,2,2,1,2,2,2,1,1,No,No,Yes,Limited Access
+APP-11754,App L68,Compliance & Legal,In-house developed,3,3,2,2,2,2,2,3,2,3,No,Yes,Yes,Confidential
+APP-11755,App M68,Asset Servicing,Third-party vendor,3,1,1,1,1,0,1,2,1,2,No,No,Yes,General
+APP-11756,App N68,Asset Servicing,In-house developed,3,1,1,2,1,0,2,0,1,3,No,No,No,Confidential
+APP-11757,App O68,Investment Management,Third-party vendor,3,2,2,2,1,1,3,2,3,3,No,No,No,Confidential
+APP-11758,App P68,Asset Servicing,In-house developed,1,1,0,1,1,1,2,1,3,1,No,No,No,Confidential
+APP-11759,App Q68,Corporate Finance,In-house developed,1,0,0,0,0,0,1,0,0,1,No,No,No,Limited Access
+APP-11760,App R68,Client Reporting,Third-party vendor,2,1,2,3,1,1,0,2,1,1,No,No,No,Limited Access
+APP-11761,App S68,Client Reporting,In-house developed,2,0,0,0,0,0,0,1,0,0,No,No,Yes,Limited Access
+APP-11762,App T68,Human Resources,Third-party vendor,3,2,2,3,3,2,3,2,2,2,No,No,Yes,Limited Access
+APP-11763,App U68,Compliance & Legal,In-house developed,2,1,2,1,2,1,2,2,2,3,Yes,Yes,No,Confidential
+APP-11764,App V68,Technology Infrastructure,Third-party vendor,1,1,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11765,App W68,Global Markets,In-house developed,3,1,1,1,0,1,1,2,2,2,No,Yes,No,Limited Access
+APP-11766,App X68,Client Reporting,In-house developed,3,3,3,2,2,3,2,2,1,3,No,Yes,No,Confidential
+APP-11767,App Y68,Compliance & Legal,In-house developed,0,1,1,0,0,0,0,0,0,0,No,No,No,General
+APP-11768,App Z68,Corporate Finance,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11769,App A69,Corporate Finance,In-house developed,0,0,0,1,0,0,0,0,0,0,No,No,No,Confidential
+APP-11770,App B69,Client Reporting,In-house developed,3,2,2,3,1,2,2,2,2,3,No,No,No,Confidential
+APP-11771,App C69,Technology Infrastructure,Third-party vendor,3,2,2,2,1,2,2,2,2,1,No,Yes,No,General
+APP-11772,App D69,Technology Infrastructure,In-house developed,1,0,0,1,0,0,0,0,0,0,Yes,No,No,General
+APP-11773,App E69,Investment Management,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11774,App F69,Investment Management,Third-party vendor,1,0,1,0,0,0,0,0,0,0,No,Yes,No,General
+APP-11775,App G69,Investment Management,In-house developed,3,2,0,0,1,1,1,1,1,1,No,No,Yes,Limited Access
+APP-11776,App H69,Corporate Finance,In-house developed,0,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11777,App I69,Technology Infrastructure,Third-party vendor,3,2,1,2,1,1,3,3,3,3,Yes,Yes,No,Limited Access
+APP-11778,App J69,Compliance & Legal,Third-party vendor,3,3,3,2,2,2,2,3,2,3,Yes,No,Yes,Limited Access
+APP-11779,App K69,Global Markets,In-house developed,2,3,2,1,2,3,3,2,1,2,No,No,No,Limited Access
+APP-11780,App L69,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11781,App M69,Client Reporting,In-house developed,0,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11782,App N69,Human Resources,Third-party vendor,3,1,1,1,1,1,1,2,2,1,No,No,No,Limited Access
+APP-11783,App O69,Technology Infrastructure,In-house developed,3,1,2,0,1,2,1,2,0,1,No,No,Yes,General
+APP-11784,App P69,Asset Servicing,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11785,App Q69,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11786,App R69,Global Markets,Third-party vendor,3,3,2,1,2,2,2,2,3,3,No,No,No,Limited Access
+APP-11787,App S69,Client Reporting,In-house developed,2,1,1,1,0,0,1,3,1,1,No,No,No,General
+APP-11788,App T69,Human Resources,Third-party vendor,3,2,2,3,2,2,2,2,3,2,No,Yes,Yes,Confidential
+APP-11789,App U69,Client Reporting,In-house developed,2,2,1,1,1,2,2,2,2,2,No,Yes,No,Limited Access
+APP-11790,App V69,Asset Servicing,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11791,App W69,Human Resources,In-house developed,3,2,2,2,2,1,1,1,3,3,Yes,Yes,No,Confidential
+APP-11792,App X69,Asset Servicing,In-house developed,2,1,2,1,1,1,1,3,2,2,No,Yes,No,General
+APP-11793,App Y69,Corporate Finance,In-house developed,2,2,1,2,1,1,2,2,1,2,No,No,No,Confidential
+APP-11794,App Z69,Technology Infrastructure,In-house developed,3,3,3,2,0,2,2,3,2,2,No,No,Yes,Confidential
+APP-11795,App A70,Technology Infrastructure,In-house developed,3,3,2,3,3,3,2,2,2,2,No,Yes,Yes,Confidential
+APP-11796,App B70,Asset Servicing,In-house developed,3,2,1,2,1,1,2,3,1,2,No,No,No,Confidential
+APP-11797,App C70,Corporate Finance,In-house developed,3,2,2,3,2,1,2,2,3,3,No,Yes,Yes,Confidential
+APP-11798,App D70,Global Markets,In-house developed,2,1,2,3,0,1,2,1,3,3,No,Yes,No,Limited Access
+APP-11799,App E70,Compliance & Legal,Third-party vendor,2,1,0,2,0,1,2,2,2,2,No,No,No,Limited Access
+APP-11800,App F70,Corporate Finance,In-house developed,2,3,3,1,2,1,3,2,2,3,No,Yes,No,General
+APP-11801,App G70,Client Reporting,In-house developed,2,3,3,2,2,2,3,3,2,3,No,No,No,General
+APP-11802,App H70,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11803,App I70,Corporate Finance,Third-party vendor,3,3,3,2,2,2,2,3,2,2,Yes,Yes,No,Confidential
+APP-11804,App J70,Corporate Finance,In-house developed,3,3,2,2,2,3,3,3,3,3,No,Yes,No,Confidential
+APP-11805,App K70,Asset Servicing,In-house developed,3,1,1,0,2,2,2,1,2,2,No,No,No,Confidential
+APP-11806,App L70,Asset Servicing,Third-party vendor,3,0,2,1,0,1,2,2,2,1,No,Yes,No,General
+APP-11807,App M70,Asset Servicing,In-house developed,2,1,0,1,0,1,2,2,0,2,No,No,No,Confidential
+APP-11808,App N70,Client Reporting,In-house developed,3,1,1,0,0,0,2,1,1,1,No,No,No,Limited Access
+APP-11809,App O70,Investment Management,Third-party vendor,2,2,1,2,1,1,2,1,1,0,Yes,No,Yes,Limited Access
+APP-11810,App P70,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11811,App Q70,Client Reporting,Third-party vendor,3,3,2,3,3,2,2,2,3,2,No,Yes,Yes,Confidential
+APP-11812,App R70,Client Reporting,Third-party vendor,2,2,2,2,1,2,2,2,3,2,No,No,Yes,Confidential
+APP-11813,App S70,Investment Management,Third-party vendor,3,2,3,3,3,2,2,2,2,2,No,Yes,No,Limited Access
+APP-11814,App T70,Investment Management,In-house developed,2,1,1,1,2,1,1,3,2,2,No,No,No,Confidential
+APP-11815,App U70,Technology Infrastructure,In-house developed,3,3,1,2,0,0,2,2,1,2,No,No,No,General
+APP-11816,App V70,Technology Infrastructure,In-house developed,3,2,3,3,1,1,1,3,1,2,Yes,No,Yes,General
+APP-11817,App W70,Corporate Finance,In-house developed,1,0,1,0,0,0,0,0,1,0,No,No,Yes,Limited Access
+APP-11818,App X70,Corporate Finance,In-house developed,3,3,2,2,1,2,3,2,2,3,No,No,No,Limited Access
+APP-11819,App Y70,Corporate Finance,In-house developed,3,1,1,1,2,2,0,1,1,1,No,Yes,Yes,Limited Access
+APP-11820,App Z70,Global Markets,Third-party vendor,2,2,2,1,0,1,3,2,1,1,No,No,Yes,Limited Access
+APP-11821,App A71,Corporate Finance,Third-party vendor,2,3,1,3,2,1,3,2,3,2,No,Yes,Yes,Limited Access
+APP-11822,App B71,Technology Infrastructure,Third-party vendor,2,1,2,1,1,3,2,1,1,1,No,Yes,No,Limited Access
+APP-11823,App C71,Compliance & Legal,In-house developed,2,1,2,1,0,1,1,1,2,2,Yes,No,No,General
+APP-11824,App D71,Technology Infrastructure,In-house developed,1,3,1,2,0,1,1,2,1,0,Yes,Yes,Yes,Limited Access
+APP-11825,App E71,Global Markets,Third-party vendor,0,1,0,0,0,0,1,0,0,1,No,No,No,General
+APP-11826,App F71,Investment Management,In-house developed,3,3,1,2,2,2,2,3,3,1,No,Yes,No,Confidential
+APP-11827,App G71,Investment Management,Third-party vendor,2,0,0,2,1,0,2,2,0,2,No,No,No,General
+APP-11828,App H71,Technology Infrastructure,In-house developed,1,1,1,1,1,1,2,1,3,2,Yes,No,No,General
+APP-11829,App I71,Global Markets,In-house developed,2,2,1,0,1,1,2,2,1,2,No,No,No,Confidential
+APP-11830,App J71,Asset Servicing,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11831,App K71,Human Resources,In-house developed,3,1,1,1,1,1,2,1,2,2,No,No,No,General
+APP-11832,App L71,Corporate Finance,In-house developed,3,3,3,2,3,1,2,1,1,3,No,Yes,Yes,Confidential
+APP-11833,App M71,Compliance & Legal,In-house developed,3,0,2,2,1,2,2,1,1,1,No,Yes,No,General
+APP-11834,App N71,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11835,App O71,Human Resources,In-house developed,1,0,0,0,0,0,0,0,1,1,No,No,No,General
+APP-11836,App P71,Compliance & Legal,In-house developed,2,0,1,3,2,0,2,1,1,2,No,Yes,No,Limited Access
+APP-11837,App Q71,Corporate Finance,In-house developed,1,1,2,1,0,1,1,2,1,1,No,No,No,General
+APP-11838,App R71,Client Reporting,In-house developed,2,0,3,2,1,1,1,1,2,2,No,No,No,General
+APP-11839,App S71,Compliance & Legal,In-house developed,2,1,2,2,3,3,3,2,1,2,No,No,Yes,Limited Access
+APP-11840,App T71,Client Reporting,Third-party vendor,2,3,1,1,3,1,2,1,2,2,No,No,No,Limited Access
+APP-11841,App U71,Human Resources,Third-party vendor,2,1,1,1,2,2,1,1,1,2,No,No,No,Limited Access
+APP-11842,App V71,Technology Infrastructure,In-house developed,3,2,1,2,0,1,1,3,2,1,No,No,Yes,General
+APP-11843,App W71,Compliance & Legal,In-house developed,3,1,2,2,2,0,3,3,3,3,Yes,No,No,Confidential
+APP-11844,App X71,Technology Infrastructure,In-house developed,0,1,0,1,0,0,1,0,1,0,No,No,No,General
+APP-11845,App Y71,Technology Infrastructure,In-house developed,3,3,2,2,2,2,2,3,2,2,No,Yes,No,Confidential
+APP-11846,App Z71,Technology Infrastructure,In-house developed,3,1,0,1,2,2,1,3,2,2,Yes,No,No,Limited Access
+APP-11847,App A72,Compliance & Legal,In-house developed,3,3,0,1,2,0,1,1,1,2,No,No,No,Limited Access
+APP-11848,App B72,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11849,App C72,Investment Management,Third-party vendor,3,3,1,2,2,1,1,3,1,1,No,No,Yes,General
+APP-11850,App D72,Global Markets,Third-party vendor,2,2,2,2,2,1,2,2,2,2,Yes,No,No,Confidential
+APP-11851,App E72,Investment Management,Third-party vendor,3,2,2,3,2,2,2,1,1,3,No,Yes,Yes,Limited Access
+APP-11852,App F72,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11853,App G72,Global Markets,In-house developed,2,2,0,2,1,1,1,1,3,2,No,Yes,No,Confidential
+APP-11854,App H72,Investment Management,Third-party vendor,3,3,2,1,1,0,1,2,1,3,No,No,No,Limited Access
+APP-11855,App I72,Human Resources,In-house developed,0,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-11856,App J72,Technology Infrastructure,In-house developed,3,2,1,3,0,2,1,1,2,2,Yes,No,No,Limited Access
+APP-11857,App K72,Corporate Finance,In-house developed,2,2,1,0,0,1,2,1,1,2,No,Yes,No,General
+APP-11858,App L72,Compliance & Legal,In-house developed,2,2,1,1,3,3,2,2,3,3,Yes,No,Yes,Confidential
+APP-11859,App M72,Compliance & Legal,In-house developed,3,1,1,2,1,1,1,1,2,1,No,Yes,No,General
+APP-11860,App N72,Client Reporting,In-house developed,2,1,1,2,1,1,1,2,1,1,No,No,No,Confidential
+APP-11861,App O72,Human Resources,Third-party vendor,2,1,1,2,0,2,0,1,2,3,No,No,No,Confidential
+APP-11862,App P72,Global Markets,In-house developed,2,2,1,1,0,1,3,2,2,3,Yes,No,Yes,Limited Access
+APP-11863,App Q72,Technology Infrastructure,In-house developed,2,3,2,0,1,1,1,2,1,2,No,No,No,General
+APP-11864,App R72,Compliance & Legal,In-house developed,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11865,App S72,Asset Servicing,In-house developed,3,2,2,3,2,1,3,2,3,3,No,Yes,Yes,Confidential
+APP-11866,App T72,Client Reporting,In-house developed,3,3,2,2,2,0,3,1,2,3,No,No,No,Limited Access
+APP-11867,App U72,Technology Infrastructure,Third-party vendor,3,3,3,2,2,2,2,2,2,2,Yes,Yes,No,Limited Access
+APP-11868,App V72,Client Reporting,In-house developed,2,2,2,2,1,1,2,1,1,2,No,No,No,Confidential
+APP-11869,App W72,Corporate Finance,Third-party vendor,2,3,2,2,1,2,3,3,2,0,No,No,Yes,Limited Access
+APP-11870,App X72,Asset Servicing,In-house developed,2,3,1,2,1,2,3,2,2,3,No,No,No,Limited Access
+APP-11871,App Y72,Compliance & Legal,Third-party vendor,3,3,2,3,3,3,1,2,2,3,No,No,Yes,Confidential
+APP-11872,App Z72,Investment Management,Third-party vendor,2,2,1,3,3,2,2,2,3,3,No,No,Yes,Limited Access
+APP-11873,App A73,Human Resources,Third-party vendor,0,0,0,0,0,0,0,1,0,0,Yes,No,Yes,Limited Access
+APP-11874,App B73,Corporate Finance,Third-party vendor,3,2,2,3,1,2,1,3,3,3,No,No,No,Confidential
+APP-11875,App C73,Asset Servicing,In-house developed,3,1,2,2,2,1,1,2,1,1,Yes,Yes,No,Limited Access
+APP-11876,App D73,Investment Management,Third-party vendor,1,0,0,0,1,0,0,0,0,0,No,No,No,General
+APP-11877,App E73,Asset Servicing,In-house developed,2,1,2,2,0,1,1,1,2,2,No,No,No,Limited Access
+APP-11878,App F73,Global Markets,In-house developed,3,3,3,2,3,2,3,3,3,3,Yes,Yes,Yes,Confidential
+APP-11879,App G73,Technology Infrastructure,Third-party vendor,2,1,1,0,2,1,2,1,1,1,No,No,No,Limited Access
+APP-11880,App H73,Investment Management,In-house developed,2,2,2,3,2,1,2,1,2,2,No,No,No,Confidential
+APP-11881,App I73,Client Reporting,Third-party vendor,2,0,2,1,1,1,1,2,3,1,No,No,Yes,Limited Access
+APP-11882,App J73,Client Reporting,In-house developed,0,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11883,App K73,Corporate Finance,In-house developed,2,3,2,1,2,2,3,3,2,3,Yes,No,No,Limited Access
+APP-11884,App L73,Asset Servicing,Third-party vendor,3,1,1,3,1,1,2,2,3,2,No,No,No,General
+APP-11885,App M73,Human Resources,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,Yes,General
+APP-11886,App N73,Human Resources,In-house developed,3,3,2,2,1,1,3,2,2,2,No,No,No,Limited Access
+APP-11887,App O73,Asset Servicing,Third-party vendor,2,1,2,3,2,3,3,2,1,3,No,Yes,No,Limited Access
+APP-11888,App P73,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11889,App Q73,Corporate Finance,In-house developed,1,1,0,0,0,0,0,0,0,1,No,No,No,General
+APP-11890,App R73,Client Reporting,In-house developed,1,3,3,2,1,3,2,2,1,1,No,Yes,No,Confidential
+APP-11891,App S73,Compliance & Legal,Third-party vendor,3,2,2,3,2,2,1,3,2,2,Yes,Yes,Yes,Confidential
+APP-11892,App T73,Client Reporting,In-house developed,0,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11893,App U73,Investment Management,In-house developed,2,2,1,1,2,2,3,1,2,2,No,No,Yes,General
+APP-11894,App V73,Corporate Finance,Third-party vendor,3,2,1,0,2,0,2,2,1,2,No,No,No,Limited Access
+APP-11895,App W73,Investment Management,In-house developed,3,3,2,3,2,1,3,3,2,2,No,No,Yes,Confidential
+APP-11896,App X73,Compliance & Legal,Third-party vendor,2,2,1,2,2,2,3,2,2,3,No,Yes,Yes,Confidential
+APP-11897,App Y73,Global Markets,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,Yes,Limited Access
+APP-11898,App Z73,Corporate Finance,In-house developed,2,2,1,2,1,1,1,2,2,2,No,No,Yes,Limited Access
+APP-11899,App A74,Human Resources,In-house developed,3,1,3,2,1,2,1,2,2,3,No,No,Yes,Confidential
+APP-11900,App B74,Global Markets,Third-party vendor,3,3,2,3,2,2,3,3,2,3,Yes,No,No,Limited Access
+APP-11901,App C74,Global Markets,In-house developed,3,2,0,2,1,2,2,2,2,2,No,Yes,No,Confidential
+APP-11902,App D74,Technology Infrastructure,In-house developed,3,2,1,2,1,2,2,2,2,3,Yes,No,Yes,Confidential
+APP-11903,App E74,Investment Management,Third-party vendor,3,3,2,3,2,2,3,3,2,3,No,No,No,Confidential
+APP-11904,App F74,Asset Servicing,Third-party vendor,1,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-11905,App G74,Client Reporting,In-house developed,3,3,3,1,2,1,3,2,2,2,Yes,No,Yes,General
+APP-11906,App H74,Compliance & Legal,In-house developed,3,1,1,2,3,1,2,2,2,1,No,No,Yes,Limited Access
+APP-11907,App I74,Investment Management,Third-party vendor,2,1,2,2,1,1,0,2,1,3,No,No,No,Limited Access
+APP-11908,App J74,Technology Infrastructure,In-house developed,2,3,3,2,3,1,2,1,1,3,No,No,No,Confidential
+APP-11909,App K74,Global Markets,Third-party vendor,2,2,1,2,1,1,1,2,2,2,Yes,No,No,Limited Access
+APP-11910,App L74,Compliance & Legal,In-house developed,0,1,0,0,0,1,0,0,0,0,Yes,No,No,General
+APP-11911,App M74,Investment Management,In-house developed,2,2,2,1,0,2,2,1,1,1,Yes,No,Yes,General
+APP-11912,App N74,Client Reporting,Third-party vendor,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11913,App O74,Human Resources,In-house developed,3,3,2,2,2,2,0,1,0,2,No,No,Yes,Limited Access
+APP-11914,App P74,Global Markets,Third-party vendor,2,2,1,2,2,2,3,3,2,3,No,Yes,Yes,Limited Access
+APP-11915,App Q74,Investment Management,In-house developed,1,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-11916,App R74,Asset Servicing,Third-party vendor,3,2,2,2,2,1,2,3,3,3,Yes,No,Yes,Confidential
+APP-11917,App S74,Global Markets,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11918,App T74,Human Resources,In-house developed,1,1,0,0,0,0,0,0,1,0,Yes,No,No,General
+APP-11919,App U74,Client Reporting,Third-party vendor,3,1,1,1,2,1,1,1,1,2,No,No,No,Confidential
+APP-11920,App V74,Global Markets,In-house developed,3,1,2,2,1,0,1,2,2,0,No,No,No,Limited Access
+APP-11921,App W74,Investment Management,In-house developed,3,2,2,2,2,3,2,2,1,3,No,No,No,Limited Access
+APP-11922,App X74,Asset Servicing,In-house developed,2,2,1,1,2,1,1,2,1,1,No,Yes,No,General
+APP-11923,App Y74,Asset Servicing,In-house developed,1,1,0,0,0,0,0,0,0,0,No,No,No,Limited Access
+APP-11924,App Z74,Asset Servicing,In-house developed,0,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11925,App A75,Client Reporting,Third-party vendor,3,3,3,3,1,1,2,2,3,3,Yes,No,Yes,Confidential
+APP-11926,App B75,Client Reporting,In-house developed,2,1,2,1,1,1,0,2,1,3,No,No,No,General
+APP-11927,App C75,Investment Management,In-house developed,3,1,3,2,1,1,0,2,2,1,No,No,No,Limited Access
+APP-11928,App D75,Technology Infrastructure,Third-party vendor,0,0,0,0,0,0,1,0,0,0,No,No,Yes,General
+APP-11929,App E75,Corporate Finance,In-house developed,3,3,1,3,2,2,2,2,2,3,No,No,No,Limited Access
+APP-11930,App F75,Technology Infrastructure,In-house developed,2,1,1,2,1,1,1,2,1,2,No,No,No,Confidential
+APP-11931,App G75,Global Markets,In-house developed,0,0,0,0,0,0,1,1,0,0,No,No,No,Limited Access
+APP-11932,App H75,Asset Servicing,In-house developed,3,2,1,2,1,1,1,2,1,1,No,No,No,General
+APP-11933,App I75,Investment Management,Third-party vendor,2,2,1,2,1,2,2,2,3,2,No,No,No,Limited Access
+APP-11934,App J75,Global Markets,Third-party vendor,3,1,1,0,2,1,3,1,1,1,No,No,No,Limited Access
+APP-11935,App K75,Human Resources,In-house developed,2,0,1,1,2,2,1,1,1,3,No,No,Yes,Limited Access
+APP-11936,App L75,Asset Servicing,In-house developed,3,2,2,2,0,2,2,2,0,1,No,No,No,Limited Access
+APP-11937,App M75,Compliance & Legal,Third-party vendor,2,1,1,0,1,0,2,2,1,3,No,No,No,Limited Access
+APP-11938,App N75,Investment Management,In-house developed,3,1,1,1,0,2,2,1,1,1,No,No,No,Limited Access
+APP-11939,App O75,Human Resources,Third-party vendor,3,3,3,1,2,2,1,3,2,2,No,No,Yes,General
+APP-11940,App P75,Technology Infrastructure,Third-party vendor,3,1,2,3,2,2,2,1,2,3,No,No,Yes,Confidential
+APP-11941,App Q75,Compliance & Legal,In-house developed,2,2,2,3,1,2,2,1,2,2,No,No,Yes,Limited Access
+APP-11942,App R75,Human Resources,In-house developed,0,0,0,0,0,0,0,1,0,1,No,No,No,General
+APP-11943,App S75,Asset Servicing,In-house developed,0,0,0,0,0,0,1,0,1,1,No,No,No,General
+APP-11944,App T75,Corporate Finance,In-house developed,3,2,3,3,3,1,1,3,1,3,No,No,Yes,General
+APP-11945,App U75,Global Markets,In-house developed,3,1,1,2,1,1,1,2,2,2,No,No,No,Limited Access
+APP-11946,App V75,Global Markets,In-house developed,3,2,3,2,3,3,2,3,2,2,No,No,Yes,Limited Access
+APP-11947,App W75,Technology Infrastructure,Third-party vendor,0,0,0,1,0,0,0,0,0,0,No,Yes,No,General
+APP-11948,App X75,Asset Servicing,In-house developed,0,1,0,0,0,0,0,0,1,0,No,No,No,General
+APP-11949,App Y75,Investment Management,Third-party vendor,3,2,2,2,2,2,1,2,2,3,Yes,No,Yes,Limited Access
+APP-11950,App Z75,Asset Servicing,In-house developed,2,3,1,0,2,1,3,2,1,3,Yes,No,No,Limited Access
+APP-11951,App A76,Technology Infrastructure,In-house developed,1,0,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11952,App B76,Corporate Finance,In-house developed,3,3,2,3,2,2,2,3,2,2,No,Yes,Yes,Limited Access
+APP-11953,App C76,Human Resources,In-house developed,1,2,1,1,1,1,2,2,2,3,No,Yes,No,General
+APP-11954,App D76,Investment Management,In-house developed,3,2,1,2,2,2,2,2,1,0,Yes,No,No,General
+APP-11955,App E76,Compliance & Legal,Third-party vendor,3,2,2,2,2,1,2,2,2,1,No,No,No,Limited Access
+APP-11956,App F76,Compliance & Legal,In-house developed,0,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11957,App G76,Global Markets,Third-party vendor,2,3,1,2,1,1,2,2,2,0,No,Yes,No,Limited Access
+APP-11958,App H76,Asset Servicing,In-house developed,3,2,2,3,1,1,2,3,2,2,Yes,No,No,Limited Access
+APP-11959,App I76,Client Reporting,In-house developed,1,0,0,1,0,1,0,0,0,0,No,No,No,General
+APP-11960,App J76,Client Reporting,Third-party vendor,3,2,1,2,1,2,3,3,2,2,No,No,No,Confidential
+APP-11961,App K76,Investment Management,Third-party vendor,3,3,2,3,3,2,3,2,3,3,Yes,No,Yes,Confidential
+APP-11962,App L76,Human Resources,Third-party vendor,3,2,2,2,1,1,3,3,2,2,No,No,No,General
+APP-11963,App M76,Compliance & Legal,In-house developed,1,1,0,0,0,0,0,0,0,1,Yes,No,No,Limited Access
+APP-11964,App N76,Client Reporting,Third-party vendor,2,2,1,1,1,0,1,2,1,2,No,No,No,Limited Access
+APP-11965,App O76,Human Resources,In-house developed,1,0,0,0,0,0,1,0,0,0,No,No,No,Limited Access
+APP-11966,App P76,Asset Servicing,Third-party vendor,2,2,1,2,2,2,2,2,2,3,No,No,Yes,Confidential
+APP-11967,App Q76,Client Reporting,Third-party vendor,2,3,1,0,1,0,2,2,1,2,No,No,No,General
+APP-11968,App R76,Global Markets,Third-party vendor,3,2,1,2,1,1,2,1,1,2,No,No,No,Limited Access
+APP-11969,App S76,Client Reporting,In-house developed,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11970,App T76,Client Reporting,Third-party vendor,2,2,1,3,3,1,1,2,1,2,No,No,Yes,Confidential
+APP-11971,App U76,Corporate Finance,Third-party vendor,3,2,3,2,2,3,3,2,1,1,No,Yes,Yes,Limited Access
+APP-11972,App V76,Corporate Finance,In-house developed,2,1,0,1,1,1,1,1,1,3,Yes,No,Yes,Limited Access
+APP-11973,App W76,Technology Infrastructure,Third-party vendor,1,1,0,0,0,0,0,0,0,0,No,No,No,General
+APP-11974,App X76,Asset Servicing,Third-party vendor,0,2,1,3,1,1,1,2,2,1,Yes,Yes,No,Confidential
+APP-11975,App Y76,Global Markets,In-house developed,3,3,3,3,3,2,3,3,2,3,Yes,Yes,Yes,Confidential
+APP-11976,App Z76,Client Reporting,Third-party vendor,3,2,3,1,2,3,3,3,3,2,Yes,Yes,No,Confidential
+APP-11977,App A77,Investment Management,Third-party vendor,3,2,2,2,3,2,2,2,2,3,No,Yes,No,Confidential
+APP-11978,App B77,Compliance & Legal,In-house developed,3,3,3,3,1,2,3,3,3,2,No,Yes,No,Confidential
+APP-11979,App C77,Global Markets,Third-party vendor,3,1,1,2,2,2,2,2,2,3,Yes,Yes,No,Limited Access
+APP-11980,App D77,Technology Infrastructure,Third-party vendor,1,0,0,0,0,0,0,1,0,0,No,No,No,General
+APP-11981,App E77,Corporate Finance,Third-party vendor,3,2,2,3,3,2,3,3,3,3,No,Yes,Yes,Limited Access
+APP-11982,App F77,Investment Management,Third-party vendor,1,0,1,0,0,0,1,0,0,0,No,No,No,General
+APP-11983,App G77,Compliance & Legal,In-house developed,2,1,1,1,1,2,2,3,1,2,No,No,No,General
+APP-11984,App H77,Compliance & Legal,Third-party vendor,2,3,3,2,2,2,3,2,2,2,No,Yes,Yes,Limited Access
+APP-11985,App I77,Human Resources,Third-party vendor,3,3,2,3,1,3,2,3,3,2,No,Yes,Yes,Limited Access
+APP-11986,App J77,Compliance & Legal,Third-party vendor,2,1,2,3,1,0,2,2,1,2,No,No,No,Limited Access
+APP-11987,App K77,Asset Servicing,Third-party vendor,3,2,2,3,2,2,3,2,2,3,No,Yes,No,Confidential
+APP-11988,App L77,Human Resources,Third-party vendor,1,0,0,1,0,0,0,0,0,0,No,No,No,General
+APP-11989,App M77,Human Resources,Third-party vendor,0,0,0,0,0,0,0,0,0,1,No,No,No,Limited Access
+APP-11990,App N77,Corporate Finance,Third-party vendor,1,1,0,0,0,0,0,1,0,1,No,No,No,Limited Access
+APP-11991,App O77,Technology Infrastructure,In-house developed,2,2,2,3,1,1,2,3,3,2,No,No,Yes,Limited Access
+APP-11992,App P77,Client Reporting,Third-party vendor,1,0,0,0,0,0,1,0,0,0,No,No,No,General
+APP-11993,App Q77,Technology Infrastructure,Third-party vendor,3,2,2,1,1,1,1,1,2,3,No,No,No,Confidential
+APP-11994,App R77,Asset Servicing,In-house developed,2,1,2,1,1,2,1,2,1,1,No,No,No,Limited Access
+APP-11995,App S77,Technology Infrastructure,In-house developed,2,1,2,2,1,1,1,1,2,2,No,Yes,No,General
+APP-11996,App T77,Global Markets,In-house developed,3,3,1,1,1,2,2,3,2,3,No,No,No,Confidential
+APP-11997,App U77,Corporate Finance,Third-party vendor,3,3,1,3,1,2,2,1,1,3,No,No,Yes,Confidential
+APP-11998,App V77,Client Reporting,Third-party vendor,1,1,0,1,1,2,0,3,1,2,No,No,No,General
+APP-11999,App W77,Human Resources,Third-party vendor,1,0,0,0,0,0,0,0,0,1,No,No,No,General
+APP-12000,App X77,Human Resources,Third-party vendor,3,2,3,3,2,1,2,1,2,2,No,No,Yes,Confidential

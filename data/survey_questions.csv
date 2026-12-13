@@ -1,0 +1,11 @@
+question_id,short_name,weight,question,answer_0,answer_1,answer_2,answer_3
+Q1,Personal data,9,Does the application store or process personal data?,No personal data,Employee directory data only,Employee HR/payroll data,Client personal or financial data
+Q2,Financial transactions,7,Does the application initiate or approve financial transactions?,No,Reporting only,Internal transfers,Client money movement
+Q3,External data sharing,6,Is data shared with parties outside the company?,No,"Approved vendors, anonymized","Approved vendors, identifiable",Unrestricted or unknown
+Q4,Internet exposure,5,Is the application reachable from the internet?,Internal only,Internal via VPN,"Internet, behind SSO","Internet, public login"
+Q5,Authentication,5,How do users sign in?,SSO with MFA,SSO without MFA,Local accounts with MFA,Local passwords only
+Q6,Encryption,4,Is data encrypted at rest and in transit?,Both,In transit only,At rest only,Neither or unknown
+Q7,Open vulnerabilities,5,What is the highest open vulnerability finding?,None,Low,Medium,High or critical
+Q8,Third-party hosting,3,Who hosts and operates the application?,"In-house, on premises","In-house, private cloud",Vendor-managed SaaS,Vendor with subcontractors
+Q9,Privileged access review,3,How often is privileged access reviewed?,"Quarterly, automated","Quarterly, manual",Annually,Never or unknown
+Q10,User base size,3,How many people use the application?,Under 50,50 to 500,"500 to 5,000","Over 5,000"

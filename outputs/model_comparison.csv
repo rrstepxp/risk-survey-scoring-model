@@ -1,0 +1,6 @@
+model,low_apps,medium_apps,high_apps,pct_low,pct_medium,pct_high,high_flags_that_were_truly_risky_pct,truly_risky_apps_caught_pct
+Model 1 - Original,76,408,1516,3.8,20.4,75.8,57.9,100.0
+Model 2 - Re-weighted,188,296,1516,9.4,14.8,75.8,57.9,100.0
+Model 3 - Flag-count rule,76,314,1610,3.8,15.7,80.5,54.5,100.0
+Model 4 - Recalibrated scale,457,787,756,22.8,39.4,37.8,98.0,84.4
+Model 5 - Final (context points),427,722,851,21.3,36.1,42.6,95.2,92.3

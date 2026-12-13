@@ -1,0 +1,6 @@
+model,high_mean,high_p5,high_p95,medium_mean,low_mean,avg_tier_flip_rate_pct
+Model 1 - Original,75.8,74.2,77.3,20.9,3.3,1.7
+Model 2 - Re-weighted,75.8,74.2,77.2,17.3,6.9,3.7
+Model 3 - Flag-count rule,83.7,82.2,85.2,13.0,3.3,5.4
+Model 4 - Recalibrated scale,36.8,34.9,38.8,41.6,21.6,4.7
+Model 5 - Final (context points),42.6,40.8,44.4,37.7,19.7,4.7
