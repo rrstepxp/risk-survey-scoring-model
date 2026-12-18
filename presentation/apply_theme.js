@@ -17,7 +17,7 @@ async function applyTheme(file, THEME) {
              .replace(/(<a:clrScheme name=")[^"]*"/, `$1${THEME.name}"`);
     zip.file(t, xml);
   }
-  for (const [name, entry] of Object.entries(zip.files)) if (entry.dir) zip.remove(name);
+  for (const [name, entry] of Object.entries(zip.files)) if (entry.dir) delete zip.files[name];
   fs.writeFileSync(file, await zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE" }));
 }
 module.exports = { applyTheme };
